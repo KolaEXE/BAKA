@@ -13,15 +13,16 @@ async function boot() {
     const { whenUser, loadProfile } = await import('./core/auth.js');
     const { renderHub } = await import('./ui/hub.js');
     const { renderLobby } = await import('./ui/lobby.js');
+    const { renderLeaderboard } = await import('./ui/leaderboard.js');
     const user = await whenUser();
     const ctx = { user, profile: await loadProfile(user) };
     const nav = path => { location.hash = '#' + path; };
     let cleanup = null;
-    // Routes : #/ (hub) et #/room/CODE (lien d'invitation = entrée directe dans la room)
+    // Routes : #/ (hub), #/classement, #/room/CODE (lien d'invitation = entrée directe dans la room)
     const route = () => {
       cleanup?.(); cleanup = null;
       const [, page, arg] = location.hash.slice(1).split('/'), code = normCode(arg);
-      cleanup = page === 'room' && code ? renderLobby(app, ctx, code, nav) : renderHub(app, ctx, nav);
+      cleanup = page === 'classement' ? renderLeaderboard(app, ctx, nav) : page === 'room' && code ? renderLobby(app, ctx, code, nav) : renderHub(app, ctx, nav);
     };
     addEventListener('hashchange', route);
     route();

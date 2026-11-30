@@ -70,7 +70,7 @@ export async function leaveRoom(code, uid) {
   const full = snap.val(), { settings, players = {} } = full;
   if (settings.status === 'playing' && full.game && full.game.phase !== 'done' && full.game.players.includes(uid)) // quitter en pleine partie = forfait
     await act(code, full, { type: 'forfeit', uid, loser: uid }).catch(() => {});
-  const rest = Object.entries(players).filter(([id]) => id !== uid).sort((a, b) => a[1].joinedAt - b[1].joinedAt);
+  const rest = Object.entries(players).filter(([id, p]) => id !== uid && !p.bot).sort((a, b) => a[1].joinedAt - b[1].joinedAt);
   if (!rest.length) {
     await Promise.all([roomRef(code), listRef(code), ref(db, `chat/${code}`), ref(db, `presence/${code}`)].map(r => remove(r)));
     return;
@@ -136,7 +136,7 @@ export const watchConnection = cb => onValue(ref(db, '.info/connected'), s => cb
 export function createMaintainer(code, uid) {
   let room = null, online = {}, sig = '', timers = [];
   const clear = () => { timers.forEach(clearTimeout); timers = []; };
-  const byAge = () => Object.entries(room?.players || {}).filter(([id]) => online[id]).sort((a, b) => a[1].joinedAt - b[1].joinedAt);
+  const byAge = () => Object.entries(room?.players || {}).filter(([id, p]) => online[id] && !p.bot).sort((a, b) => a[1].joinedAt - b[1].joinedAt);
   const leader = () => byAge()[0]?.[0];
   const plan = () => {
     clear();
@@ -173,3 +173,18 @@ export function createMaintainer(code, uid) {
     stop: clear
   };
 }
+
+export const BOT_LEVELS = { easy: 'Facile', medium: 'Moyen', hard: 'Difficile' };
+/** Ajoute un bot comme 2e joueur (une seule place, transactionnelle). Il joue depuis le navigateur de l'hôte. */
+export async function addBot(code, level) {
+  const id = 'bot_' + Math.random().toString(36).slice(2, 7);
+  const res = await runTransaction(ref(db, `rooms/${code}/players`), cur => {
+    cur = cur || {}; const gamers = Object.values(cur).filter(p => p.role === 'player');
+    if (gamers.length >= 2) return undefined;
+    cur[id] = { name: `Bot ${BOT_LEVELS[level]}`, role: 'player', bot: true, level, joinedAt: Date.now() };
+    return cur;
+  });
+  if (!res.committed) throw new AppError('Il n\'y a plus de place pour un bot.');
+  sendSystem(code, `Un bot (${BOT_LEVELS[level]}) a rejoint la partie.`);
+}
+export const removeBot = (code, id) => remove(ref(db, `rooms/${code}/players/${id}`));

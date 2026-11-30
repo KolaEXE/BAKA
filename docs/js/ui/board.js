@@ -29,7 +29,8 @@ export function createBoard({ uid, onReset }) {
       return h('figure', { class: `card ${fresh ? 'fresh' : ''}` }, c.image ? h('img', { src: c.image, alt: c.name, loading: 'lazy' }) : h('div', { class: 'ph' }, initials(c.name)),
         h('figcaption', {}, c.name, price != null ? h('span', { class: 'muted' }, ` ${price}M`) : null)); };
     const back = (fn, label) => h(fn ? 'button' : 'div', { class: 'card back', onclick: fn, 'aria-label': label }, '?');
-    const strip = id => h('div', { class: `pstrip ${actor === id ? 'active' : ''}` }, h('b', {}, name(id) + (id === uid ? ' (toi)' : '')),
+    const strip = id => h('div', { class: `pstrip ${actor === id ? 'active' : ''}`, style: `--c:${id === p0 ? 'var(--pa)' : 'var(--pb)'}` }, h('b', {}, name(id) + (id === uid ? ' (toi)' : '')),
+      actor === id ? h('span', { class: 'tag wait' }, id === uid ? 'À toi de jouer' : 'Son tour') : null,
       online[id] ? null : h('span', { class: 'tag' }, 'hors ligne'), h('div', { class: 'budget' }, `${g.budgets[id]}M`), p(`${teamOf(g, id).length}/${half} cartes`));
     const team = id => h('div', { class: 'cards small' }, teamOf(g, id).map(i => card(i, { price: g.prices['c' + i], fresh: g.last?.idx === i })));
 
@@ -55,10 +56,14 @@ export function createBoard({ uid, onReset }) {
         const b = g.bid, isPicker = uid === g.turn, mine = uid === b.actor, min = b.price === null ? 0 : b.price + 1, max = g.budgets[uid];
         if (bidSeq !== g.seq) { bidVal = min; bidSeq = g.seq; }
         const input = h('input', { type: 'number', min, max, step: 1, value: bidVal, 'aria-label': 'Ta mise en millions', oninput: e => { bidVal = +e.target.value; } });
+        const setBid = v => { bidVal = Math.max(min, Math.min(max, Math.round(v))); input.value = bidVal; };
+        const chip = (l, fn) => h('button', { class: 'chip', type: 'button', onclick: fn }, l);
+        const chips = h('div', { class: 'chips' }, chip('Min', () => setBid(min)), chip('+10', () => setBid((+input.value || min) + 10)), chip('+50', () => setBid((+input.value || min) + 50)), chip('Tout', () => setBid(max)));
         mid.push(h('div', { class: 'bidzone' }, isPicker ? card(g.pick) : back(null, 'Carte choisie, face cachée'),
           h('div', { class: 'stack' }, h('h3', {}, b.price === null ? `${name(b.actor)} fixe un prix de départ` : `${b.price}M par ${name(b.bidder)}`),
             isPicker ? p('Toi seul(e) vois cette carte pour le moment.') : p('Carte face cachée : estime sa valeur.'),
             mine ? h('div', { class: 'stack' }, min <= max ? h('div', { class: 'row' }, input, btn(b.price === null ? 'Proposer' : 'Surenchérir', () => run({ type: 'bid', uid, amount: Math.round(+input.value) }), 'primary')) : p(`Budget insuffisant (${max}M).`),
+              min <= max ? chips : null,
               b.price !== null ? btn(`Laisser à ${name(b.bidder)} (${b.price}M)`, () => run({ type: 'fold', uid })) : null) : p(`En attente de ${name(b.actor)}…`))));
       }
     } else { // fin par forfait
@@ -68,7 +73,7 @@ export function createBoard({ uid, onReset }) {
     }
 
     const countdown = h('span', { class: 'timer' });
-    const showTime = () => { countdown.textContent = `${Math.max(0, Math.ceil((g.deadline - serverNow()) / 1000))} s`; };
+    const showTime = () => { const left = Math.max(0, Math.ceil((g.deadline - serverNow()) / 1000)); countdown.textContent = `${left} s`; countdown.classList.toggle('urgent', left <= 5); };
     if (g.deadline && g.phase !== 'done') {
       showTime(); tick = setInterval(showTime, 250);
       if (isPlayer && online[p0] && online[p1]) // pause : pas d'expiration tant qu'un joueur est hors ligne

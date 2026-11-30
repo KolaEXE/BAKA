@@ -1,0 +1,241 @@
+{
+ "universe": "hunter-x-hunter",
+ "label": "Hunter x Hunter",
+ "generatedAt": "2026-11-30T12:42:33.382Z",
+ "characters": [
+  {
+   "id": "hunter-x-hunter-27",
+   "name": "Killua Zoldyck",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27-Z5O02kQUydpT.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 4100,
+   "popularity": 35056,
+   "anilistId": 27
+  },
+  {
+   "id": "hunter-x-hunter-28",
+   "name": "Kurapika",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png",
+   "universe": "hunter-x-hunter",
+   "power": 3200,
+   "popularity": 20916,
+   "anilistId": 28
+  },
+  {
+   "id": "hunter-x-hunter-30",
+   "name": "Gon Freecss",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b30-lyFExKyDhefc.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 4800,
+   "popularity": 15519,
+   "anilistId": 30
+  },
+  {
+   "id": "hunter-x-hunter-31",
+   "name": "Hisoka Morow",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
+   "universe": "hunter-x-hunter",
+   "power": 4000,
+   "popularity": 14299,
+   "anilistId": 31
+  },
+  {
+   "id": "hunter-x-hunter-58",
+   "name": "Chrollo Lucilfer",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 4200,
+   "popularity": 9691,
+   "anilistId": 58
+  },
+  {
+   "id": "hunter-x-hunter-23277",
+   "name": "Meruem",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png",
+   "universe": "hunter-x-hunter",
+   "power": 7000,
+   "popularity": 9388,
+   "anilistId": 23277
+  },
+  {
+   "id": "hunter-x-hunter-29",
+   "name": "Leorio Paradinight",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 2100,
+   "popularity": 6485,
+   "anilistId": 29
+  },
+  {
+   "id": "hunter-x-hunter-3195",
+   "name": "Feitan Portor",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 3300,
+   "popularity": 4568,
+   "anilistId": 3195
+  },
+  {
+   "id": "hunter-x-hunter-14489",
+   "name": "Isaac Netero",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14489-WgGsdlQJka65.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 5800,
+   "popularity": 2772,
+   "anilistId": 14489
+  },
+  {
+   "id": "hunter-x-hunter-12300",
+   "name": "Neferpitou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12300-kYzopQUTLa9A.png",
+   "universe": "hunter-x-hunter",
+   "power": 5000,
+   "popularity": 2649,
+   "anilistId": 12300
+  },
+  {
+   "id": "hunter-x-hunter-57",
+   "name": "Illumi Zoldyck",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b57-pTFguojSOQZW.png",
+   "universe": "hunter-x-hunter",
+   "power": 3600,
+   "popularity": 2553,
+   "anilistId": 57
+  },
+  {
+   "id": "hunter-x-hunter-20594",
+   "name": "Kite",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20594-QQJBR3LYobbv.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 3100,
+   "popularity": 2317,
+   "anilistId": 20594
+  },
+  {
+   "id": "hunter-x-hunter-13898",
+   "name": "Biscuit Krueger",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13898-nHq3fRmp9uPD.png",
+   "universe": "hunter-x-hunter",
+   "power": 3300,
+   "popularity": 1636,
+   "anilistId": 13898
+  },
+  {
+   "id": "hunter-x-hunter-5830",
+   "name": "Machi Komacine",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5830-IEl8BCasHZvG.png",
+   "universe": "hunter-x-hunter",
+   "power": 2600,
+   "popularity": 1505,
+   "anilistId": 5830
+  },
+  {
+   "id": "hunter-x-hunter-26",
+   "name": "Ging Freecss",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/26-VpZXIwOdcz8p.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 5200,
+   "popularity": 1498,
+   "anilistId": 26
+  },
+  {
+   "id": "hunter-x-hunter-29809",
+   "name": "Knuckle Bine",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29809-wAoam5TkZilJ.png",
+   "universe": "hunter-x-hunter",
+   "power": 3100,
+   "popularity": 1351,
+   "anilistId": 29809
+  },
+  {
+   "id": "hunter-x-hunter-5835",
+   "name": "Pakunoda",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5835-cbomgYG3LWrP.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 2600,
+   "popularity": 1029,
+   "anilistId": 5835
+  },
+  {
+   "id": "hunter-x-hunter-41135",
+   "name": "Shaiapouf",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n41135-tTO36i1YAA5L.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 4600,
+   "popularity": 1000,
+   "anilistId": 41135
+  },
+  {
+   "id": "hunter-x-hunter-29806",
+   "name": "Morel Mackernasey",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29806-49vvaQbvx7Ag.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 3000,
+   "popularity": 637,
+   "anilistId": 29806
+  },
+  {
+   "id": "hunter-x-hunter-22521",
+   "name": "Wing",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22521-lW31xQRGKQm8.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 1800,
+   "popularity": 481,
+   "anilistId": 22521
+  },
+  {
+   "id": "hunter-x-hunter-59",
+   "name": "Zeno Zoldyck",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n59-6mnrlhnGe2mw.png",
+   "universe": "hunter-x-hunter",
+   "power": 4600,
+   "popularity": 466,
+   "anilistId": 59
+  },
+  {
+   "id": "hunter-x-hunter-55071",
+   "name": "Pariston Hill",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b55071-rUsNSPYGF7Y5.png",
+   "universe": "hunter-x-hunter",
+   "power": 3000,
+   "popularity": 455,
+   "anilistId": 55071
+  },
+  {
+   "id": "hunter-x-hunter-60",
+   "name": "Silva Zoldyck",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/60.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 4700,
+   "popularity": 362,
+   "anilistId": 60
+  },
+  {
+   "id": "hunter-x-hunter-5836",
+   "name": "Uvogin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/5836.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 3400,
+   "popularity": 341,
+   "anilistId": 5836
+  },
+  {
+   "id": "hunter-x-hunter-5831",
+   "name": "Nobunaga Hazama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5831-COYqtVagw99J.png",
+   "universe": "hunter-x-hunter",
+   "power": 2700,
+   "popularity": 326,
+   "anilistId": 5831
+  },
+  {
+   "id": "hunter-x-hunter-5834",
+   "name": "Phinks Magcub",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5834-s3A4bR8IX01p.png",
+   "universe": "hunter-x-hunter",
+   "power": 3000,
+   "popularity": 213,
+   "anilistId": 5834
+  }
+ ]
+}

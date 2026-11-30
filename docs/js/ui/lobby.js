@@ -1,16 +1,26 @@
 import { h, toast, friendly } from '../core/utils.js';
-import { watchRoom, watchPresence, connectPresence, leaveRoom, setSetting, watchConnection, createMaintainer } from '../platform/rooms.js';
+import { watchRoom, watchPresence, connectPresence, leaveRoom, setSetting, watchConnection, createMaintainer, addBot, removeBot, BOT_LEVELS } from '../platform/rooms.js';
 import { createChat } from './chat.js';
 import { createBoard } from './board.js';
 import { createSettings } from './settings.js';
 import { renderJoin } from './join.js';
+import { createBotRunner } from '../games/draft/bot/bot.js';
 import { startGame, resetToLobby } from '../games/draft/net.js';
 
 export function renderLobby(root, ctx, code, nav) {
   const uid = ctx.user.uid;
   let room = null, online = {}, stopPresence = null, chat = null, board = null, mode = null;
-  let leaving = false, joinShown = false, chatOpen = true, codeHidden = false, gameSeen = false;
-  const maint = createMaintainer(code, uid);
+  let leaving = false, joinShown = false, chatOpen = !matchMedia('(max-width: 900px)').matches, codeHidden = false, gameSeen = false;
+  const maint = createMaintainer(code, uid), botRun = createBotRunner({ code, uid });
+  let botLevel = 'medium';
+  const botControls = (s, gamers, ready) => {
+    if (s.host !== uid) return [];
+    const bot = gamers.find(([, p]) => p.bot);
+    if (bot) return [h('button', { class: 'btn small', onclick: () => removeBot(code, bot[0]).catch(e => toast(friendly(e), 'error')) }, 'Retirer le bot')];
+    if (ready) return [];
+    const sel = h('select', { 'aria-label': 'Difficulté du bot', onchange: () => { botLevel = sel.value; } }, Object.entries(BOT_LEVELS).map(([v, l]) => h('option', { value: v, selected: v === botLevel }, l)));
+    return [h('div', { class: 'row' }, sel, h('button', { class: 'btn small', onclick: () => addBot(code, botLevel).catch(e => toast(friendly(e), 'error')) }, 'Ajouter un bot'))];
+  };
   const link = () => `${location.origin}${location.pathname}#/room/${code}`;
   const copyLink = () => navigator.clipboard.writeText(link()).then(() => toast("Lien d'invitation copié."), () => toast(link()));
 
@@ -48,7 +58,9 @@ export function renderLobby(root, ctx, code, nav) {
     }
     if (joinShown || !root.contains(shell)) { joinShown = false; root.replaceChildren(shell); }
     if (!stopPresence) stopPresence = connectPresence(code, uid, me.role);
-    maint.update(room, online);
+    const on = { ...online }; // le bot est toujours « en ligne »
+    for (const [id, p] of Object.entries(players)) if (p.bot) on[id] = true;
+    maint.update(room, on); botRun.update(room);
     if (!chat) {
       chat = createChat({ code, user: ctx.user, getMe: () => room.players[uid], getSettings: () => room.settings, isHost: () => room.settings.host === uid,
         setGlobalHide: v => setSetting(code, 'hideSpecChat', v), onClose: () => { chatOpen = false; applyChat(); } });
@@ -64,14 +76,14 @@ export function renderLobby(root, ctx, code, nav) {
       if (inGame) { board = createBoard({ uid, onReset: () => resetToLobby(code).catch(e => toast(friendly(e), 'error')) }); main.replaceChildren(board.el); }
       else { board?.destroy(); board = null; main.replaceChildren(lobbyView); }
     }
-    if (inGame) board.update(room, online);
+    if (inGame) board.update(room, on);
     else {
       settings.refresh(room, s.host === uid);
       const list = Object.entries(players).sort((a, b) => a[1].joinedAt - b[1].joinedAt);
-      const row = ([id, p]) => h('div', { class: 'player' }, h('span', { class: `dot ${online[id] ? 'on' : ''}`, title: online[id] ? 'En ligne' : 'Hors ligne' }),
-        h('b', {}, p.name), id === uid ? h('span', { class: 'muted' }, '(toi)') : null, s.host === id ? h('span', { class: 'tag wait' }, 'Hôte') : null, online[id] ? null : h('span', { class: 'muted' }, 'hors ligne'));
+      const row = ([id, p]) => h('div', { class: 'player' }, h('span', { class: 'avatar', 'aria-hidden': 'true' }, (p.name || '?').slice(0, 2).toUpperCase()), h('span', { class: `dot ${on[id] ? 'on' : ''}`, title: on[id] ? 'En ligne' : 'Hors ligne' }),
+        h('b', {}, p.name), id === uid ? h('span', { class: 'muted' }, '(toi)') : null, s.host === id ? h('span', { class: 'tag wait' }, 'Hôte') : null, on[id] ? null : h('span', { class: 'muted' }, 'hors ligne'));
       const gamers = list.filter(([, p]) => p.role === 'player'), specs = list.filter(([, p]) => p.role === 'spectator'), ready = gamers.length === s.maxPlayers;
-      playersBox.replaceChildren(...[h('h3', {}, `Joueurs (${gamers.length}/${s.maxPlayers})`), h('div', {}, gamers.map(row)),
+      playersBox.replaceChildren(...[h('h3', {}, `Joueurs (${gamers.length}/${s.maxPlayers})`), h('div', {}, gamers.map(row)), ...botControls(s, gamers, ready),
         specs.length ? h('h3', {}, `Spectateurs (${specs.length})`) : null, specs.length ? h('div', {}, specs.map(row)) : null,
         s.host === uid ? h('button', { class: 'btn primary', disabled: !ready, onclick: async e => {
           e.target.disabled = true;
@@ -82,5 +94,5 @@ export function renderLobby(root, ctx, code, nav) {
   };
   const a = watchRoom(code, r => { room = r && { ...r, code }; draw(); });
   const b = watchPresence(code, p => { online = p; if (room) draw(); });
-  return () => { leaving = true; a(); b(); offConn(); clearTimeout(bannerTimer); maint.stop(); teardownView(); stopPresence?.(); };
+  return () => { leaving = true; a(); b(); offConn(); clearTimeout(bannerTimer); maint.stop(); botRun.stop(); teardownView(); stopPresence?.(); };
 }
