@@ -35,9 +35,9 @@ export async function createRoom(user, name, form) {
 
 /** Rejoint une room. L'ajout est transactionnel : une room pleine ne peut jamais dépasser sa capacité. */
 export async function joinRoom(user, name, code, { asSpectator = false, password = '' } = {}) {
-  const snap = await get(roomRef(code));
-  if (!snap.exists()) throw new AppError(t('err.roomNotFound', { code }));
-  const { settings, players = {} } = snap.val();
+  const [sSnap, pSnap] = await Promise.all([get(ref(db, `rooms/${code}/settings`)), get(ref(db, `rooms/${code}/players`))]);
+  if (!sSnap.exists()) throw new AppError(t('err.roomNotFound', { code }));
+  const settings = sSnap.val(), players = pSnap.val() || {};
   if (players[user.uid]) { await update(ref(db, `rooms/${code}/players/${user.uid}`), { name }); return players[user.uid].role; }
   if (settings.passHash && settings.passHash !== await sha256(password)) throw new AppError(t('err.badPass'));
   const wantsPlayer = !asSpectator && settings.status === 'waiting';
@@ -88,7 +88,15 @@ export async function updateSettings(code, patch) {
 }
 export const setSetting = (code, key, value) => update(ref(db, `rooms/${code}/settings`), { [key]: value });
 
-export const watchRoom = (code, cb) => onValue(roomRef(code), s => cb(s.val()));
+/** Écoute la room SANS le chat (qui a son propre flux) : un message ne redessine plus la partie. Appelle cb(null) si la room n'existe plus. */
+export function watchRoom(code, cb) {
+  const keys = ['settings', 'players', 'game', 'deck', 'reveal'], parts = {}, loaded = new Set();
+  const offs = keys.map(k => onValue(ref(db, `rooms/${code}/${k}`), s => {
+    parts[k] = s.val(); loaded.add(k);
+    if (loaded.size === keys.length) cb(parts.settings ? { ...parts, players: parts.players || {} } : null);
+  }));
+  return () => offs.forEach(off => off());
+}
 /** true/false : le navigateur est-il connecté à Firebase ? (bandeau de reconnexion) */
 export const watchConnection = cb => onValue(ref(db, '.info/connected'), s => cb(s.val() === true));
 

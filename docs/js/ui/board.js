@@ -86,6 +86,6 @@ export function createBoard({ uid, onReset }) {
   };
   return {
     el, destroy: () => { clearTimeout(timer); clearInterval(tick); reveal?.destroy(); },
-    update(r, o) { room = r; online = o; const k = `${r.game.seq}|${Object.keys(o).sort()}|${Object.keys(r.players || {}).length}`; if (k !== sig) { sig = k; render(); } }
+    update(r, o) { room = r; online = o; reveal?.update(r); const k = `${r.game.seq}|${Object.keys(o).sort()}|${Object.keys(r.players || {}).length}`; if (k !== sig) { sig = k; render(); } }
   };
 }

@@ -58,12 +58,13 @@ export function createReveal({ uid, onReset }) {
       btn);
   };
   const poll = () => {
-    const start = room?.reveal?.startedAt; if (!start) return;
+    let start = room?.reveal?.startedAt; // instant de départ partagé, écrit dans la base
+    if (!start) { if (Date.now() - created < 4000) return; start = fallback ??= serverNow() + 500; } // secours local si l'écriture a échoué
     const t = serverNow() - start - INTRO, N = room.settings.cards;
     const c = skipped ? N : Math.min(N, Math.max(0, Math.floor(t / STEP) + 1)), res = skipped || t >= N * STEP + OUTRO;
     if (c !== count || res !== results) { count = c; results = res; render(); }
   };
   timer = setInterval(() => room && poll(), 300);
-  let asked = false;
-  return { el, destroy: () => clearInterval(timer), update(r) { room = r; if (!asked) { asked = true; ensureReveal(r.code); } if (count >= 0 && results) render(); else poll(); } };
+  let asked = false, fallback = null; const created = Date.now();
+  return { el, destroy: () => clearInterval(timer), update(r) { room = r; if (!asked) { asked = true; ensureReveal(r.code); } poll(); } };
 }
