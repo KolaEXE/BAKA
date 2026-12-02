@@ -1,3 +1,4 @@
+import { t } from '../i18n/index.js';
 /** Crée un élément DOM : h('div', {class:'x', onclick:fn}, enfants…) */
 export const h = (tag, props = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -24,8 +25,10 @@ export function toast(msg, kind = 'info') {
   setTimeout(() => t.remove(), 4500);
 }
 export class AppError extends Error {}
-/** Message lisible pour l'utilisateur à partir de n'importe quelle erreur. */
+/** Message lisible dans la langue de l'utilisateur. */
 export const friendly = e => e instanceof AppError ? e.message
-  : /permission_denied/i.test(e?.code + e?.message) ? "Action refusée par la base de données. Vérifie les règles Firebase (README)."
-  : e?.code === 'auth/popup-closed-by-user' ? 'Connexion Google annulée.'
-  : 'Une erreur est survenue : ' + (e?.message || e);
+  : /permission_denied/i.test(e?.code + e?.message) ? t('err.permission')
+  : e?.code === 'auth/popup-closed-by-user' ? t('err.googleCancelled')
+  : t('err.generic', { msg: e?.message || e });
+/** Nom affiché d'un membre de la room (les bots sont nommés dans la langue de chacun). */
+export const pname = p => (!p ? t('common.player') : p.bot ? `${t('bot.name')} ${t('level.' + p.level)}` : p.name);

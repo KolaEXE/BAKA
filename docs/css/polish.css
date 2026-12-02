@@ -66,3 +66,4 @@ button.card.back:hover{box-shadow:0 8px 0 rgba(0,0,0,.3)}
 #toasts{bottom:calc(var(--s3) + env(safe-area-inset-bottom))}
 @media(hover:none){button.card.back:hover{transform:none;box-shadow:var(--shadow-1)}}
 @media(pointer:coarse){.btn.small{min-height:44px}.check{min-height:48px}.chip{min-height:44px}}
+.langsel{width:auto;min-height:36px;padding:4px 8px}

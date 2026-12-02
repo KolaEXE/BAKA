@@ -33,7 +33,7 @@ export function decide(room, botId, level) {
   const base = known ? myCard.power : avg * Math.min(1.8, Math.max(0.4, Math.sqrt((price ?? unit) / Math.max(unit, 1))));
   const ctx = { budget, price, unit, avg, est: Math.max(100, jitter(base)), known, slotsLeft, rnd };
   const cap = Math.max(0, Math.min(budget, Math.floor(S.maxPay(ctx))));
-  if (price === null) return { type: 'bid', uid: botId, amount: Math.max(0, Math.min(budget, Math.round(S.start({ ...ctx, cap })))) };
+  if (price == null) return { type: 'bid', uid: botId, amount: Math.max(0, Math.min(budget, Math.round(S.start({ ...ctx, cap })))) };
   if (price + 1 <= cap && S.wantsRaise(ctx)) return { type: 'bid', uid: botId, amount: Math.min(cap, price + Math.max(1, Math.round(S.step(ctx)))) };
   return { type: 'fold', uid: botId };
 }

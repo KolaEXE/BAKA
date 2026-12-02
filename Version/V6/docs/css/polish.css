@@ -1,0 +1,68 @@
+/* polish.css : identité visuelle, ressenti de jeu et responsive (chargé après app.css).
+   Principes : relief « sticker » net (jamais de lueurs), une couleur d'accent, couleur propre à chaque joueur (--pa / --pb),
+   zones tactiles >= 44px, rien ne déborde horizontalement. Breakpoints : <=560 téléphone · <=900 tablette portrait · >=1200 grand écran. */
+:root{--shadow-1:0 3px 0 rgba(0,0,0,.35);--shadow-2:0 10px 30px rgba(0,0,0,.45);--fs-h1:clamp(1.8rem,1.2rem + 3vw,2.8rem)}
+html{-webkit-text-size-adjust:100%}
+body{background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1.6px);background-size:18px 18px;overflow-x:hidden}
+.wrap{max-width:1180px;padding-inline:max(var(--s3),env(safe-area-inset-left),env(safe-area-inset-right))}
+@media(min-width:1600px){.wrap{max-width:1360px}}
+h2{font-size:clamp(1.3rem,1rem + 1.4vw,1.8rem)}
+.logo{display:inline-block;transform:skewX(-6deg)}
+a.btn{display:inline-flex;text-decoration:none;color:var(--text)}
+
+/* en-tête collant : « Quitter » et « Chat » restent accessibles pendant la partie */
+.top{position:sticky;top:0;z-index:20;margin-inline:calc(-1 * var(--s3));padding:var(--s2) var(--s3);background:rgba(23,20,43,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-bottom:var(--s3)}
+
+/* composants */
+.panel{box-shadow:var(--shadow-1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);box-shadow:var(--shadow-1)}
+.btn:active:not([disabled]){transform:translateY(3px);box-shadow:none}
+.btn.primary{box-shadow:0 3px 0 #b88a00}
+.room{border:1px solid var(--line);box-shadow:var(--shadow-1);transition:border-color .15s}.room:hover{border-color:var(--accent)}
+.hero h2{font-size:var(--fs-h1);color:var(--accent);transform:skewX(-4deg);transform-origin:left}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:var(--s2)}
+.steps li{counter-increment:s;display:flex;gap:var(--s3);align-items:center}
+.steps li::before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:700}
+.avatar{flex:0 0 34px;height:34px;border-radius:50%;background:var(--panel-2);border:2px solid var(--line);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.player{gap:var(--s3)}.player .dot{order:3;margin-left:auto}
+.me-row{background:rgba(255,197,49,.09)}th{color:var(--muted);font-size:.9rem;white-space:nowrap}tr:last-child td{border-bottom:0}
+
+/* table de jeu */
+.pstrip{--c:var(--line);box-shadow:var(--shadow-1);border-color:color-mix(in srgb,var(--c) 40%,var(--line))}
+.pstrip.active{border-color:var(--c);box-shadow:0 3px 0 var(--c)}
+.budget{color:var(--c,var(--accent))}
+.midzone{border-width:2px;min-height:200px}
+.card{box-shadow:var(--shadow-1)}
+.card.back{background:repeating-linear-gradient(135deg,var(--panel-2) 0 10px,#342e5c 10px 20px);color:var(--accent);text-shadow:0 2px 0 rgba(0,0,0,.45)}
+button.card.back:hover{box-shadow:0 8px 0 rgba(0,0,0,.3)}
+.bidzone{grid-template-columns:150px 1fr}.bidzone .card{width:150px}
+.bidzone input[type=number]{font-family:var(--font-display);font-size:1.6rem;text-align:center;max-width:9ch;min-height:52px}
+.chips{display:flex;gap:var(--s2);flex-wrap:wrap}
+.chip{min-height:40px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--ink);cursor:pointer;font-weight:700}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.timer{font-size:1.7rem;min-width:3.2ch;text-align:center}
+.timer.urgent{color:var(--bad);animation:tick 1s steps(2) infinite}@keyframes tick{50%{transform:scale(1.15)}}
+.winner .pstrip.active{animation:pop .5s ease-out}@keyframes pop{from{transform:scale(.94)}60%{transform:scale(1.03)}to{transform:none}}
+.winner h2{font-size:var(--fs-h1)}
+.charts{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+
+/* grand écran / tablette paysage : chat plus étroit */
+@media(min-width:900px) and (max-width:1199px){.layout{grid-template-columns:minmax(0,1fr) 300px}}
+
+/* tablette portrait et téléphone : le chat devient une feuille flottante au bas de l'écran */
+@media(max-width:900px){
+  .chatbox{position:fixed;inset:auto var(--s2) calc(var(--s2) + env(safe-area-inset-bottom)) var(--s2);z-index:40;max-height:78dvh;overflow:auto;box-shadow:var(--shadow-2);padding:var(--s3)}
+  .chatbox .chat-log{height:34dvh}
+}
+@media(max-width:560px){
+  .top{gap:var(--s2)}.top .row{width:100%}.top .row .btn{flex:1 1 auto}
+  .pstrip{padding:var(--s2) var(--s3)}.budget{font-size:1.4rem}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}.cards.small{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}
+  .bidzone{grid-template-columns:1fr;justify-items:center;text-align:center}.bidzone .stack{width:100%}.bidzone .row{justify-content:center}
+  .panel{padding:var(--s3)}.room{grid-template-columns:1fr}
+  .revcard img,.revcard .ph{flex-basis:64px;width:64px}.revcard figcaption{font-size:.85rem;padding:var(--s2)}.pow{font-size:1.2rem}
+  dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:var(--r-lg) var(--r-lg) 0 0;overflow-y:auto}
+}
+#toasts{bottom:calc(var(--s3) + env(safe-area-inset-bottom))}
+@media(hover:none){button.card.back:hover{transform:none;box-shadow:var(--shadow-1)}}
+@media(pointer:coarse){.btn.small{min-height:44px}.check{min-height:48px}.chip{min-height:44px}}

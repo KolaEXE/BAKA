@@ -1,0 +1,205 @@
+{
+ "universe": "bleach",
+ "label": "Bleach",
+ "generatedAt": "2026-12-02T21:01:29.839Z",
+ "characters": [
+  {
+   "id": "bleach-5",
+   "name": "Ichigo Kurosaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png",
+   "universe": "bleach",
+   "power": 7000,
+   "popularity": 14820,
+   "anilistId": 5
+  },
+  {
+   "id": "bleach-210",
+   "name": "Kisuke Urahara",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b210-mw01NrQfRjzT.png",
+   "universe": "bleach",
+   "power": 5500,
+   "popularity": 8481,
+   "anilistId": 210
+  },
+  {
+   "id": "bleach-6",
+   "name": "Rukia Kuchiki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6-25WoBeWMZXBc.png",
+   "universe": "bleach",
+   "power": 3900,
+   "popularity": 7551,
+   "anilistId": 6
+  },
+  {
+   "id": "bleach-1086",
+   "name": "Sousuke Aizen",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png",
+   "universe": "bleach",
+   "power": 7400,
+   "popularity": 7165,
+   "anilistId": 1086
+  },
+  {
+   "id": "bleach-908",
+   "name": "Yoruichi Shihouin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png",
+   "universe": "bleach",
+   "power": 4600,
+   "popularity": 7146,
+   "anilistId": 908
+  },
+  {
+   "id": "bleach-909",
+   "name": "Kenpachi Zaraki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b909-slhoFBon7oiH.jpg",
+   "universe": "bleach",
+   "power": 5800,
+   "popularity": 6228,
+   "anilistId": 909
+  },
+  {
+   "id": "bleach-1081",
+   "name": "Ulquiorra Cifer",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png",
+   "universe": "bleach",
+   "power": 5000,
+   "popularity": 4594,
+   "anilistId": 1081
+  },
+  {
+   "id": "bleach-1080",
+   "name": "Grimmjow Jaegerjaquez",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg",
+   "universe": "bleach",
+   "power": 4500,
+   "popularity": 4325,
+   "anilistId": 1080
+  },
+  {
+   "id": "bleach-7",
+   "name": "Orihime Inoue",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7-JdR4betokDjR.jpg",
+   "universe": "bleach",
+   "power": 2800,
+   "popularity": 3852,
+   "anilistId": 7
+  },
+  {
+   "id": "bleach-907",
+   "name": "Byakuya Kuchiki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b907-kgnDKeMtEN5y.png",
+   "universe": "bleach",
+   "power": 5600,
+   "popularity": 3427,
+   "anilistId": 907
+  },
+  {
+   "id": "bleach-1087",
+   "name": "Gin Ichimaru",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1087-wMTny26FezYB.png",
+   "universe": "bleach",
+   "power": 4500,
+   "popularity": 2236,
+   "anilistId": 1087
+  },
+  {
+   "id": "bleach-906",
+   "name": "Renji Abarai",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b906-ImRjx5HFM8X6.png",
+   "universe": "bleach",
+   "power": 4300,
+   "popularity": 1923,
+   "anilistId": 906
+  },
+  {
+   "id": "bleach-564",
+   "name": "Uryuu Ishida",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b564-a6LJitrjSfKC.jpg",
+   "universe": "bleach",
+   "power": 3700,
+   "popularity": 1855,
+   "anilistId": 564
+  },
+  {
+   "id": "bleach-904",
+   "name": "Rangiku Matsumoto",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b904-bdfi2xqHicCj.png",
+   "universe": "bleach",
+   "power": 3300,
+   "popularity": 1782,
+   "anilistId": 904
+  },
+  {
+   "id": "bleach-4730",
+   "name": "Nelliel Tu Oderschvank",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4730-zvzowqOHaQL2.png",
+   "universe": "bleach",
+   "power": 4400,
+   "popularity": 1774,
+   "anilistId": 4730
+  },
+  {
+   "id": "bleach-575",
+   "name": "Yasutora Sado",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/575.jpg",
+   "universe": "bleach",
+   "power": 3500,
+   "popularity": 1584,
+   "anilistId": 575
+  },
+  {
+   "id": "bleach-3845",
+   "name": "Retsu Unohana",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3845-B0r5OCEkdJOR.png",
+   "universe": "bleach",
+   "power": 5600,
+   "popularity": 1430,
+   "anilistId": 3845
+  },
+  {
+   "id": "bleach-1168",
+   "name": "Mayuri Kurotsuchi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1168-y2jsGtlJVv4z.png",
+   "universe": "bleach",
+   "power": 3900,
+   "popularity": 1389,
+   "anilistId": 1168
+  },
+  {
+   "id": "bleach-3212",
+   "name": "Coyote Starrk",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3212-F5qZe4NWlZq9.png",
+   "universe": "bleach",
+   "power": 5600,
+   "popularity": 741,
+   "anilistId": 3212
+  },
+  {
+   "id": "bleach-3217",
+   "name": "Tier Harribel",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3217-WahxtOqdRxJq.png",
+   "universe": "bleach",
+   "power": 4800,
+   "popularity": 729,
+   "anilistId": 3217
+  },
+  {
+   "id": "bleach-2553",
+   "name": "Isshin Kurosaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2553-tDUlab4F0lFJ.png",
+   "universe": "bleach",
+   "power": 5300,
+   "popularity": 377,
+   "anilistId": 2553
+  },
+  {
+   "id": "bleach-1085",
+   "name": "Kaname Tousen",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/1085.jpg",
+   "universe": "bleach",
+   "power": 3500,
+   "popularity": 336,
+   "anilistId": 1085
+  }
+ ]
+}

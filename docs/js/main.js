@@ -1,11 +1,12 @@
 import { isConfigured } from './core/firebase.js';
 import { h, friendly, normCode } from './core/utils.js';
+import { t } from './i18n/index.js';
 
 const app = document.getElementById('app');
 
 if (!isConfigured) {
-  app.replaceChildren(h('div', { class: 'setup stack' }, h('h2', {}, "Firebase n'est pas configuré"),
-    h('p', {}, 'Ouvre docs/js/config/firebase-config.js et colle les valeurs de ton projet Firebase.')));
+  app.replaceChildren(h('div', { class: 'setup stack' }, h('h2', {}, t('setup.noConfigTitle')),
+    h('p', {}, t('setup.noConfigBody'))));
 } else boot();
 
 async function boot() {
@@ -25,9 +26,10 @@ async function boot() {
       cleanup = page === 'classement' ? renderLeaderboard(app, ctx, nav) : page === 'room' && code ? renderLobby(app, ctx, code, nav) : renderHub(app, ctx, nav);
     };
     addEventListener('hashchange', route);
+    addEventListener('langchange', route); // changer de langue redessine l'écran courant
     route();
   } catch (e) {
-    app.replaceChildren(h('div', { class: 'setup stack' }, h('h2', {}, 'Connexion impossible'), h('p', {}, friendly(e)),
-      h('p', { class: 'muted' }, 'Vérifie que la connexion anonyme est activée dans Firebase Auth et que ce domaine est autorisé.')));
+    app.replaceChildren(h('div', { class: 'setup stack' }, h('h2', {}, t('setup.connFailTitle')), h('p', {}, friendly(e)),
+      h('p', { class: 'muted' }, t('setup.connFailHint'))));
   }
 }

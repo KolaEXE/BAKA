@@ -1,5 +1,6 @@
 // Graphiques SVG faits main (aucune bibliothèque). series = [{ name, color, values | points }]
 import { h } from '../core/utils.js';
+import { num } from '../i18n/index.js';
 const NS = 'http://www.w3.org/2000/svg', W = 420, H = 230, L = 46, R = 12, T = 12, B = 28, PW = W - L - R, PH = H - T - B;
 const s = (tag, attrs = {}, ...kids) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); e.append(...kids.flat().filter(k => k != null)); return e; };
 const nice = (m, step) => Math.max(step, Math.ceil(m / step) * step);
@@ -7,7 +8,7 @@ const txt = (x, y, t, anchor = 'middle') => s('text', { x, y, 'text-anchor': anc
 
 function frame(yMax, xLabels, xPos) {
   const y = v => T + PH * (1 - v / yMax), els = [];
-  for (let k = 0; k <= 4; k++) { const v = yMax * k / 4; els.push(s('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), style: 'stroke:var(--line)' }), txt(L - 6, y(v) + 4, Math.round(v).toLocaleString('fr-FR'), 'end')); }
+  for (let k = 0; k <= 4; k++) { const v = yMax * k / 4; els.push(s('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), style: 'stroke:var(--line)' }), txt(L - 6, y(v) + 4, num(v), 'end')); }
   xLabels.forEach((l, i) => els.push(txt(xPos(i), H - 8, l)));
   return { els, y };
 }

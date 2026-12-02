@@ -18,10 +18,10 @@ export const teamOf = (g, id) => g.teams?.[id] || [];
  * ctx = { cards, timerOn, sec, now }
  */
 export function apply(g, a, ctx) {
-  const err = error => ({ error });
-  if (!g) return err('Aucune partie en cours.');
-  if (a.seq !== g.seq) return err('Action obsolète.');
-  if (g.phase === 'done') return err('La partie est terminée.');
+  const err = (error, params) => ({ error, params });
+  if (!g) return err('err.noGame');
+  if (a.seq !== g.seq) return err('err.obsolete');
+  if (g.phase === 'done') return err('err.over');
   const n = clone(g);
   n.teams ||= {}; n.taken ||= {}; n.prices ||= {}; n.rps ||= { round: 1 }; n.rps.choices ||= {};
   n.players.forEach(p => { n.teams[p] ||= []; });
@@ -29,20 +29,20 @@ export function apply(g, a, ctx) {
   const ok = () => { n.seq = g.seq + 1; return { g: n }; };
 
   if (a.type === 'forfeit') {
-    if (!n.players.includes(a.loser)) return err('Joueur inconnu.');
+    if (!n.players.includes(a.loser)) return err('err.unknownPlayer');
     n.phase = 'done'; n.forfeit = a.loser; n.deadline = null; return ok();
   }
   if (a.type === 'timeout') {
-    if (!ctx.timerOn || !n.deadline || ctx.now < n.deadline - 300) return err("Le temps n'est pas écoulé.");
+    if (!ctx.timerOn || !n.deadline || ctx.now < n.deadline - 300) return err('err.timeNotUp');
     if (n.phase === 'pick') {
       const free = [...Array(ctx.cards).keys()].filter(i => !n.taken['c' + i]);
       return apply(g, { type: 'pick', uid: n.turn, seq: a.seq, idx: free[Math.floor(Math.random() * free.length)] }, ctx);
     }
-    if (n.phase === 'bid') return apply(g, n.bid.price === null
+    if (n.phase === 'bid') return apply(g, n.bid.price == null
       ? { type: 'bid', uid: n.bid.actor, seq: a.seq, amount: 0 } : { type: 'fold', uid: n.bid.actor, seq: a.seq }, ctx);
-    return err('Pas de timer dans cette phase.');
+    return err('err.noTimer');
   }
-  if (!n.players.includes(u)) return err('Seuls les joueurs peuvent agir.');
+  if (!n.players.includes(u)) return err('err.onlyPlayers');
 
   // Attribue la carte en cours au gagnant (il paie SA dernière mise), puis passe au tour suivant.
   const resolve = (winner, price) => {
@@ -57,9 +57,9 @@ export function apply(g, a, ctx) {
 
   switch (a.type) {
     case 'rps': {
-      if (n.phase !== 'rps') return err('Pas de shifumi en cours.');
-      if (!(a.choice in BEATS)) return err('Choix invalide.');
-      if (n.rps.choices[u]) return err('Choix déjà envoyé.');
+      if (n.phase !== 'rps') return err('err.noRps');
+      if (!(a.choice in BEATS)) return err('err.badChoice');
+      if (n.rps.choices[u]) return err('err.alreadyChose');
       n.rps.choices[u] = a.choice;
       if (n.rps.choices[p0] && n.rps.choices[p1]) {
         const c = { ...n.rps.choices }, r = rpsWinner(c[p0], c[p1]);
@@ -70,23 +70,23 @@ export function apply(g, a, ctx) {
       return ok();
     }
     case 'first':
-      if (n.phase !== 'rpsWin' || u !== n.rps.winner || !n.players.includes(a.first)) return err('Action impossible.');
+      if (n.phase !== 'rpsWin' || u !== n.rps.winner || !n.players.includes(a.first)) return err('err.cant');
       n.phase = 'pick'; n.turn = a.first; n.deadline = deadline(ctx); return ok();
     case 'pick':
-      if (n.phase !== 'pick' || u !== n.turn) return err("Ce n'est pas ton tour.");
-      if (!Number.isInteger(a.idx) || a.idx < 0 || a.idx >= ctx.cards || n.taken['c' + a.idx]) return err('Carte indisponible.');
+      if (n.phase !== 'pick' || u !== n.turn) return err('err.notYourTurn');
+      if (!Number.isInteger(a.idx) || a.idx < 0 || a.idx >= ctx.cards || n.taken['c' + a.idx]) return err('err.badCard');
       n.phase = 'bid'; n.pick = a.idx; n.bid = { price: null, bidder: null, actor: u }; n.deadline = deadline(ctx); return ok();
     case 'bid': {
-      if (n.phase !== 'bid' || u !== n.bid.actor) return err("Ce n'est pas ton tour de miser.");
-      if (!Number.isInteger(a.amount) || a.amount < 0) return err('Mise invalide.');
-      if (a.amount > n.budgets[u]) return err(`Ton budget est de ${n.budgets[u]}M.`);
-      if (n.bid.price !== null && a.amount <= n.bid.price) return err(`Ta mise doit dépasser ${n.bid.price}M.`);
+      if (n.phase !== 'bid' || u !== n.bid.actor) return err('err.notYourBid');
+      if (!Number.isInteger(a.amount) || a.amount < 0) return err('err.badBid');
+      if (a.amount > n.budgets[u]) return err('err.budget', { n: n.budgets[u] });
+      if (n.bid.price != null && a.amount <= n.bid.price) return err('err.mustExceed', { n: n.bid.price });
       n.bid = { price: a.amount, bidder: u, actor: other(u) }; n.deadline = deadline(ctx); return ok();
     }
     case 'fold':
-      if (n.phase !== 'bid' || u !== n.bid.actor) return err("Ce n'est pas ton tour.");
-      if (n.bid.price === null) return err('Tu dois proposer un prix de départ (0M possible).');
+      if (n.phase !== 'bid' || u !== n.bid.actor) return err('err.notYourTurn');
+      if (n.bid.price == null) return err('err.mustStart');
       resolve(n.bid.bidder, n.bid.price); return ok();
-    default: return err('Action inconnue.');
+    default: return err('err.unknownAction');
   }
 }
