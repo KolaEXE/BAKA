@@ -11,7 +11,7 @@ h2{font-size:clamp(1.3rem,1rem + 1.4vw,1.8rem)}
 a.btn{display:inline-flex;text-decoration:none;color:var(--text)}
 
 /* en-tête collant : « Quitter » et « Chat » restent accessibles pendant la partie */
-.top{position:sticky;top:0;z-index:20;margin-inline:calc(-1 * var(--s3));padding:var(--s2) var(--s3);background:rgba(23,20,43,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-bottom:var(--s3)}
+.top{position:sticky;top:0;z-index:20;margin-inline:calc(-1 * var(--s3));padding:var(--s2) var(--s3);background:var(--panel);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius: var(--r-lg);margin-bottom:var(--s3)}
 
 /* composants */
 .panel{box-shadow:var(--shadow-1)}
