@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "users": { ".read": "auth != null", "$uid": { ".write": "auth != null && auth.uid === $uid" } },
+    "lobby": { ".read": "auth != null", "$code": { ".write": "auth != null" } },
+    "rooms": {
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "settings": { ".validate": "newData.hasChildren(['name', 'host', 'status'])" },
+        "players": { "$uid": { ".validate": "newData.hasChildren(['name', 'role', 'joinedAt'])" } },
+        "chat": {
+          "$id": {
+            ".validate": "newData.hasChild('at') && ((newData.child('text').isString() && newData.child('text').val().length <= 200) || newData.child('key').isString())"
+          }
+        }
+      }
+    }
+  }
+}

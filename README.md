@@ -35,3 +35,14 @@ Chaque information n'existe qu'à un seul endroit : la présence est dans le jou
 Français, English, Deutsch, Italiano, Español (`docs/js/i18n/*.js`). Choix mémorisé dans le navigateur, détecté au premier lancement.
 Ajouter une langue : créer `xx.js` avec les mêmes clés que `fr.js`, l'importer dans `i18n/index.js` (dictionnaire + liste LANGS).
 Les événements du chat sont stockés comme clés : chaque joueur les lit dans sa langue.
+
+## Style et effets (inspirés de Sakuga VFX)
+Le site reprend le langage visuel de https://sakuga-vfx.vercel.app/gallery/ : deux tons plats + un trait d'encre, ombres décalées pleines, police italique grasse
+(Nunito), accent rose, ressort avec dépassement sur les boutons et cartes, onomatopées (ドン) qui atterrissent trop grosses puis rétrécissent.
+Palette et mesures : `docs/css/tokens.css` (variables `--sk-*` identiques à celles du site Sakuga ; les surcharger re-thématise tout).
+Feuilles : `tokens.css`, `base.css`, `components.css`, `layout.css`, `game.css`.
+
+**Vrais effets canvas (facultatif).** Le site fonctionne sans, avec des effets CSS. Pour avoir ceux de Sakuga (étoile d'impact, éclats, lettrage) :
+1. Téléchargez https://sakuga-vfx.vercel.app/button/button.js tel quel et enregistrez-le dans `docs/vendor/button.js` (ne le modifiez pas).
+2. Dans `docs/js/config/constants.js`, mettez `SAKUGA_FX = true`.
+Le fichier est chargé par une balise `<script>` classique ; chaque carte révélée et la victoire déclenchent alors l'impact.

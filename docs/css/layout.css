@@ -1,0 +1,40 @@
+/* pages : accueil, room, chat */
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(var(--s3),env(safe-area-inset-left)) var(--s5)}
+@media(min-width:1600px){.wrap{max-width:1360px}}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;margin:0 calc(-1 * var(--s3)) var(--s4);padding:var(--s2) var(--s3);
+  background:rgba(238,236,255,.94);backdrop-filter:blur(8px);border-bottom:var(--sk-bw) solid var(--sk-ink)}
+.logo{display:inline-block;font:italic 900 clamp(1.7rem,1.3rem + 1.6vw,2.3rem)/1 var(--font);text-decoration:none;transform:skewX(-6deg);text-shadow:3px 3px 0 var(--sk-soft)}
+.me,.crumb{display:flex;gap:var(--s2);align-items:center;flex-wrap:wrap}.sep{color:var(--sk-dim)}
+.codebtn{padding:4px 12px;border:2.5px dashed var(--sk-ink);border-radius:10px;background:var(--sk-card);font:italic 900 1.05rem var(--font);letter-spacing:.14em;transition:filter .2s}.codebtn.blur{filter:blur(7px)}
+button.code{background:none;border:0;padding:0;text-align:left;font:italic 900 2.4rem/1 var(--font);letter-spacing:.12em;color:var(--sk-ink);text-shadow:3px 3px 0 var(--sk-acc)}button.code:hover{text-decoration:underline dotted}
+.grid{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:var(--s4);align-items:start}
+.grid>.panel{animation:rise .5s var(--spring) both}.grid>.panel+.panel{animation-delay:.08s}
+.hero h2{font-size:clamp(2.2rem,1.5rem + 3vw,3.2rem);transform:skewX(-5deg);transform-origin:left;text-shadow:4px 4px 0 var(--sk-soft)}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:var(--s2)}
+.steps li{counter-increment:s;display:flex;gap:var(--s3);align-items:center}
+.steps li::before{content:counter(s);flex:0 0 30px;height:30px;border:2.5px solid var(--sk-ink);border-radius:50%;background:var(--sk-acc);display:grid;place-items:center;font:italic 900 .95rem var(--font)}
+.filters{display:flex;gap:var(--s2);flex-wrap:wrap;margin:var(--s3) 0}.filters select{width:auto}
+.rooms{display:flex;flex-direction:column;gap:var(--s3)}
+.room{display:grid;grid-template-columns:1fr auto;gap:var(--s2) var(--s3);align-items:center;padding:var(--s3);border:2.5px solid var(--sk-ink);border-radius:var(--sk-r);background:var(--sk-card);box-shadow:var(--sk-sh-s);transition:transform .3s var(--spring),box-shadow .15s}
+.room:hover{transform:translate(-1px,-2px);box-shadow:4px 6px 0 var(--sk-soft)}.room b{font-size:1.1rem}
+.setup{max-width:640px;margin:var(--s5) auto;padding:var(--s4);border:var(--sk-bw) solid var(--sk-ink);border-radius:20px;background:var(--sk-card);box-shadow:var(--sk-sh);animation:rise .5s var(--spring)}
+.foot{margin-top:var(--s5);text-align:center;font-size:.85rem;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:var(--s4);align-items:start}
+.layout.chat-closed{grid-template-columns:minmax(0,1fr)}.layout.chat-closed .chatbox{display:none}
+.chatbox{position:sticky;top:84px}.chatbox .chat-log{height:min(52vh,460px)}
+.chat-log{overflow-y:auto;padding:var(--s2) var(--s3);border:2.5px solid var(--sk-ink);border-radius:12px;background:#f7f6ff}
+.chat-form{flex-wrap:nowrap}.chat-form input{flex:1;min-width:0}
+.msg{margin:4px 0;overflow-wrap:anywhere}.msg b{margin-right:var(--s2)}.msg .tag{margin-right:var(--s2);padding:0 8px}
+.msg.sys{color:var(--muted);font-style:italic;font-size:.95rem}
+@media(min-width:900px) and (max-width:1199px){.layout{grid-template-columns:minmax(0,1fr) 300px}}
+@media(max-width:900px){
+  .grid,.layout{grid-template-columns:minmax(0,1fr)}
+  .chatbox{position:fixed;inset:auto var(--s2) calc(var(--s2) + env(safe-area-inset-bottom)) var(--s2);z-index:40;max-height:78dvh;overflow:auto;padding:var(--s3);box-shadow:8px 9px 0 var(--sk-soft)}
+  .chatbox .chat-log{height:34dvh}
+}
+@media(max-width:560px){
+  .top{gap:var(--s2)}.top .row,.top .me{width:100%}.top .btn{flex:1 1 auto}
+  .panel,.setup{padding:var(--s3)}.room{grid-template-columns:1fr}
+  dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:22px 22px 0 0;overflow-y:auto}
+}
+@media(pointer:coarse){.btn.small{min-height:44px}.check{min-height:48px}.chip{min-height:44px}}

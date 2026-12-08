@@ -17,7 +17,7 @@ export function createBoard({ uid, onReset }) {
   const render = () => {
     clearTimeout(timer); clearInterval(tick);
     if (room.game.phase === 'done' && !room.game.forfeit) { // fin normale : révélation puis résultats
-      if (!reveal) { reveal = createReveal({ uid, onReset }); el.replaceChildren(reveal.el); }
+      if (!reveal) { reveal = createReveal({ uid, code: room.code, onReset }); el.replaceChildren(reveal.el); }
       reveal.update(room); return;
     }
     const g = room.game, s = room.settings, deck = room.deck || [], [p0, p1] = g.players, half = s.cards / 2;

@@ -1,0 +1,48 @@
+/* table de jeu : joueurs, cartes, mise, révélation, graphiques */
+.duel{display:grid;grid-template-columns:1fr auto 1fr;gap:var(--s3);align-items:stretch}
+.vs{align-self:center;font:italic 900 1.4rem var(--font);color:var(--sk-acc);text-shadow:2px 2px 0 var(--sk-ink)}
+.timer{align-self:center;min-width:3.4ch;padding:2px 14px;border:var(--sk-bw) solid var(--sk-ink);border-radius:99px;background:var(--sk-card);text-align:center;font:italic 900 1.5rem var(--font);box-shadow:var(--sk-sh-s)}
+.timer.urgent{background:var(--sk-acc);animation:tick 1s steps(2) infinite}
+.pstrip{--c:var(--sk-soft);padding:var(--s3);border:var(--sk-bw) solid var(--sk-ink);border-left:12px solid var(--c);border-radius:var(--sk-r);background:var(--sk-card);box-shadow:var(--sk-sh-s);transition:transform .35s var(--spring),box-shadow .2s}
+.pstrip.active{transform:translate(-2px,-3px);box-shadow:6px 8px 0 var(--c)}
+.budget{font:italic 900 2rem/1.1 var(--font);text-shadow:3px 3px 0 var(--c)}
+.midzone{gap:var(--s3);min-height:200px}
+.result{padding:var(--s2) var(--s3);border:2.5px solid var(--sk-ink);border-left:10px solid var(--sk-acc);border-radius:12px;background:var(--sk-card);font-weight:800;animation:rise .45s var(--spring)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:var(--s3)}
+.cards.small{grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:var(--s2);margin-top:var(--s2)}
+.card{margin:0;position:relative;display:flex;flex-direction:column;aspect-ratio:3/4;overflow:hidden;border:var(--sk-bw) solid var(--sk-ink);border-radius:14px;background:var(--sk-card);box-shadow:var(--sk-sh-s)}
+.card img,.card .ph{flex:1;min-height:0;width:100%;object-fit:cover;display:flex;align-items:center;justify-content:center;background:var(--sk-soft);font:italic 900 1.7rem var(--font)}
+.card figcaption{padding:5px 7px;border-top:2.5px solid var(--sk-ink);background:var(--sk-card);font-size:.85rem;line-height:1.2;overflow-wrap:anywhere}
+.card.back{align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,var(--sk-pri) 0 9px,var(--sk-soft) 9px 18px);
+  font:italic 900 2.2rem var(--font);color:var(--sk-ink);-webkit-text-stroke:5px #fff;paint-order:stroke fill;cursor:default}
+button.card.back{cursor:pointer;transition:transform .35s var(--spring),box-shadow .15s;padding:0}
+button.card.back:hover{transform:translateY(-6px) rotate(-1.5deg);box-shadow:5px 10px 0 var(--sk-soft)}button.card.back:active{transform:scale(.94)}
+.card.fresh{animation:drop .6s var(--spring)}
+.bidzone{display:grid;grid-template-columns:150px 1fr;gap:var(--s4);align-items:start}.bidzone .card{width:150px}
+.bidzone input[type=number]{max-width:9ch;min-height:54px;text-align:center;font:italic 900 1.7rem var(--font)}
+.chips{display:flex;gap:var(--s2);flex-wrap:wrap}
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
+/* révélation */
+.revcol{display:flex;flex-direction:column;gap:var(--s3)}
+.revcard{--c:var(--sk-soft);flex-direction:row;aspect-ratio:auto;min-height:100px;overflow:visible;border-color:var(--sk-ink);box-shadow:5px 6px 0 var(--c)}
+.revcard img,.revcard .ph{flex:0 0 88px;width:88px;height:auto;min-height:100px;border-radius:11px 0 0 11px;border-right:2.5px solid var(--sk-ink)}
+.revcard figcaption{flex:1;display:flex;flex-direction:column;gap:3px;justify-content:center;padding:var(--s2) var(--s3);border:0}
+.pow{font:italic 900 1.5rem var(--font)}
+.bar{--c:var(--sk-acc);height:12px;border:2.5px solid var(--sk-ink);border-radius:99px;background:var(--sk-track);overflow:hidden}.bar.big{height:20px}
+.bar i{display:block;height:100%;background:var(--c);animation:grow 1.2s var(--spring)}@keyframes grow{from{width:0!important}}
+/* mot d'onomatopée : blanc cerné d'encre, atterrit trop gros, puis rétrécit (jamais de fondu). Remplacé par le vrai canvas Sakuga s'il est chargé. */
+.sfx{position:absolute;right:-6px;top:-28px;z-index:2;pointer-events:none;font:italic 900 2.2rem/1 var(--font);color:#fff;-webkit-text-stroke:7px var(--sk-ink);paint-order:stroke fill;transform:rotate(-8deg) scale(0);animation:sfx-land 1.4s var(--spring) both}
+.sfx.big{right:var(--s4);top:-24px;font-size:3.4rem}.has-fx .sfx{display:none}
+.winner{position:relative}.winner h2{font-size:clamp(1.6rem,1.1rem + 2.6vw,2.6rem);text-shadow:3px 3px 0 var(--sk-soft)}
+.winner .pstrip.active{animation:rise .6s var(--spring)}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:var(--s3)}
+.chart{margin:0;padding:var(--s3);border:var(--sk-bw) solid var(--sk-ink);border-radius:20px;background:var(--sk-card);box-shadow:var(--sk-sh-s)}
+.chart figcaption{margin-bottom:var(--s2);font:italic 800 1.05rem var(--font)}
+.legend{display:flex;gap:var(--s3);margin-bottom:var(--s2);font-size:.9rem}.legend i{display:inline-block;width:14px;height:14px;margin-right:6px;border:2px solid var(--sk-ink);border-radius:4px;vertical-align:-2px}
+@media(max-width:560px){
+  .duel{grid-template-columns:1fr 1fr;gap:var(--s2)}.vs,.timer{grid-column:1/-1;order:3;justify-self:center}
+  .pstrip{padding:var(--s2) var(--s3)}.budget{font-size:1.5rem}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:var(--s2)}.cards.small{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}
+  .bidzone{grid-template-columns:1fr;justify-items:center;text-align:center}.bidzone .stack{width:100%}.bidzone .row{justify-content:center}
+  .revcard img,.revcard .ph{flex-basis:64px;width:64px}.revcard figcaption{font-size:.85rem;padding:var(--s2)}.pow{font-size:1.2rem}.sfx{font-size:1.7rem}
+}

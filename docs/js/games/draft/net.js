@@ -51,3 +51,6 @@ export const saveStats = (uid, gameId, won, total) => runTransaction(ref(db, `us
   if (cur.lastGame === gameId) return undefined;
   return { games: cur.games + 1, wins: cur.wins + (won ? 1 : 0), totalPower: cur.totalPower + total, bestTeam: Math.max(cur.bestTeam || 0, total), lastGame: gameId };
 }).catch(() => {});
+
+/** Écoute directe de l'instant de départ : la révélation ne dépend d'aucun autre écran pour le recevoir. */
+export const watchReveal = (code, cb) => onValue(ref(db, `rooms/${code}/reveal`), s => cb(s.val()));

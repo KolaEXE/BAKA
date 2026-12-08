@@ -4,6 +4,7 @@ import { signInGoogle, saveName } from '../core/auth.js';
 import { UNIVERSES, DEFAULTS, universeLabel } from '../config/constants.js';
 import { createRoom, joinRoom, watchHub } from '../platform/rooms.js';
 import { langSelect } from './lang.js';
+import { BUILD } from '../config/constants.js';
 
 export function renderHub(root, ctx, nav) {
   const { user, profile } = ctx;
@@ -53,7 +54,7 @@ export function renderHub(root, ctx, nav) {
         h('div', { class: 'field' }, h('label', { for: 'code' }, h('span', {}, t('hub.joinByCode'))), codeIn),
         h('button', { class: 'btn', onclick: () => { const c = normCode(codeIn.value); c.length === 5 ? go(c) : toast(t('hub.codeLen'), 'error'); } }, t('hub.join'))),
       h('section', { class: 'panel' }, h('h2', {}, t('hub.publicRooms')), h('div', { class: 'filters' }, fUni, fStat), list)),
-    dlg));
+    h('footer', { class: 'foot' }, `BAKA · ${BUILD}`), dlg));
   return () => stop();
 }
 
