@@ -1,13 +1,11 @@
 import { isConfigured } from './core/firebase.js';
 import { h, friendly, normCode } from './core/utils.js';
 import { t } from './i18n/index.js';
-import { SAKUGA_FX } from './config/constants.js';
 import { installPressFlash } from './ui/fx.js';
+import { loadSakuga } from './ui/sakuga.js';
 
 const app = document.getElementById('app');
 installPressFlash();
-// Effets canvas du site Sakuga (facultatif) : script classique, chargé seulement si SAKUGA_FX est activé (voir README).
-if (SAKUGA_FX) { const s = document.createElement('script'); s.src = 'vendor/button.js'; s.onload = () => document.documentElement.classList.add('has-fx'); document.head.append(s); }
 
 if (!isConfigured) {
   app.replaceChildren(h('div', { class: 'setup stack' }, h('h2', {}, t('setup.noConfigTitle')),
@@ -16,6 +14,7 @@ if (!isConfigured) {
 
 async function boot() {
   try {
+    await loadSakuga(); // composants Sakuga (ou versions simples) définis avant le premier écran
     const { whenUser, loadProfile } = await import('./core/auth.js');
     const { renderHub } = await import('./ui/hub.js');
     const { renderLobby } = await import('./ui/lobby.js');

@@ -8,7 +8,7 @@ import { join, dirname } from 'node:path';
 const here = dirname(fileURLToPath(import.meta.url)), OUT = join(here, '../docs/data/characters');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const readJson = async (p, fallback) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch (e) { if (fallback !== undefined && e.code === 'ENOENT') return fallback; throw new Error(`${p} : ${e.message}`); } };
-export const tokens = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean).sort().join(' ');
+import { makeIndex, findPower } from './match.mjs';
 
 async function gql(query, variables) {
   for (let a = 0; a < 6; a++) {
@@ -41,13 +41,12 @@ async function fetchCharacters(mediaId, pages) {
 async function buildUniverse(u) {
   console.log(`\n== ${u.label}`);
   const power = await readJson(join(here, 'power', `${u.id}.json`), {});
-  const byKey = new Map(Object.entries(power).map(([k, v]) => [tokens(k), { name: k, v }]));
   const all = new Map();
   for (const id of await resolveIds(u)) for (const c of await fetchCharacters(id, u.pages)) if (!all.has(c.id) || all.get(c.id).favourites < c.favourites) all.set(c.id, c);
   const popular = [...all.values()].filter(c => c.favourites >= u.minFavourites).sort((a, b) => b.favourites - a.favourites).slice(0, u.maxCharacters);
-  const chars = [], missing = [], used = new Set();
+  const idx = makeIndex(power, popular), chars = [], missing = [], used = new Set();
   for (const c of popular) {
-    const names = [c.name.full, ...(c.name.alternative || [])].map(tokens), hit = names.map(n => byKey.get(n)).find(Boolean);
+    const hit = findPower(c, idx);
     if (!hit) { missing.push({ name: c.name.full, favourites: c.favourites, anilistId: c.id }); continue; }
     used.add(hit.name);
     chars.push({ id: `${u.id}-${c.id}`, name: c.name.full, image: c.image?.large || null, universe: u.id, power: hit.v, popularity: c.favourites, anilistId: c.id });

@@ -36,13 +36,22 @@ Français, English, Deutsch, Italiano, Español (`docs/js/i18n/*.js`). Choix mé
 Ajouter une langue : créer `xx.js` avec les mêmes clés que `fr.js`, l'importer dans `i18n/index.js` (dictionnaire + liste LANGS).
 Les événements du chat sont stockés comme clés : chaque joueur les lit dans sa langue.
 
-## Style et effets (inspirés de Sakuga VFX)
-Le site reprend le langage visuel de https://sakuga-vfx.vercel.app/gallery/ : deux tons plats + un trait d'encre, ombres décalées pleines, police italique grasse
-(Nunito), accent rose, ressort avec dépassement sur les boutons et cartes, onomatopées (ドン) qui atterrissent trop grosses puis rétrécissent.
-Palette et mesures : `docs/css/tokens.css` (variables `--sk-*` identiques à celles du site Sakuga ; les surcharger re-thématise tout).
-Feuilles : `tokens.css`, `base.css`, `components.css`, `layout.css`, `game.css`.
+## Style, mode sombre et composants Sakuga
+Le site reprend le langage visuel de https://sakuga-vfx.vercel.app/gallery/ (deux tons plats + un trait d'encre, ombres décalées, Nunito italique, accent rose, ressorts).
+Palette et mesures : `docs/css/tokens.css` (variables `--sk-*` identiques à celles de Sakuga ; le bloc `html[data-theme="dark"]` définit le mode sombre,
+choisi avec l'interrupteur de l'en-tête, mémorisé, et par défaut celui du système).
 
-**Vrais effets canvas (facultatif).** Le site fonctionne sans, avec des effets CSS. Pour avoir ceux de Sakuga (étoile d'impact, éclats, lettrage) :
-1. Téléchargez https://sakuga-vfx.vercel.app/button/button.js tel quel et enregistrez-le dans `docs/vendor/button.js` (ne le modifiez pas).
-2. Dans `docs/js/config/constants.js`, mettez `SAKUGA_FX = true`.
-Le fichier est chargé par une balise `<script>` classique ; chaque carte révélée et la victoire déclenchent alors l'impact.
+**Composants Sakuga (les 11).** Bouton, toggle, slider, checkbox, radio, champ, onglets, évaluation, progression, toast et bulle d'aide sont utilisés partout :
+boutons de toute l'interface, interrupteurs et curseurs des paramètres, mise (curseur), onglets de l'accueil et des résultats, barre de progression de la révélation,
+note de fin de partie, notifications, aides « ? ». Les fichiers ne sont pas dans le dépôt : téléchargez-les tels quels avec
+
+    node tools/get-sakuga.mjs
+
+(ils arrivent dans `docs/vendor/`, ne les modifiez pas). Ils sont chargés par des balises `<script>` classiques (`docs/js/ui/sakuga.js`), sauf `toggle.js` (≈ 500 Ko) qui arrive en arrière-plan.
+Un composant absent est remplacé par une version simple qui garde la même API : le site fonctionne, sans les effets. Les effets s'éteignent avec `prefers-reduced-motion`
+(sous Windows : Paramètres > Accessibilité > Effets visuels > Effets d'animation).
+
+## Personnages
+`tools/power/<univers>.json` : puissance /10 000 par personnage (9 univers : One Piece, Naruto, Dragon Ball, Bleach, Jujutsu Kaisen, Hunter x Hunter,
+Demon Slayer, My Hero Academia, Attack on Titan). `node tools/build-characters.mjs` fusionne avec AniList ; l'appariement est tolérant
+(ordre des mots libre, alias AniList, clé d'un seul mot si elle ne désigne qu'un personnage). Il liste les clés sans correspondance et `missing-power.json`.

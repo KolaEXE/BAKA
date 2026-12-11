@@ -3,6 +3,7 @@ import { t } from '../i18n/index.js';
 import { act, serverNow } from '../games/draft/net.js';
 import { teamOf } from '../games/draft/auction.js';
 import { saveStats } from '../games/draft/net.js';
+import { skSlider, prop } from './controls.js';
 import { createReveal } from './reveal.js';
 
 const RPS = { get r() { return t('rps.r'); }, get p() { return t('rps.p'); }, get s() { return t('rps.s'); } };
@@ -56,15 +57,16 @@ export function createBoard({ uid, onReset }) {
       } else {
         const b = g.bid, isPicker = uid === g.turn, mine = uid === b.actor, min = b.price == null ? 0 : b.price + 1, max = g.budgets[uid];
         if (bidSeq !== g.seq) { bidVal = min; bidSeq = g.seq; }
-        const input = h('input', { type: 'number', min, max, step: 1, value: bidVal, 'aria-label': t('board.bidAria'), oninput: e => { bidVal = +e.target.value; } });
-        const setBid = v => { bidVal = Math.max(min, Math.min(max, Math.round(v))); input.value = bidVal; };
+        const input = min < max ? skSlider({ label: t('board.bidAria'), min, max, step: 1, value: bidVal, unit: 'M', oninput: v => { bidVal = v; } }) : null; // min = max : rien à choisir
+        const cur = () => (input ? Number(input.value) || bidVal : min);
+        const setBid = v => { bidVal = Math.max(min, Math.min(max, Math.round(v))); if (input) prop(input, 'value', bidVal); };
         const chip = (l, fn) => h('button', { class: 'chip', type: 'button', onclick: fn }, l);
-        const chips = h('div', { class: 'chips' }, chip(t('board.min'), () => setBid(min)), chip('+10', () => setBid((+input.value || min) + 10)), chip('+50', () => setBid((+input.value || min) + 50)), chip(t('board.all'), () => setBid(max)));
+        const chips = h('div', { class: 'chips' }, chip(t('board.min'), () => setBid(min)), chip('+10', () => setBid(cur() + 10)), chip('+50', () => setBid(cur() + 50)), chip(t('board.all'), () => setBid(max)));
         mid.push(h('div', { class: 'bidzone' }, isPicker ? card(g.pick) : back(null, t('board.hiddenAria')),
           h('div', { class: 'stack' }, h('h3', {}, b.price == null ? t('board.startPrice', { name: name(b.actor) }) : t('board.bidBy', { price: b.price, name: name(b.bidder) })),
             isPicker ? p(t('board.onlyYou')) : p(t('board.hidden')),
-            mine ? h('div', { class: 'stack' }, min <= max ? h('div', { class: 'row' }, input, btn(t(b.price == null ? 'board.propose' : 'board.raise'), () => run({ type: 'bid', uid, amount: Math.round(+input.value) }), 'primary')) : p(t('board.noBudget', { max })),
-              min <= max ? chips : null,
+            mine ? h('div', { class: 'stack' }, min <= max ? h('div', { class: 'stack' }, input || h('b', {}, `${min}M`), btn(t(b.price == null ? 'board.propose' : 'board.raise'), () => run({ type: 'bid', uid, amount: Math.round(cur()) }), 'primary')) : p(t('board.noBudget', { max })),
+              min < max ? chips : null,
               b.price != null ? btn(t('board.fold', { name: name(b.bidder), price: b.price }), () => run({ type: 'fold', uid })) : null) : p(t('board.waitFor', { name: name(b.actor) })))));
       }
     } else { // fin par forfait

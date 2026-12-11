@@ -1,0 +1,178 @@
+{
+ "universe": "attack-on-titan",
+ "label": "Attack on Titan",
+ "generatedAt": "2026-12-11T09:59:29.686Z",
+ "characters": [
+  {
+   "id": "attack-on-titan-40882",
+   "name": "Eren Yeager",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg",
+   "universe": "attack-on-titan",
+   "power": 7100,
+   "popularity": 32200,
+   "anilistId": 40882
+  },
+  {
+   "id": "attack-on-titan-40881",
+   "name": "Mikasa Ackerman",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png",
+   "universe": "attack-on-titan",
+   "power": 3000,
+   "popularity": 25957,
+   "anilistId": 40881
+  },
+  {
+   "id": "attack-on-titan-46494",
+   "name": "Armin Arlert",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png",
+   "universe": "attack-on-titan",
+   "power": 2400,
+   "popularity": 14341,
+   "anilistId": 46494
+  },
+  {
+   "id": "attack-on-titan-71121",
+   "name": "Hange Zoe",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png",
+   "universe": "attack-on-titan",
+   "power": 1700,
+   "popularity": 14079,
+   "anilistId": 71121
+  },
+  {
+   "id": "attack-on-titan-46496",
+   "name": "Erwin Smith",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png",
+   "universe": "attack-on-titan",
+   "power": 1800,
+   "popularity": 13072,
+   "anilistId": 46496
+  },
+  {
+   "id": "attack-on-titan-45887",
+   "name": "Sasha Blouse",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg",
+   "universe": "attack-on-titan",
+   "power": 1400,
+   "popularity": 8280,
+   "anilistId": 45887
+  },
+  {
+   "id": "attack-on-titan-46484",
+   "name": "Reiner Braun",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png",
+   "universe": "attack-on-titan",
+   "power": 3800,
+   "popularity": 7865,
+   "anilistId": 46484
+  },
+  {
+   "id": "attack-on-titan-46498",
+   "name": "Jean Kirstein",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png",
+   "universe": "attack-on-titan",
+   "power": 2000,
+   "popularity": 6315,
+   "anilistId": 46498
+  },
+  {
+   "id": "attack-on-titan-46490",
+   "name": "Annie Leonhart",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg",
+   "universe": "attack-on-titan",
+   "power": 3600,
+   "popularity": 4863,
+   "anilistId": 46490
+  },
+  {
+   "id": "attack-on-titan-71479",
+   "name": "Ymir",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71479-huCD908XIdqv.png",
+   "universe": "attack-on-titan",
+   "power": 3400,
+   "popularity": 3234,
+   "anilistId": 71479
+  },
+  {
+   "id": "attack-on-titan-46486",
+   "name": "Connie Springer",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png",
+   "universe": "attack-on-titan",
+   "power": 1500,
+   "popularity": 2345,
+   "anilistId": 46486
+  },
+  {
+   "id": "attack-on-titan-46488",
+   "name": "Bertolt Hoover",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46488-wm6HvkdkHoZu.jpg",
+   "universe": "attack-on-titan",
+   "power": 3900,
+   "popularity": 769,
+   "anilistId": 46488
+  },
+  {
+   "id": "attack-on-titan-62485",
+   "name": "Dot Pixis",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62485-I0U5Cat3z65K.png",
+   "universe": "attack-on-titan",
+   "power": 700,
+   "popularity": 658,
+   "anilistId": 62485
+  },
+  {
+   "id": "attack-on-titan-62477",
+   "name": "Grisha Yeager",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62477-3AHBGul9bXK8.jpg",
+   "universe": "attack-on-titan",
+   "power": 3300,
+   "popularity": 581,
+   "anilistId": 62477
+  },
+  {
+   "id": "attack-on-titan-62501",
+   "name": "Petra Ral",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n62501-CfTtAAgs64nE.jpg",
+   "universe": "attack-on-titan",
+   "power": 1500,
+   "popularity": 581,
+   "anilistId": 62501
+  },
+  {
+   "id": "attack-on-titan-62479",
+   "name": "Marco Bott",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62479-mYcTkU1RXymL.jpg",
+   "universe": "attack-on-titan",
+   "power": 800,
+   "popularity": 520,
+   "anilistId": 62479
+  },
+  {
+   "id": "attack-on-titan-62475",
+   "name": "Carla Yeager",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n62475-CExspVnLfweu.png",
+   "universe": "attack-on-titan",
+   "power": 100,
+   "popularity": 354,
+   "anilistId": 62475
+  },
+  {
+   "id": "attack-on-titan-84305",
+   "name": "Keith Shadis",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n84305-15nngV5nTUp6.png",
+   "universe": "attack-on-titan",
+   "power": 900,
+   "popularity": 265,
+   "anilistId": 84305
+  },
+  {
+   "id": "attack-on-titan-71119",
+   "name": "Mike Zacharias",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/71119.jpg",
+   "universe": "attack-on-titan",
+   "power": 2300,
+   "popularity": 189,
+   "anilistId": 71119
+  }
+ ]
+}

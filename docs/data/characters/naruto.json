@@ -1,7 +1,7 @@
 {
  "universe": "naruto",
  "label": "Naruto",
- "generatedAt": "2026-12-02T21:00:38.731Z",
+ "generatedAt": "2026-12-11T09:57:10.133Z",
  "characters": [
   {
    "id": "naruto-14",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png",
    "universe": "naruto",
    "power": 5000,
-   "popularity": 22120,
+   "popularity": 22161,
    "anilistId": 14
   },
   {
@@ -18,7 +18,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b85-mkVBh2yjxjmx.png",
    "universe": "naruto",
    "power": 5200,
-   "popularity": 21410,
+   "popularity": 21447,
    "anilistId": 85
   },
   {
@@ -27,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
    "universe": "naruto",
    "power": 7200,
-   "popularity": 18971,
+   "popularity": 19018,
    "anilistId": 17
   },
   {
@@ -36,7 +36,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13-SISLEw1oAD7a.png",
    "universe": "naruto",
    "power": 7000,
-   "popularity": 13609,
+   "popularity": 13641,
    "anilistId": 13
   },
   {
@@ -45,7 +45,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2007-QaesJlIZDifj.jpg",
    "universe": "naruto",
    "power": 2300,
-   "popularity": 8685,
+   "popularity": 8704,
    "anilistId": 2007
   },
   {
@@ -54,7 +54,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png",
    "universe": "naruto",
    "power": 4400,
-   "popularity": 7669,
+   "popularity": 7686,
    "anilistId": 1662
   },
   {
@@ -63,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png",
    "universe": "naruto",
    "power": 4700,
-   "popularity": 6704,
+   "popularity": 6720,
    "anilistId": 2423
   },
   {
@@ -72,7 +72,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png",
    "universe": "naruto",
    "power": 5600,
-   "popularity": 6414,
+   "popularity": 6410,
    "anilistId": 2535
   },
   {
@@ -81,7 +81,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1555-Q41GLTV3FvYF.png",
    "universe": "naruto",
    "power": 2200,
-   "popularity": 6070,
+   "popularity": 6086,
    "anilistId": 1555
   },
   {
@@ -90,7 +90,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png",
    "universe": "naruto",
    "power": 2800,
-   "popularity": 5391,
+   "popularity": 5398,
    "anilistId": 306
   },
   {
@@ -99,7 +99,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png",
    "universe": "naruto",
    "power": 7600,
-   "popularity": 4872,
+   "popularity": 4877,
    "anilistId": 53901
   },
   {
@@ -108,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png",
    "universe": "naruto",
    "power": 3600,
-   "popularity": 2915,
+   "popularity": 2927,
    "anilistId": 145
   },
   {
@@ -117,7 +117,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b307-xieUEdhdTVwQ.png",
    "universe": "naruto",
    "power": 5400,
-   "popularity": 2679,
+   "popularity": 2681,
    "anilistId": 307
   },
   {
@@ -126,8 +126,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1694-TL4obouDwJ7k.jpg",
    "universe": "naruto",
    "power": 2900,
-   "popularity": 2616,
+   "popularity": 2623,
    "anilistId": 1694
+  },
+  {
+   "id": "naruto-2767",
+   "name": "Tsunade Senju",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2767-r61Cj9v8I0wl.png",
+   "universe": "naruto",
+   "power": 4300,
+   "popularity": 2611,
+   "anilistId": 2767
   },
   {
    "id": "naruto-2455",
@@ -144,7 +153,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b728-zHw77BzLzQKT.jpg",
    "universe": "naruto",
    "power": 2300,
-   "popularity": 1860,
+   "popularity": 1865,
    "anilistId": 728
   },
   {
@@ -153,7 +162,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2174-XTX0TtzkZCnO.png",
    "universe": "naruto",
    "power": 2600,
-   "popularity": 1854,
+   "popularity": 1861,
    "anilistId": 2174
   },
   {
@@ -171,8 +180,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1900-Dpd9wVWtlvIx.png",
    "universe": "naruto",
    "power": 2900,
-   "popularity": 1637,
+   "popularity": 1638,
    "anilistId": 1900
+  },
+  {
+   "id": "naruto-7407",
+   "name": "Kurama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7407-D8MYzhbuy8zu.jpg",
+   "universe": "naruto",
+   "power": 6500,
+   "popularity": 1566,
+   "anilistId": 7407
   },
   {
    "id": "naruto-3179",
@@ -182,6 +200,24 @@
    "power": 3100,
    "popularity": 1350,
    "anilistId": 3179
+  },
+  {
+   "id": "naruto-7302",
+   "name": "Kushina Uzumaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7302-KQ6ddZtOkvUf.png",
+   "universe": "naruto",
+   "power": 3500,
+   "popularity": 1115,
+   "anilistId": 7302
+  },
+  {
+   "id": "naruto-1901",
+   "name": "Sai",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1901-vJRGRONNpaiG.jpg",
+   "universe": "naruto",
+   "power": 2200,
+   "popularity": 1099,
+   "anilistId": 1901
   },
   {
    "id": "naruto-12464",
@@ -198,8 +234,26 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2009-H7n38Ns1fr0Y.jpg",
    "universe": "naruto",
    "power": 1900,
-   "popularity": 948,
+   "popularity": 947,
    "anilistId": 2009
+  },
+  {
+   "id": "naruto-22893",
+   "name": "Shisui Uchiha",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22893-j0SxfY656SKv.jpg",
+   "universe": "naruto",
+   "power": 4300,
+   "popularity": 934,
+   "anilistId": 22893
+  },
+  {
+   "id": "naruto-2039",
+   "name": "Haku",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2039-9NXBvh6H15LD.png",
+   "universe": "naruto",
+   "power": 2300,
+   "popularity": 927,
+   "anilistId": 2039
   },
   {
    "id": "naruto-12465",
@@ -207,7 +261,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n12465-y8ByDAvzC5cA.png",
    "universe": "naruto",
    "power": 4800,
-   "popularity": 879,
+   "popularity": 884,
    "anilistId": 12465
   },
   {
@@ -216,8 +270,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3495-dtw0gHa5SOo6.png",
    "universe": "naruto",
    "power": 2000,
-   "popularity": 778,
+   "popularity": 777,
    "anilistId": 3495
+  },
+  {
+   "id": "naruto-3710",
+   "name": "Tenten",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3710-OmDNYKi0Xfjk.png",
+   "universe": "naruto",
+   "power": 2200,
+   "popularity": 777,
+   "anilistId": 3710
   },
   {
    "id": "naruto-18473",
@@ -225,8 +288,35 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18473-AiI3mk28a1Nm.png",
    "universe": "naruto",
    "power": 4300,
-   "popularity": 744,
+   "popularity": 748,
    "anilistId": 18473
+  },
+  {
+   "id": "naruto-2011",
+   "name": "Iruka Umino",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2011-WUBm7wMCA6cE.png",
+   "universe": "naruto",
+   "power": 2400,
+   "popularity": 730,
+   "anilistId": 2011
+  },
+  {
+   "id": "naruto-2792",
+   "name": "Hidan",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2792-lyvtbiT4COp0.jpg",
+   "universe": "naruto",
+   "power": 3200,
+   "popularity": 694,
+   "anilistId": 2792
+  },
+  {
+   "id": "naruto-3438",
+   "name": "Kimimaro Kaguya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3438-h1fxTDdwew0h.png",
+   "universe": "naruto",
+   "power": 3000,
+   "popularity": 644,
+   "anilistId": 3438
   },
   {
    "id": "naruto-2672",
@@ -236,6 +326,33 @@
    "power": 3800,
    "popularity": 614,
    "anilistId": 2672
+  },
+  {
+   "id": "naruto-2006",
+   "name": "Yamato",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2006-FTCz2Eu3cXsI.png",
+   "universe": "naruto",
+   "power": 2800,
+   "popularity": 504,
+   "anilistId": 2006
+  },
+  {
+   "id": "naruto-4775",
+   "name": "Asuma Sarutobi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4775-skviHvjIQHiE.png",
+   "universe": "naruto",
+   "power": 3000,
+   "popularity": 484,
+   "anilistId": 4775
+  },
+  {
+   "id": "naruto-809",
+   "name": "Anko Mitarashi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b809-FhWTN0LFVzRa.png",
+   "universe": "naruto",
+   "power": 2500,
+   "popularity": 447,
+   "anilistId": 809
   },
   {
    "id": "naruto-2405",
@@ -256,13 +373,130 @@
    "anilistId": 3428
   },
   {
+   "id": "naruto-3889",
+   "name": "Konohamaru Sarutobi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3889-gCUewPsRY2kD.png",
+   "universe": "naruto",
+   "power": 1800,
+   "popularity": 390,
+   "anilistId": 3889
+  },
+  {
+   "id": "naruto-1903",
+   "name": "Suigetsu Houzuki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/1903.jpg",
+   "universe": "naruto",
+   "power": 2900,
+   "popularity": 360,
+   "anilistId": 1903
+  },
+  {
+   "id": "naruto-12563",
+   "name": "Hanabi Hyuuga",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12563-RnwbLhX2RIAO.jpg",
+   "universe": "naruto",
+   "power": 1500,
+   "popularity": 348,
+   "anilistId": 12563
+  },
+  {
+   "id": "naruto-4773",
+   "name": "Kurenai Yuuhi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n4773-mfDggINe9pMD.png",
+   "universe": "naruto",
+   "power": 1800,
+   "popularity": 339,
+   "anilistId": 4773
+  },
+  {
    "id": "naruto-7571",
    "name": "Hiruzen Sarutobi",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n7571-fKldLuBWUtCO.png",
    "universe": "naruto",
    "power": 4000,
-   "popularity": 324,
+   "popularity": 323,
    "anilistId": 7571
+  },
+  {
+   "id": "naruto-14082",
+   "name": "Rin Nohara",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14082-AAP0WNST5DRO.jpg",
+   "universe": "naruto",
+   "power": 1500,
+   "popularity": 292,
+   "anilistId": 14082
+  },
+  {
+   "id": "naruto-4223",
+   "name": "Gamabunta",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/4223.jpg",
+   "universe": "naruto",
+   "power": 4300,
+   "popularity": 256,
+   "anilistId": 4223
+  },
+  {
+   "id": "naruto-23478",
+   "name": "Mei Terumi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23478-U7n8YUe2gFDW.png",
+   "universe": "naruto",
+   "power": 3500,
+   "popularity": 256,
+   "anilistId": 23478
+  },
+  {
+   "id": "naruto-4694",
+   "name": "Kankuro",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n4694-2brvNKpdqARU.png",
+   "universe": "naruto",
+   "power": 2500,
+   "popularity": 253,
+   "anilistId": 4694
+  },
+  {
+   "id": "naruto-3178",
+   "name": "Kakuzu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3178-fCqs5wyV0dlJ.jpg",
+   "universe": "naruto",
+   "power": 3600,
+   "popularity": 251,
+   "anilistId": 3178
+  },
+  {
+   "id": "naruto-3151",
+   "name": "Karin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3151-HDcp9mHbUvS7.png",
+   "universe": "naruto",
+   "power": 1400,
+   "popularity": 190,
+   "anilistId": 3151
+  },
+  {
+   "id": "naruto-23219",
+   "name": "Utakata",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23219-eEWDh3idJwit.jpg",
+   "universe": "naruto",
+   "power": 3000,
+   "popularity": 173,
+   "anilistId": 23219
+  },
+  {
+   "id": "naruto-3052",
+   "name": "Tayuya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3052-1V7iclO45tia.png",
+   "universe": "naruto",
+   "power": 1800,
+   "popularity": 155,
+   "anilistId": 3052
+  },
+  {
+   "id": "naruto-3150",
+   "name": "Zetsu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/3150.jpg",
+   "universe": "naruto",
+   "power": 3000,
+   "popularity": 153,
+   "anilistId": 3150
   }
  ]
 }

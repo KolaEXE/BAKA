@@ -1,5 +1,6 @@
 import { h, toast, friendly } from '../core/utils.js';
 import { t } from '../i18n/index.js';
+import { skCheckbox } from './controls.js';
 import { sendMessage, watchChat } from '../platform/chat.js';
 
 const LS_KEY = 'baka.hideSpecChat';
@@ -32,9 +33,11 @@ export function createChat({ code, user, getMe, getSettings, isHost, setGlobalHi
       : h('p', { class: 'msg' }, h('b', {}, m.name), m.role === 'spectator' ? h('span', { class: 'tag' }, t('role.spectator')) : null, ' ', m.text)));
     if (stick) log.scrollTop = log.scrollHeight;
   };
+  let ck = ''; // reconstruit seulement quand l'état change (sinon les cases clignoteraient à chaque événement de la room)
   const controls = () => {
-    const s = getSettings();
-    const box = (label, checked, onchange) => { const i = h('input', { type: 'checkbox', checked, onchange: () => onchange(i.checked) }); return h('label', { class: 'check' }, i, label); };
+    const s = getSettings(), key = `${isHost()}|${!!s.hideSpecChat}|${localHide}`;
+    if (key === ck) return; ck = key;
+    const box = (label, checked, onchange) => skCheckbox({ label, checked, onchange });
     ctl.replaceChildren(...[
       box(t('chat.hideMe'), localHide, v => { localHide = v; writeLocal(v); render(); }),
       isHost() ? box(t('chat.hideAll'), !!s.hideSpecChat, v => setGlobalHide(v).catch(x => toast(friendly(x), 'error'))) : null,

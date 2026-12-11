@@ -1,6 +1,12 @@
 import { t } from '../i18n/index.js';
 /** Crée un élément DOM : h('div', {class:'x', onclick:fn}, enfants…) */
 export const h = (tag, props = {}, ...kids) => {
+  // Les boutons .btn deviennent des <sakuga-button> : « primary » = bouton principal, sinon variante discrète.
+  if (tag === 'button' && /\bbtn\b/.test(props?.class || '')) {
+    const c = props.class;
+    props = { ...props, class: /\bsmall\b/.test(c) ? 'small' : '', ...(/\bprimary\b/.test(c) ? {} : { variant: 'secondary' }) };
+    tag = 'sakuga-button';
+  }
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(props || {})) {
     if (k === 'class') e.className = v;
@@ -19,10 +25,13 @@ export async function sha256(s) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
+/** Notification : composant <sakuga-toast> (créé à la demande), message lu à voix haute par les lecteurs d'écran. */
 export function toast(msg, kind = 'info') {
-  const t = h('div', { class: `toast ${kind}`, role: kind === 'error' ? 'alert' : 'status' }, msg);
-  document.getElementById('toasts').append(t);
-  setTimeout(() => t.remove(), 4500);
+  let el = document.querySelector('sakuga-toast');
+  if (!el) { el = document.createElement('sakuga-toast'); document.body.append(el); }
+  el.setAttribute('duration', kind === 'error' ? '5' : '2.6');
+  el.classList.toggle('error', kind === 'error');
+  customElements.whenDefined('sakuga-toast').then(() => el.show(msg));
 }
 export class AppError extends Error {}
 /** Message lisible dans la langue de l'utilisateur. */

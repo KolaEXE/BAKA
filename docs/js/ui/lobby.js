@@ -5,7 +5,8 @@ import { createChat } from './chat.js';
 import { createBoard } from './board.js';
 import { createSettings } from './settings.js';
 import { renderJoin } from './join.js';
-import { langSelect } from './lang.js';
+import { prefs } from './prefs.js';
+import { skRadio, tip } from './controls.js';
 import { createBotRunner } from '../games/draft/bot/bot.js';
 import { startGame, resetToLobby } from '../games/draft/net.js';
 
@@ -22,8 +23,8 @@ export function renderLobby(root, ctx, code, nav) {
     const bot = gamers.find(([, p]) => p.bot);
     if (bot) return [h('button', { class: 'btn small', onclick: () => removeBot(code, bot[0]).catch(e => toast(friendly(e), 'error')) }, t('bot.remove'))];
     if (ready) return [];
-    const sel = h('select', { 'aria-label': t('bot.levelAria'), onchange: () => { botLevel = sel.value; } }, BOT_LEVELS.map(v => h('option', { value: v, selected: v === botLevel }, t('level.' + v))));
-    return [h('div', { class: 'row' }, sel, h('button', { class: 'btn small', onclick: () => addBot(code, botLevel).catch(e => toast(friendly(e), 'error')) }, t('bot.add')))];
+    const radio = skRadio({ label: t('bot.levelAria'), options: BOT_LEVELS.map(v => [v, t('level.' + v)]), value: botLevel, onchange: v => { botLevel = v; } });
+    return [h('div', { class: 'ctl' }, h('span', { class: 'ctl-l' }, t('bot.levelAria'), tip('tip.bot')), radio), h('button', { class: 'btn small', onclick: () => addBot(code, botLevel).catch(e => toast(friendly(e), 'error')) }, t('bot.add'))];
   };
 
   const banner = h('div', { class: 'banner', role: 'status', hidden: true }, t('conn.lost'));
@@ -38,11 +39,11 @@ export function renderLobby(root, ctx, code, nav) {
   const applyChat = () => { layout.classList.toggle('chat-closed', !chatOpen); chatBtn.textContent = t(chatOpen ? 'chat.hide' : 'chat.show'); };
   const drawCrumb = () => crumb.replaceChildren(h('a', { class: 'logo', href: '#/' }, 'BAKA'), h('span', { class: 'sep' }, '/'), h('span', { class: 'muted' }, t('crumb.room')), h('span', { class: 'sep' }, '/'),
     h('button', { class: `codebtn ${codeHidden ? 'blur' : ''}`, title: t('link.copy'), onclick: copyLink }, code),
-    h('button', { class: 'btn small', onclick: () => { codeHidden = !codeHidden; drawCrumb(); } }, t(codeHidden ? 'code.show' : 'code.hide')));
+    h('button', { class: 'btn small', title: t(codeHidden ? 'code.show' : 'code.hide'), onclick: () => { codeHidden = !codeHidden; drawCrumb(); } }, codeHidden ? '👁' : '🙈'));
   // Quitter : on coupe d'abord la présence et on bloque tout redessin, sinon l'écran « rejoindre » ré-inscrirait le joueur.
   const leave = async () => { leaving = true; stopPresence?.(); stopPresence = null; try { await leaveRoom(code, uid); } catch (e) { toast(friendly(e), 'error'); } nav('/'); };
   const shell = h('div', { class: 'wrap' }, banner, h('header', { class: 'top' }, crumb,
-    h('div', { class: 'row' }, langSelect(), chatBtn, h('button', { class: 'btn', onclick: leave }, t('room.leave')))), layout);
+    h('div', { class: 'row' }, prefs(), chatBtn, h('button', { class: 'btn', onclick: leave }, t('room.leave')))), layout);
   applyChat(); drawCrumb();
 
   let bannerTimer = null; // bandeau seulement si la coupure dure plus d'1,5 s

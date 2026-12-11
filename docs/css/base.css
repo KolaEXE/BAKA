@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:80px;color-scheme:light}
 body{margin:0;min-height:100vh;color:var(--sk-ink);font:600 1.0625rem/1.5 var(--font);background-color:var(--sk-bg);
-  background-image:radial-gradient(rgba(143,141,247,.3) 1.2px,transparent 1.6px);background-size:18px 18px;overflow-x:hidden}
+  background-image:radial-gradient(var(--bg-dots) 1.2px,transparent 1.6px);background-size:18px 18px;overflow-x:hidden;overscroll-behavior-y:contain;transition:background-color .3s,color .3s}
 h1,h2,h3{margin:0;font-style:italic;font-weight:800;line-height:1.1;letter-spacing:-.01em}
 h2{font-size:clamp(1.35rem,1rem + 1.4vw,1.8rem)} h3{font-size:1.15rem}
 p{margin:0}
@@ -13,7 +13,7 @@ button{cursor:pointer}
 .stack{display:flex;flex-direction:column;gap:var(--s3)}
 .row{display:flex;gap:var(--s2);align-items:center;flex-wrap:wrap}.row.between{justify-content:space-between}
 .muted{color:var(--muted)}
-.empty{padding:var(--s4);text-align:center;color:var(--muted);border:3px dashed var(--sk-soft);border-radius:var(--sk-r);background:rgba(255,255,255,.6)}
+.empty{padding:var(--s4);text-align:center;color:var(--muted);border:3px dashed var(--sk-soft);border-radius:var(--sk-r);background:var(--empty-bg)}
 @keyframes rise{from{transform:translateY(14px) scale(.97)}60%{transform:translateY(-3px) scale(1.01)}to{transform:none}}
 @keyframes drop{0%{transform:scale(1.35) rotate(-5deg)}55%{transform:scale(.94) rotate(1.5deg)}100%{transform:none}}
 @keyframes sfx-land{0%{transform:scale(.2) rotate(-8deg)}22%{transform:scale(1.3) rotate(-8deg)}38%{transform:scale(1) rotate(-8deg)}78%{transform:scale(1) rotate(-6deg)}100%{transform:scale(0) rotate(-8deg)}}

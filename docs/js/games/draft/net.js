@@ -52,5 +52,8 @@ export const saveStats = (uid, gameId, won, total) => runTransaction(ref(db, `us
   return { games: cur.games + 1, wins: cur.wins + (won ? 1 : 0), totalPower: cur.totalPower + total, bestTeam: Math.max(cur.bestTeam || 0, total), lastGame: gameId };
 }).catch(() => {});
 
+/** Note de la partie (0 à 5) enregistrée sur le profil. */
+export const saveRating = (uid, gameId, n) => update(ref(db, `users/${uid}/ratings`), { [gameId]: n }).catch(() => {});
+
 /** Écoute directe de l'instant de départ : la révélation ne dépend d'aucun autre écran pour le recevoir. */
 export const watchReveal = (code, cb) => onValue(ref(db, `rooms/${code}/reveal`), s => cb(s.val()));

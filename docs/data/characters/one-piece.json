@@ -1,7 +1,7 @@
 {
  "universe": "one-piece",
  "label": "One Piece",
- "generatedAt": "2026-12-02T21:00:29.788Z",
+ "generatedAt": "2026-12-11T09:56:57.978Z",
  "characters": [
   {
    "id": "one-piece-62",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png",
    "universe": "one-piece",
    "power": 5600,
-   "popularity": 28943,
+   "popularity": 28971,
    "anilistId": 62
   },
   {
@@ -18,7 +18,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png",
    "universe": "one-piece",
    "power": 4900,
-   "popularity": 15389,
+   "popularity": 15407,
    "anilistId": 305
   },
   {
@@ -27,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png",
    "universe": "one-piece",
    "power": 2300,
-   "popularity": 14930,
+   "popularity": 14966,
    "anilistId": 61
   },
   {
@@ -36,7 +36,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png",
    "universe": "one-piece",
    "power": 1100,
-   "popularity": 10266,
+   "popularity": 10289,
    "anilistId": 723
   },
   {
@@ -45,7 +45,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg",
    "universe": "one-piece",
    "power": 1700,
-   "popularity": 8787,
+   "popularity": 8801,
    "anilistId": 309
   },
   {
@@ -54,7 +54,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg",
    "universe": "one-piece",
    "power": 1500,
-   "popularity": 6711,
+   "popularity": 6717,
    "anilistId": 724
   },
   {
@@ -63,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b727-wUJx7M1z5xON.png",
    "universe": "one-piece",
    "power": 5800,
-   "popularity": 5869,
+   "popularity": 5884,
    "anilistId": 727
   },
   {
@@ -72,7 +72,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5627-av8oD3zhKvDl.png",
    "universe": "one-piece",
    "power": 2000,
-   "popularity": 5102,
+   "popularity": 5108,
    "anilistId": 5627
   },
   {
@@ -81,7 +81,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16342-kVOF6V5Q94go.png",
    "universe": "one-piece",
    "power": 3900,
-   "popularity": 4803,
+   "popularity": 4811,
    "anilistId": 16342
   },
   {
@@ -90,7 +90,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2754-B4gGSlNYgsyh.jpg",
    "universe": "one-piece",
    "power": 4000,
-   "popularity": 4334,
+   "popularity": 4345,
    "anilistId": 2754
   },
   {
@@ -99,7 +99,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg",
    "universe": "one-piece",
    "power": 6300,
-   "popularity": 4155,
+   "popularity": 4163,
    "anilistId": 2751
   },
   {
@@ -108,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png",
    "universe": "one-piece",
    "power": 2300,
-   "popularity": 4076,
+   "popularity": 4089,
    "anilistId": 64
   },
   {
@@ -117,8 +117,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18938-yZANEfjsVhW4.png",
    "universe": "one-piece",
    "power": 4500,
-   "popularity": 2896,
+   "popularity": 2899,
    "anilistId": 18938
+  },
+  {
+   "id": "one-piece-124077",
+   "name": "Katakuri Charlotte",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124077-TODX2ThCdyx2.png",
+   "universe": "one-piece",
+   "power": 4300,
+   "popularity": 2612,
+   "anilistId": 124077
   },
   {
    "id": "one-piece-32893",
@@ -126,7 +135,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32893-3weZS61cdwLD.png",
    "universe": "one-piece",
    "power": 4700,
-   "popularity": 2420,
+   "popularity": 2422,
    "anilistId": 32893
   },
   {
@@ -135,7 +144,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png",
    "universe": "one-piece",
    "power": 5600,
-   "popularity": 2403,
+   "popularity": 2407,
    "anilistId": 2064
   },
   {
@@ -144,7 +153,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176840-8KRqXXLJeLOg.png",
    "universe": "one-piece",
    "power": 4700,
-   "popularity": 2378,
+   "popularity": 2383,
    "anilistId": 176840
   },
   {
@@ -153,7 +162,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n725-g04AaiaK5f9B.png",
    "universe": "one-piece",
    "power": 1600,
-   "popularity": 2133,
+   "popularity": 2136,
    "anilistId": 725
   },
   {
@@ -171,7 +180,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2749-e8ebEBN1SlS2.png",
    "universe": "one-piece",
    "power": 3400,
-   "popularity": 2004,
+   "popularity": 2013,
    "anilistId": 2749
   },
   {
@@ -180,7 +189,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2752-0ENS2a39muDz.png",
    "universe": "one-piece",
    "power": 5400,
-   "popularity": 1820,
+   "popularity": 1822,
    "anilistId": 2752
   },
   {
@@ -189,7 +198,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7453-c3MArieFBs9w.png",
    "universe": "one-piece",
    "power": 4000,
-   "popularity": 1655,
+   "popularity": 1664,
    "anilistId": 7453
   },
   {
@@ -198,7 +207,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17142-OXOpztWZIE2A.png",
    "universe": "one-piece",
    "power": 5300,
-   "popularity": 1486,
+   "popularity": 1488,
    "anilistId": 17142
   },
   {
@@ -207,7 +216,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2753-Y2ja8Pl6PRs0.jpg",
    "universe": "one-piece",
    "power": 2900,
-   "popularity": 1390,
+   "popularity": 1394,
    "anilistId": 2753
   },
   {
@@ -216,8 +225,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b149797-UmdR7up3kgoK.png",
    "universe": "one-piece",
    "power": 4800,
-   "popularity": 1252,
+   "popularity": 1255,
    "anilistId": 149797
+  },
+  {
+   "id": "one-piece-9323",
+   "name": "Marco",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9323-tGArly93xBZv.png",
+   "universe": "one-piece",
+   "power": 4200,
+   "popularity": 1039,
+   "anilistId": 9323
   },
   {
    "id": "one-piece-14989",
@@ -225,7 +243,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14989-uykLqnBTdAc2.jpg",
    "universe": "one-piece",
    "power": 4200,
-   "popularity": 1025,
+   "popularity": 1029,
    "anilistId": 14989
   },
   {
@@ -234,8 +252,35 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1541-6c8RouunoL88.jpg",
    "universe": "one-piece",
    "power": 3300,
-   "popularity": 858,
+   "popularity": 861,
    "anilistId": 1541
+  },
+  {
+   "id": "one-piece-85647",
+   "name": "Bartolomeo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n85647-WfwG1ixb2qZL.png",
+   "universe": "one-piece",
+   "power": 2400,
+   "popularity": 846,
+   "anilistId": 85647
+  },
+  {
+   "id": "one-piece-20295",
+   "name": "Jewelry Bonney",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20295-LqpG4Y3HkKxu.png",
+   "universe": "one-piece",
+   "power": 2100,
+   "popularity": 791,
+   "anilistId": 20295
+  },
+  {
+   "id": "one-piece-126179",
+   "name": "Carrot",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126179-bxjxEfrqtiuN.png",
+   "universe": "one-piece",
+   "power": 1500,
+   "popularity": 712,
+   "anilistId": 126179
   },
   {
    "id": "one-piece-21093",
@@ -243,8 +288,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21093-Pc4kOjUn3ZkZ.png",
    "universe": "one-piece",
    "power": 5300,
-   "popularity": 707,
+   "popularity": 709,
    "anilistId": 21093
+  },
+  {
+   "id": "one-piece-12361",
+   "name": "Koby",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12361-H0SmgKxZ9T61.png",
+   "universe": "one-piece",
+   "power": 1700,
+   "popularity": 694,
+   "anilistId": 12361
   },
   {
    "id": "one-piece-5677",
@@ -252,8 +306,134 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5677-ZrZunVe7Kq5P.png",
    "universe": "one-piece",
    "power": 3700,
-   "popularity": 612,
+   "popularity": 614,
    "anilistId": 5677
+  },
+  {
+   "id": "one-piece-17492",
+   "name": "Bepo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17492-PCFNvded635o.png",
+   "universe": "one-piece",
+   "power": 1800,
+   "popularity": 461,
+   "anilistId": 17492
+  },
+  {
+   "id": "one-piece-2750",
+   "name": "Tashigi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2750-j3Rf9SC37ehT.jpg",
+   "universe": "one-piece",
+   "power": 1200,
+   "popularity": 439,
+   "anilistId": 2750
+  },
+  {
+   "id": "one-piece-40273",
+   "name": "Shirahoshi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/40273.jpg",
+   "universe": "one-piece",
+   "power": 2000,
+   "popularity": 395,
+   "anilistId": 40273
+  },
+  {
+   "id": "one-piece-172135",
+   "name": "Ulti",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b172135-YT7F61sARuG5.png",
+   "universe": "one-piece",
+   "power": 2400,
+   "popularity": 312,
+   "anilistId": 172135
+  },
+  {
+   "id": "one-piece-85651",
+   "name": "Rebecca",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b85651-4Xxt9NtEWjju.jpg",
+   "universe": "one-piece",
+   "power": 700,
+   "popularity": 302,
+   "anilistId": 85651
+  },
+  {
+   "id": "one-piece-22687",
+   "name": "Sakazuki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22687-tCQVpj6wZhRk.jpg",
+   "universe": "one-piece",
+   "power": 5500,
+   "popularity": 260,
+   "anilistId": 22687
+  },
+  {
+   "id": "one-piece-18827",
+   "name": "Killer",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18827-uvYXjeffe0gW.png",
+   "universe": "one-piece",
+   "power": 2500,
+   "popularity": 250,
+   "anilistId": 18827
+  },
+  {
+   "id": "one-piece-54495",
+   "name": "Linlin Charlotte",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b54495-3x1TzSzPEOLd.jpg",
+   "universe": "one-piece",
+   "power": 5900,
+   "popularity": 217,
+   "anilistId": 54495
+  },
+  {
+   "id": "one-piece-126109",
+   "name": "Kyros",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126109-aMp1clod63vA.jpg",
+   "universe": "one-piece",
+   "power": 2200,
+   "popularity": 196,
+   "anilistId": 126109
+  },
+  {
+   "id": "one-piece-6183",
+   "name": "Kaku",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6183-gmHoUzp8Eh8E.png",
+   "universe": "one-piece",
+   "power": 2500,
+   "popularity": 183,
+   "anilistId": 6183
+  },
+  {
+   "id": "one-piece-85649",
+   "name": "Cavendish",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n85649-c73lmX9J1dMq.jpg",
+   "universe": "one-piece",
+   "power": 2900,
+   "popularity": 176,
+   "anilistId": 85649
+  },
+  {
+   "id": "one-piece-130416",
+   "name": "King",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130416-viDCE52yqITx.png",
+   "universe": "one-piece",
+   "power": 4200,
+   "popularity": 174,
+   "anilistId": 130416
+  },
+  {
+   "id": "one-piece-35286",
+   "name": "Izou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b35286-8mzkLDbXLEz0.jpg",
+   "universe": "one-piece",
+   "power": 2800,
+   "popularity": 173,
+   "anilistId": 35286
+  },
+  {
+   "id": "one-piece-126184",
+   "name": "Momonosuke Kouzuki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126184-QZ8JNecT5wQc.png",
+   "universe": "one-piece",
+   "power": 1500,
+   "popularity": 155,
+   "anilistId": 126184
   }
  ]
 }
