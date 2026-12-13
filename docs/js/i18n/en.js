@@ -17,7 +17,7 @@ export default {
   "auth.google": "Sign in with Google", "auth.googleLinked": "Google account linked", "auth.googleOk": "Signed in with Google. Your profile is kept.",
   "nav.leaderboard": "Leaderboard",
   "hub.nickname": "Nickname", "hub.codePh": "Code (e.g. K7P2X)", "hub.loadingRooms": "Loading rooms…", "hub.allUniverses": "All universes", "hub.filterUniverse": "Filter by universe", "hub.filterStatus": "Filter by status", "hub.roomInfo": "{uni} · Players {players}/{max} · Spectators {specs}", "hub.join": "Join",
-  "hub.noRooms": "No public rooms. Create the first one and invite your friends.", "hub.tagline": "Bid on characters without seeing their power. The stats are revealed at the end.",
+  "hub.noRooms": "No public rooms. Create the first one and invite your friends.", "hub.title": "Your favorite worlds. One arena.", "hub.profileEyebrow": "Your profile", "hub.profileTitle": "Step into the arena", "hub.roomsEyebrow": "Live now", "hub.tagline": "Bid on characters without seeing their power. The stats are revealed at the end.",
   "hub.step1": "Pick a face-down card", "hub.step2": "Bid without knowing its power", "hub.step3": "Stats are revealed at the end",
   "hub.create": "Create a room", "hub.joinByCode": "Join with a code", "hub.codeLen": "The code has 5 characters.", "hub.publicRooms": "Public rooms",
   "dlg.title": "New room", "dlg.name": "Room name", "dlg.namePh": "My room", "dlg.universe": "Universe", "dlg.cards": "Cards (even)", "dlg.budget": "Budget (M)", "dlg.spectators": "Allow spectators", "dlg.public": "Public room", "dlg.timer": "Enable timer",

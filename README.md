@@ -37,9 +37,9 @@ Ajouter une langue : créer `xx.js` avec les mêmes clés que `fr.js`, l'importe
 Les événements du chat sont stockés comme clés : chaque joueur les lit dans sa langue.
 
 ## Style, mode sombre et composants Sakuga
-Le site reprend le langage visuel de https://sakuga-vfx.vercel.app/gallery/ (deux tons plats + un trait d'encre, ombres décalées, Nunito italique, accent rose, ressorts).
-Palette et mesures : `docs/css/tokens.css` (variables `--sk-*` identiques à celles de Sakuga ; le bloc `html[data-theme="dark"]` définit le mode sombre,
-choisi avec l'interrupteur de l'en-tête, mémorisé, et par défaut celui du système).
+L'interface s'inspire de https://sakuga-vfx.vercel.app/gallery/ en gardant ses effets de ressort et d'impact pour les interactions et le jeu, avec une palette lavande/rose, une typographie nette, des surfaces légères et des contours fins. L'accueil met en avant la création et la découverte de rooms ; les mises en page s'adaptent aux écrans mobiles.
+Palette et mesures : `docs/css/tokens.css` (variables `--sk-*` compatibles avec Sakuga) ; `docs/css/polish.css` harmonise les composants dans les vues du site. Le bloc `html[data-theme="dark"]` définit le mode sombre,
+choisi avec l'interrupteur de l'en-tête, mémorisé, et par défaut celui du système.
 
 **Composants Sakuga (les 11).** Bouton, toggle, slider, checkbox, radio, champ, onglets, évaluation, progression, toast et bulle d'aide sont utilisés partout :
 boutons de toute l'interface, interrupteurs et curseurs des paramètres, mise (curseur), onglets de l'accueil et des résultats, barre de progression de la révélation,

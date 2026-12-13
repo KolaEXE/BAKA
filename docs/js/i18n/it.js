@@ -17,7 +17,7 @@ export default {
   "auth.google": "Accedi con Google", "auth.googleLinked": "Account Google collegato", "auth.googleOk": "Accesso con Google effettuato. Il tuo profilo è conservato.",
   "nav.leaderboard": "Classifica",
   "hub.nickname": "Nickname", "hub.codePh": "Codice (es. K7P2X)", "hub.loadingRooms": "Caricamento stanze…", "hub.allUniverses": "Tutti gli universi", "hub.filterUniverse": "Filtra per universo", "hub.filterStatus": "Filtra per stato", "hub.roomInfo": "{uni} · Giocatori {players}/{max} · Spettatori {specs}", "hub.join": "Unisciti",
-  "hub.noRooms": "Nessuna stanza pubblica. Crea la prima e invita i tuoi amici.", "hub.tagline": "Fai offerte sui personaggi senza vederne la potenza. Le statistiche vengono rivelate alla fine.",
+  "hub.noRooms": "Nessuna stanza pubblica. Crea la prima e invita i tuoi amici.", "hub.title": "I tuoi mondi preferiti. Una sola arena.", "hub.profileEyebrow": "Il tuo profilo", "hub.profileTitle": "Entra nell'arena", "hub.roomsEyebrow": "In diretta", "hub.tagline": "Fai offerte sui personaggi senza vederne la potenza. Le statistiche vengono rivelate alla fine.",
   "hub.step1": "Scegli una carta coperta", "hub.step2": "Punta senza conoscerne la potenza", "hub.step3": "Le statistiche sono rivelate alla fine",
   "hub.create": "Crea una stanza", "hub.joinByCode": "Entra con un codice", "hub.codeLen": "Il codice ha 5 caratteri.", "hub.publicRooms": "Stanze pubbliche",
   "dlg.title": "Nuova stanza", "dlg.name": "Nome della stanza", "dlg.namePh": "La mia stanza", "dlg.universe": "Universo", "dlg.cards": "Carte (pari)", "dlg.budget": "Budget (M)", "dlg.spectators": "Consenti spettatori", "dlg.public": "Stanza pubblica", "dlg.timer": "Attiva il timer",

@@ -42,17 +42,46 @@ export function renderHub(root, ctx, nav) {
     nav(`/room/${code}`);
   });
 
-  root.replaceChildren(h('div', { class: 'wrap' },
-    h('header', { class: 'top' }, h('a', { class: 'logo', href: '#/' }, 'BAKA'), h('div', { class: 'me' }, prefs(), h('a', { class: 'btn small', href: '#/classement' }, t('nav.leaderboard')))),
-    h('div', { class: 'grid' },
-      h('section', { class: 'panel stack hero' },
-        h('h2', {}, 'Draft'), h('p', { class: 'muted' }, t('hub.tagline')),
-        h('ol', { class: 'steps' }, ['hub.step1', 'hub.step2', 'hub.step3'].map(k => h('li', {}, t(k)))),
-        nameIn, googleBtn,
-        h('button', { class: 'btn primary', onclick: () => dlg.showModal() }, t('hub.create')),
-        codeIn, h('button', { class: 'btn', onclick: joinByCode }, t('hub.join'))),
-      h('section', { class: 'panel' }, h('h2', {}, t('hub.publicRooms')), h('div', { class: 'filters' }, fUni, fStat), list)),
-    h('footer', { class: 'foot' }, `BAKA · ${BUILD}`), dlg));
+  const heroArt = h('div', { class: 'hero-art', 'aria-hidden': 'true' },
+    h('span', { class: 'art-kicker' }, 'BAKA / 01'),
+    h('div', { class: 'art-orbit' }),
+    h('div', { class: 'art-card art-card-back' }, h('span', {}, '影'), h('i', {})),
+    h('div', { class: 'art-card art-card-front' }, h('small', {}, 'ANIME DRAFT'), h('b', {}, '???'), h('span', {}, 'POWER UNKNOWN')),
+    h('span', { class: 'art-sfx' }, 'ドン!'),
+    h('span', { class: 'art-caption' }, 'PICK · BID · REVEAL'));
+
+  root.replaceChildren(h('div', { class: 'wrap hub-wrap' },
+    h('header', { class: 'top site-header' },
+      h('a', { class: 'logo', href: '#/', 'aria-label': 'BAKA' }, h('span', { class: 'logo-mark' }, 'B'), 'BAKA'),
+      h('div', { class: 'header-actions' }, h('a', { class: 'btn small leaderboard-link', href: '#/classement' }, t('nav.leaderboard')), prefs())),
+    h('main', { class: 'hub-main' },
+      h('section', { class: 'hub-hero' },
+        h('div', { class: 'hero-copy' },
+          h('span', { class: 'eyebrow' }, 'DRAFT  /  ANIME × MANGA'),
+          h('h1', {}, t('hub.title')),
+          h('p', { class: 'hero-lead' }, t('hub.tagline')),
+          h('div', { class: 'hero-actions' },
+            h('button', { class: 'btn primary', onclick: () => dlg.showModal() }, t('hub.create')),
+            h('button', { class: 'text-link', type: 'button', onclick: () => document.getElementById('rooms')?.scrollIntoView({ behavior: 'smooth' }) },
+              t('hub.publicRooms'), h('span', { 'aria-hidden': 'true' }, ' ↘'))),
+          h('ol', { class: 'steps' }, ['hub.step1', 'hub.step2', 'hub.step3'].map((k, i) => h('li', {}, h('span', { class: 'step-num' }, `0${i + 1}`), h('span', {}, t(k))))),
+        ),
+        heroArt),
+      h('div', { class: 'hub-columns' },
+        h('section', { class: 'panel stack profile-panel' },
+          h('div', { class: 'section-heading' }, h('span', { class: 'eyebrow' }, t('hub.profileEyebrow')), h('h2', {}, t('hub.profileTitle'))),
+          nameIn,
+          googleBtn,
+          h('div', { class: 'panel-divider' }),
+          h('div', { class: 'join-heading' }, h('h3', {}, t('hub.joinByCode')), h('span', { class: 'join-icon', 'aria-hidden': 'true' }, '↗')),
+          h('div', { class: 'join-row' }, codeIn, h('button', { class: 'btn join-btn', onclick: joinByCode, 'aria-label': t('hub.join') }, '→'))),
+        h('section', { class: 'panel rooms-panel', id: 'rooms' },
+          h('div', { class: 'rooms-heading' }, h('div', {}, h('span', { class: 'eyebrow' }, t('hub.roomsEyebrow')), h('h2', {}, t('hub.publicRooms'))),
+            h('span', { class: 'live-mark', 'aria-hidden': 'true' }, h('i', {}), 'LIVE')),
+          h('div', { class: 'filters' }, fUni, fStat), list)),
+    ),
+    h('footer', { class: 'foot' }, h('span', {}, `BAKA · ${BUILD}`)),
+    dlg));
   return () => stop();
 }
 

@@ -17,7 +17,7 @@ export default {
   "auth.google": "Iniciar sesión con Google", "auth.googleLinked": "Cuenta de Google vinculada", "auth.googleOk": "Sesión iniciada con Google. Tu perfil se conserva.",
   "nav.leaderboard": "Clasificación",
   "hub.nickname": "Apodo", "hub.codePh": "Código (p. ej. K7P2X)", "hub.loadingRooms": "Cargando salas…", "hub.allUniverses": "Todos los universos", "hub.filterUniverse": "Filtrar por universo", "hub.filterStatus": "Filtrar por estado", "hub.roomInfo": "{uni} · Jugadores {players}/{max} · Espectadores {specs}", "hub.join": "Unirse",
-  "hub.noRooms": "No hay salas públicas. Crea la primera e invita a tus amigos.", "hub.tagline": "Puja por personajes sin ver su poder. Las estadísticas se revelan al final.",
+  "hub.noRooms": "No hay salas públicas. Crea la primera e invita a tus amigos.", "hub.title": "Tus mundos favoritos. Una sola arena.", "hub.profileEyebrow": "Tu perfil", "hub.profileTitle": "Entra en la arena", "hub.roomsEyebrow": "En directo", "hub.tagline": "Puja por personajes sin ver su poder. Las estadísticas se revelan al final.",
   "hub.step1": "Elige una carta boca abajo", "hub.step2": "Puja sin conocer su poder", "hub.step3": "Las estadísticas se revelan al final",
   "hub.create": "Crear una sala", "hub.joinByCode": "Unirse con un código", "hub.codeLen": "El código tiene 5 caracteres.", "hub.publicRooms": "Salas públicas",
   "dlg.title": "Nueva sala", "dlg.name": "Nombre de la sala", "dlg.namePh": "Mi sala", "dlg.universe": "Universo", "dlg.cards": "Cartas (par)", "dlg.budget": "Presupuesto (M)", "dlg.spectators": "Permitir espectadores", "dlg.public": "Sala pública", "dlg.timer": "Activar el temporizador",

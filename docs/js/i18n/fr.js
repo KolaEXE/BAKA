@@ -17,7 +17,7 @@ export default {
   "auth.google": "Se connecter avec Google", "auth.googleLinked": "Compte Google lié", "auth.googleOk": "Connecté avec Google. Ton profil est conservé.",
   "nav.leaderboard": "Classement",
   "hub.nickname": "Pseudo", "hub.codePh": "Code (ex. K7P2X)", "hub.loadingRooms": "Chargement des rooms…", "hub.allUniverses": "Tous les univers", "hub.filterUniverse": "Filtrer par univers", "hub.filterStatus": "Filtrer par statut", "hub.roomInfo": "{uni} · Joueurs {players}/{max} · Spectateurs {specs}", "hub.join": "Rejoindre",
-  "hub.noRooms": "Aucune room publique. Crée la première et invite tes amis.", "hub.tagline": "Enchéris sur des personnages sans voir leur puissance. Les stats tombent à la fin.",
+  "hub.noRooms": "Aucune room publique. Crée la première et invite tes amis.", "hub.title": "Tes univers préférés. Un seul terrain de jeu.", "hub.profileEyebrow": "Ton profil", "hub.profileTitle": "Entre dans l'arène", "hub.roomsEyebrow": "En direct", "hub.tagline": "Enchéris sur des personnages sans voir leur puissance. Les stats tombent à la fin.",
   "hub.step1": "Choisis une carte face cachée", "hub.step2": "Mise sans connaître sa puissance", "hub.step3": "Les stats sont révélées à la fin",
   "hub.create": "Créer une room", "hub.joinByCode": "Rejoindre avec un code", "hub.codeLen": "Le code contient 5 caractères.", "hub.publicRooms": "Rooms publiques",
   "dlg.title": "Nouvelle room", "dlg.name": "Nom de la room", "dlg.namePh": "Ma room", "dlg.universe": "Univers", "dlg.cards": "Cartes (pair)", "dlg.budget": "Budget (M)", "dlg.spectators": "Autoriser les spectateurs", "dlg.public": "Room publique", "dlg.timer": "Activer le timer",

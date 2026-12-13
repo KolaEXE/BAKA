@@ -17,7 +17,7 @@ export default {
   "auth.google": "Mit Google anmelden", "auth.googleLinked": "Google-Konto verknüpft", "auth.googleOk": "Mit Google angemeldet. Dein Profil bleibt erhalten.",
   "nav.leaderboard": "Rangliste",
   "hub.nickname": "Spitzname", "hub.codePh": "Code (z. B. K7P2X)", "hub.loadingRooms": "Räume werden geladen…", "hub.allUniverses": "Alle Universen", "hub.filterUniverse": "Nach Universum filtern", "hub.filterStatus": "Nach Status filtern", "hub.roomInfo": "{uni} · Spieler {players}/{max} · Zuschauer {specs}", "hub.join": "Beitreten",
-  "hub.noRooms": "Keine öffentlichen Räume. Erstelle den ersten und lade deine Freunde ein.", "hub.tagline": "Biete auf Charaktere, ohne ihre Stärke zu kennen. Die Werte werden am Ende enthüllt.",
+  "hub.noRooms": "Keine öffentlichen Räume. Erstelle den ersten und lade deine Freunde ein.", "hub.title": "Deine Lieblingswelten. Eine Arena.", "hub.profileEyebrow": "Dein Profil", "hub.profileTitle": "Betritt die Arena", "hub.roomsEyebrow": "Jetzt live", "hub.tagline": "Biete auf Charaktere, ohne ihre Stärke zu kennen. Die Werte werden am Ende enthüllt.",
   "hub.step1": "Wähle eine verdeckte Karte", "hub.step2": "Biete, ohne ihre Stärke zu kennen", "hub.step3": "Die Werte werden am Ende enthüllt",
   "hub.create": "Raum erstellen", "hub.joinByCode": "Mit Code beitreten", "hub.codeLen": "Der Code hat 5 Zeichen.", "hub.publicRooms": "Öffentliche Räume",
   "dlg.title": "Neuer Raum", "dlg.name": "Raumname", "dlg.namePh": "Mein Raum", "dlg.universe": "Universum", "dlg.cards": "Karten (gerade)", "dlg.budget": "Budget (M)", "dlg.spectators": "Zuschauer erlauben", "dlg.public": "Öffentlicher Raum", "dlg.timer": "Timer aktivieren",

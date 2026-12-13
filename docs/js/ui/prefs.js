@@ -7,7 +7,7 @@ export const getTheme = () => document.documentElement.dataset.theme || 'light';
 export function setTheme(mode) {
   document.documentElement.dataset.theme = mode;
   try { localStorage.setItem(KEY, mode); } catch { /* ignoré */ }
-  document.querySelector('meta[name=theme-color]')?.setAttribute('content', mode === 'dark' ? '#12102b' : '#eeecff');
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', mode === 'dark' ? '#15131d' : '#f7f6fb');
 }
 /** Langue + mode sombre. Le changement de langue redessine l'écran courant (événement « langchange » écouté dans main.js). */
 export function prefs() {

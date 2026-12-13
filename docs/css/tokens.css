@@ -1,19 +1,16 @@
-/* Palette et mesures. Langage visuel Sakuga VFX : deux tons plats + un trait d'encre, ombres décalées pleines, jamais de flou ni de dégradé.
-   Les variables --sk-* sont celles du site Sakuga : les surcharger suffit à re-thématiser tout le jeu. */
+/* BAKA x Sakuga : palette douce, avec les effets réservés aux actions et aux moments de jeu. */
 :root{
-  --sk-card:#fff; --sk-ink:#1d1a4a; --sk-dim:#8580b0; --sk-soft:#b8b3ff; --sk-pri:#8f8df7; --sk-acc:#ff5fa8; --sk-track:#c9cbe0;
-  --sk-bg:#eeecff; --sk-r:15px; --sk-bw:3px;
-  --sk-sh:6px 7px 0 var(--sk-soft); --sk-sh-s:3px 4px 0 var(--sk-soft);
-  --font:"Nunito","Avenir Next",-apple-system,"Segoe UI",system-ui,sans-serif;
-  --muted:#5f5a93; --line:var(--sk-soft); --bad:#e5484d; --ok:#2fbf8f;
-  --pa:var(--sk-pri); --pb:var(--sk-acc);               /* un ton par joueur */
+  --sk-card:#fff; --sk-ink:#242033; --sk-dim:#888397; --sk-soft:#e9e5f1; --sk-pri:#7558e8; --sk-acc:#ff668d; --sk-track:#e5e1ec;
+  --sk-bg:#f7f6fb; --sk-r:16px; --sk-bw:1.5px;
+  --sk-sh:0 12px 32px rgba(37,29,69,.09); --sk-sh-s:0 5px 16px rgba(37,29,69,.08);
+  --font:"DM Sans","Avenir Next",-apple-system,"Segoe UI",system-ui,sans-serif;
+  --display:"Space Grotesk","Avenir Next",-apple-system,"Segoe UI",system-ui,sans-serif;
+  --muted:#777286; --line:#e9e5f1; --bad:#d9435c; --ok:#1f9d79;
+  --pa:#7558e8; --pb:#ff668d;
   --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:40px;
-  --spring:cubic-bezier(.3,1.9,.5,1);                    /* rebond : ressort avec dépassement */
+  --spring:cubic-bezier(.2,.8,.2,1);
 }
-
-/* variables dérivées (utilisées par le reste des feuilles) */
-:root{--bg-dots:rgba(143,141,247,.3);--glass:rgba(238,236,255,.94);--log-bg:#f7f6ff;--empty-bg:rgba(255,255,255,.6);--on-pri:#1d1a4a;--sk-pri-ink:#1d1a4a;--backdrop:rgba(29,26,74,.55)}
-/* mode sombre : mêmes variables --sk-*, valeurs nocturnes (les composants Sakuga les suivent automatiquement) */
+:root{--bg-dots:rgba(117,88,232,.08);--glass:rgba(247,246,251,.9);--log-bg:#fbfaff;--empty-bg:#fbfaff;--on-pri:#fff;--sk-pri-ink:#fff;--backdrop:rgba(28,24,44,.48)}
 html[data-theme="dark"]{color-scheme:dark;
-  --sk-card:#23204f;--sk-ink:#f1efff;--sk-dim:#a39fd6;--sk-soft:#3d3984;--sk-pri:#8f8df7;--sk-acc:#ff6fb0;--sk-track:#3a3773;--sk-bg:#12102b;
-  --muted:#b9b5e6;--bad:#ff7a7f;--ok:#4fd8a8;--bg-dots:rgba(143,141,247,.12);--glass:rgba(18,16,43,.92);--log-bg:#1a1742;--empty-bg:rgba(35,32,79,.6);--backdrop:rgba(5,4,18,.72)}
+  --sk-card:#211e2c;--sk-ink:#f1eef8;--sk-dim:#a9a4b7;--sk-soft:#393447;--sk-pri:#a18aff;--sk-acc:#ff7898;--sk-track:#393447;--sk-bg:#15131d;
+  --muted:#aaa5b7;--line:#393447;--bad:#ff8294;--ok:#55d2ad;--bg-dots:rgba(161,138,255,.08);--glass:rgba(21,19,29,.9);--log-bg:#191721;--empty-bg:#211e2c;--backdrop:rgba(5,4,10,.76)}
