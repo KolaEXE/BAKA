@@ -1,0 +1,286 @@
+{
+ "universe": "fairy-tail",
+ "label": "Fairy Tail",
+ "generatedAt": "2026-12-13T13:12:46.370Z",
+ "characters": [
+  {
+   "id": "fairy-tail-5189",
+   "name": "Erza Scarlet",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg",
+   "universe": "fairy-tail",
+   "power": 5400,
+   "popularity": 7114,
+   "anilistId": 5189
+  },
+  {
+   "id": "fairy-tail-5187",
+   "name": "Natsu Dragneel",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png",
+   "universe": "fairy-tail",
+   "power": 5800,
+   "popularity": 5664,
+   "anilistId": 5187
+  },
+  {
+   "id": "fairy-tail-5186",
+   "name": "Lucy Heartfilia",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png",
+   "universe": "fairy-tail",
+   "power": 4200,
+   "popularity": 4597,
+   "anilistId": 5186
+  },
+  {
+   "id": "fairy-tail-4839",
+   "name": "Gray Fullbuster",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4839-p2SBgjdTxHxk.png",
+   "universe": "fairy-tail",
+   "power": 5200,
+   "popularity": 3654,
+   "anilistId": 4839
+  },
+  {
+   "id": "fairy-tail-9719",
+   "name": "Juvia Lockser",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9719-xh4xqTV6byNl.png",
+   "universe": "fairy-tail",
+   "power": 4400,
+   "popularity": 2592,
+   "anilistId": 9719
+  },
+  {
+   "id": "fairy-tail-5188",
+   "name": "Happy",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5188-1jTaic3aJ7Ds.jpg",
+   "universe": "fairy-tail",
+   "power": 1200,
+   "popularity": 2080,
+   "anilistId": 5188
+  },
+  {
+   "id": "fairy-tail-16893",
+   "name": "Gajeel Redfox",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16893-l9HhHQ8j09H5.jpg",
+   "universe": "fairy-tail",
+   "power": 4800,
+   "popularity": 1627,
+   "anilistId": 16893
+  },
+  {
+   "id": "fairy-tail-5190",
+   "name": "Mirajane Strauss",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5190-Xql1rGKUv1ql.png",
+   "universe": "fairy-tail",
+   "power": 4600,
+   "popularity": 1606,
+   "anilistId": 5190
+  },
+  {
+   "id": "fairy-tail-22751",
+   "name": "Jellal Fernandes",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22751-ITQZWdiz8Ym7.png",
+   "universe": "fairy-tail",
+   "power": 5300,
+   "popularity": 1575,
+   "anilistId": 22751
+  },
+  {
+   "id": "fairy-tail-28886",
+   "name": "Wendy Marvell",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b28886-unO1rEi3zdyF.jpg",
+   "universe": "fairy-tail",
+   "power": 4600,
+   "popularity": 1543,
+   "anilistId": 28886
+  },
+  {
+   "id": "fairy-tail-37720",
+   "name": "Zeref",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/37720-WfpaYoeW2OkV.jpg",
+   "universe": "fairy-tail",
+   "power": 7500,
+   "popularity": 1452,
+   "anilistId": 37720
+  },
+  {
+   "id": "fairy-tail-8294",
+   "name": "Laxus Dreyar",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8294-24LS3f4VMrfs.jpg",
+   "universe": "fairy-tail",
+   "power": 5200,
+   "popularity": 1370,
+   "anilistId": 8294
+  },
+  {
+   "id": "fairy-tail-29493",
+   "name": "Levy McGarden",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29493-XcqFX69oipzX.jpg",
+   "universe": "fairy-tail",
+   "power": 1800,
+   "popularity": 798,
+   "anilistId": 29493
+  },
+  {
+   "id": "fairy-tail-51171",
+   "name": "Sting Eucliffe",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51171-XAJmBTPvVPv5.jpg",
+   "universe": "fairy-tail",
+   "power": 4600,
+   "popularity": 644,
+   "anilistId": 51171
+  },
+  {
+   "id": "fairy-tail-8296",
+   "name": "Cana Alberona",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8296-QdKicnM0gSGN.jpg",
+   "universe": "fairy-tail",
+   "power": 3600,
+   "popularity": 584,
+   "anilistId": 8296
+  },
+  {
+   "id": "fairy-tail-29502",
+   "name": "Gildarts Clive",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29502-znlVXVdXEQqg.png",
+   "universe": "fairy-tail",
+   "power": 6000,
+   "popularity": 584,
+   "anilistId": 29502
+  },
+  {
+   "id": "fairy-tail-23842",
+   "name": "Ultear Milkovich",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23842-0pvskZRARN4y.png",
+   "universe": "fairy-tail",
+   "power": 3800,
+   "popularity": 556,
+   "anilistId": 23842
+  },
+  {
+   "id": "fairy-tail-51153",
+   "name": "Rogue Cheney",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51153-WAt7vK7I0rMy.jpg",
+   "universe": "fairy-tail",
+   "power": 4500,
+   "popularity": 418,
+   "anilistId": 51153
+  },
+  {
+   "id": "fairy-tail-8297",
+   "name": "Mystogan",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8297-JJLl5dOutGHB.png",
+   "universe": "fairy-tail",
+   "power": 4800,
+   "popularity": 361,
+   "anilistId": 8297
+  },
+  {
+   "id": "fairy-tail-5333",
+   "name": "Makarov Dreyar",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/5333.jpg",
+   "universe": "fairy-tail",
+   "power": 5800,
+   "popularity": 333,
+   "anilistId": 5333
+  },
+  {
+   "id": "fairy-tail-49003",
+   "name": "Acnologia",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n49003-EGHCfhVFatPw.png",
+   "universe": "fairy-tail",
+   "power": 8200,
+   "popularity": 236,
+   "anilistId": 49003
+  },
+  {
+   "id": "fairy-tail-40157",
+   "name": "Igneel",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n40157-g0mcplX9XssJ.jpg",
+   "universe": "fairy-tail",
+   "power": 7300,
+   "popularity": 224,
+   "anilistId": 40157
+  },
+  {
+   "id": "fairy-tail-30225",
+   "name": "Lisanna Strauss",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b30225-E6CfhyR2ZrpN.jpg",
+   "universe": "fairy-tail",
+   "power": 2500,
+   "popularity": 222,
+   "anilistId": 30225
+  },
+  {
+   "id": "fairy-tail-29754",
+   "name": "Freed Justine",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/29754.jpg",
+   "universe": "fairy-tail",
+   "power": 3600,
+   "popularity": 218,
+   "anilistId": 29754
+  },
+  {
+   "id": "fairy-tail-30009",
+   "name": "Cobra",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/30009.jpg",
+   "universe": "fairy-tail",
+   "power": 3500,
+   "popularity": 169,
+   "anilistId": 30009
+  },
+  {
+   "id": "fairy-tail-39043",
+   "name": "Meredy",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n39043-wwwOeCY3pIy7.jpg",
+   "universe": "fairy-tail",
+   "power": 3500,
+   "popularity": 166,
+   "anilistId": 39043
+  },
+  {
+   "id": "fairy-tail-5334",
+   "name": "Elfman Strauss",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5334-jJiCoq8kJAUB.png",
+   "universe": "fairy-tail",
+   "power": 3300,
+   "popularity": 129,
+   "anilistId": 5334
+  },
+  {
+   "id": "fairy-tail-29752",
+   "name": "Bickslow",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29752-j9In6z6TGNwL.jpg",
+   "universe": "fairy-tail",
+   "power": 3000,
+   "popularity": 99,
+   "anilistId": 29752
+  },
+  {
+   "id": "fairy-tail-37771",
+   "name": "Ichiya Vandalay Kotobuki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b37771-JbtAOruvH9P9.png",
+   "universe": "fairy-tail",
+   "power": 3000,
+   "popularity": 99,
+   "anilistId": 37771
+  },
+  {
+   "id": "fairy-tail-29755",
+   "name": "Evergreen",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29755-wZBPALuFyi90.png",
+   "universe": "fairy-tail",
+   "power": 3200,
+   "popularity": 96,
+   "anilistId": 29755
+  },
+  {
+   "id": "fairy-tail-29113",
+   "name": "Midnight",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n29113-GXxSkNjJ7XFe.jpg",
+   "universe": "fairy-tail",
+   "power": 4400,
+   "popularity": 89,
+   "anilistId": 29113
+  }
+ ]
+}

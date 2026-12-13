@@ -1,7 +1,7 @@
 {
  "universe": "jujutsu-kaisen",
  "label": "Jujutsu Kaisen",
- "generatedAt": "2026-12-13T12:57:42.120Z",
+ "generatedAt": "2026-12-13T13:10:34.856Z",
  "characters": [
   {
    "id": "jujutsu-kaisen-127691",
@@ -308,6 +308,24 @@
    "power": 4000,
    "popularity": 118,
    "anilistId": 210830
+  },
+  {
+   "id": "jujutsu-kaisen-197119",
+   "name": "Nobuko Takada",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b197119-Z2EBJXGTATzN.png",
+   "universe": "jujutsu-kaisen",
+   "power": 200,
+   "popularity": 113,
+   "anilistId": 197119
+  },
+  {
+   "id": "jujutsu-kaisen-194056",
+   "name": "Nagi Yoshino",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b194056-yEzHVaAF9eqJ.png",
+   "universe": "jujutsu-kaisen",
+   "power": 150,
+   "popularity": 80,
+   "anilistId": 194056
   }
  ]
 }

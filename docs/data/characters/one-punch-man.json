@@ -1,0 +1,187 @@
+{
+ "universe": "one-punch-man",
+ "label": "One Punch Man",
+ "generatedAt": "2026-12-13T13:11:31.398Z",
+ "characters": [
+  {
+   "id": "one-punch-man-73935",
+   "name": "Saitama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b73935-ON5d0mAcrItd.jpg",
+   "universe": "one-punch-man",
+   "power": 8800,
+   "popularity": 15131,
+   "anilistId": 73935
+  },
+  {
+   "id": "one-punch-man-81929",
+   "name": "Tatsumaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b81929-WPVp2LQoWgkc.png",
+   "universe": "one-punch-man",
+   "power": 6500,
+   "popularity": 8754,
+   "anilistId": 81929
+  },
+  {
+   "id": "one-punch-man-73979",
+   "name": "Genos",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b73979-tVi9maPID881.jpg",
+   "universe": "one-punch-man",
+   "power": 4300,
+   "popularity": 6495,
+   "anilistId": 73979
+  },
+  {
+   "id": "one-punch-man-89277",
+   "name": "Garou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89277-xBGb4B5YISXg.png",
+   "universe": "one-punch-man",
+   "power": 8000,
+   "popularity": 6479,
+   "anilistId": 89277
+  },
+  {
+   "id": "one-punch-man-81931",
+   "name": "Fubuki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b81931-fmouMoprPVbV.png",
+   "universe": "one-punch-man",
+   "power": 3500,
+   "popularity": 4512,
+   "anilistId": 81931
+  },
+  {
+   "id": "one-punch-man-74167",
+   "name": "Onsoku no Sonic",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b74167-FE8EtGtHUM77.png",
+   "universe": "one-punch-man",
+   "power": 3600,
+   "popularity": 2173,
+   "anilistId": 74167
+  },
+  {
+   "id": "one-punch-man-81935",
+   "name": "Satoru",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b81935-NGDgB9J4MMlF.png",
+   "universe": "one-punch-man",
+   "power": 400,
+   "popularity": 1991,
+   "anilistId": 81935
+  },
+  {
+   "id": "one-punch-man-89156",
+   "name": "Bad",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89156-kGKJyhWnCTHy.png",
+   "universe": "one-punch-man",
+   "power": 3000,
+   "popularity": 1526,
+   "anilistId": 89156
+  },
+  {
+   "id": "one-punch-man-88907",
+   "name": "King",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n88907-M7QLjYvp2LEp.png",
+   "universe": "one-punch-man",
+   "power": 200,
+   "popularity": 1505,
+   "anilistId": 88907
+  },
+  {
+   "id": "one-punch-man-81141",
+   "name": "Bang ",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n81141-1ml7Q6X2B508.png",
+   "universe": "one-punch-man",
+   "power": 4500,
+   "popularity": 1227,
+   "anilistId": 81141
+  },
+  {
+   "id": "one-punch-man-133835",
+   "name": "Zombieman",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n133835-7dbqvi4YzpRC.png",
+   "universe": "one-punch-man",
+   "power": 3200,
+   "popularity": 604,
+   "anilistId": 133835
+  },
+  {
+   "id": "one-punch-man-86027",
+   "name": "Banken Man",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b86027-g3kRrv9jewmz.png",
+   "universe": "one-punch-man",
+   "power": 3200,
+   "popularity": 471,
+   "anilistId": 86027
+  },
+  {
+   "id": "one-punch-man-89263",
+   "name": "Boros-sama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n89263-GPItRQ64F27D.png",
+   "universe": "one-punch-man",
+   "power": 7600,
+   "popularity": 395,
+   "anilistId": 89263
+  },
+  {
+   "id": "one-punch-man-86029",
+   "name": "Puri-Puri Prisoner",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n86029-iomUtQtGfJOU.png",
+   "universe": "one-punch-man",
+   "power": 2500,
+   "popularity": 300,
+   "anilistId": 86029
+  },
+  {
+   "id": "one-punch-man-132939",
+   "name": "Suiryu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b132939-DLMpET3S5YG6.png",
+   "universe": "one-punch-man",
+   "power": 4500,
+   "popularity": 189,
+   "anilistId": 132939
+  },
+  {
+   "id": "one-punch-man-137661",
+   "name": "Isamu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137661-G30CrZkCLAWx.png",
+   "universe": "one-punch-man",
+   "power": 700,
+   "popularity": 174,
+   "anilistId": 137661
+  },
+  {
+   "id": "one-punch-man-138981",
+   "name": "Senkou no Flash",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138981-74nPW2rXVews.png",
+   "universe": "one-punch-man",
+   "power": 4000,
+   "popularity": 159,
+   "anilistId": 138981
+  },
+  {
+   "id": "one-punch-man-154767",
+   "name": "Kamikaze",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b154767-B8TieN81pfMI.png",
+   "universe": "one-punch-man",
+   "power": 3100,
+   "popularity": 158,
+   "anilistId": 154767
+  },
+  {
+   "id": "one-punch-man-86031",
+   "name": "Ikemen Kamen Amai Mask",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b86031-7NpSkSSrT7ZJ.png",
+   "universe": "one-punch-man",
+   "power": 3600,
+   "popularity": 143,
+   "anilistId": 86031
+  },
+  {
+   "id": "one-punch-man-138980",
+   "name": "Kudou Kishi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138980-hp9fsJnwCF1M.png",
+   "universe": "one-punch-man",
+   "power": 3400,
+   "popularity": 97,
+   "anilistId": 138980
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "universe": "hunter-x-hunter",
  "label": "Hunter x Hunter",
- "generatedAt": "2026-12-13T12:57:49.194Z",
+ "generatedAt": "2026-12-13T13:10:41.798Z",
  "characters": [
   {
    "id": "hunter-x-hunter-27",
@@ -427,6 +427,15 @@
    "anilistId": 83199
   },
   {
+   "id": "hunter-x-hunter-53271",
+   "name": "Beans",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/53271.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 900,
+   "popularity": 118,
+   "anilistId": 53271
+  },
+  {
    "id": "hunter-x-hunter-60009",
    "name": "Gotou",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b60009-e0TWRv9Mwvtd.jpg",
@@ -445,6 +454,15 @@
    "anilistId": 22518
   },
   {
+   "id": "hunter-x-hunter-10535",
+   "name": "Leroute",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n10535-iCSNBBSq22iD.png",
+   "universe": "hunter-x-hunter",
+   "power": 2400,
+   "popularity": 98,
+   "anilistId": 10535
+  },
+  {
    "id": "hunter-x-hunter-55069",
    "name": "Cheadle Yorkshire",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/55069-QeIrBVdEt0aW.jpg",
@@ -452,6 +470,15 @@
    "power": 400,
    "popularity": 95,
    "anilistId": 55069
+  },
+  {
+   "id": "hunter-x-hunter-6013",
+   "name": "Baka Ki El Dogra",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6013-KlW2B29yaxwP.png",
+   "universe": "hunter-x-hunter",
+   "power": 2100,
+   "popularity": 91,
+   "anilistId": 6013
   },
   {
    "id": "hunter-x-hunter-20677",
@@ -463,6 +490,15 @@
    "anilistId": 20677
   },
   {
+   "id": "hunter-x-hunter-33378",
+   "name": "Baise",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b33378-CCUuuCbPk9qy.png",
+   "universe": "hunter-x-hunter",
+   "power": 600,
+   "popularity": 82,
+   "anilistId": 33378
+  },
+  {
    "id": "hunter-x-hunter-36817",
    "name": "Cheetu",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/36817.jpg",
@@ -470,6 +506,15 @@
    "power": 3000,
    "popularity": 82,
    "anilistId": 36817
+  },
+  {
+   "id": "hunter-x-hunter-33376",
+   "name": "Pokkle",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b33376-5IQ7MSCuXOb1.png",
+   "universe": "hunter-x-hunter",
+   "power": 1200,
+   "popularity": 81,
+   "anilistId": 33376
   }
  ]
 }

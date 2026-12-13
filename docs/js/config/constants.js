@@ -9,6 +9,12 @@ export const UNIVERSES = [
   { id: 'demon-slayer', label: 'Demon Slayer' },
   { id: 'my-hero-academia', label: 'My Hero Academia' },
   { id: 'attack-on-titan', label: 'Attack on Titan' },
+  { id: 'one-punch-man', label: 'One Punch Man' },
+  { id: 'black-clover', label: 'Black Clover' },
+  { id: 'fairy-tail', label: 'Fairy Tail' },
+  { id: 'jojo', label: "JoJo's Bizarre Adventure" },
+  { id: 'chainsaw-man', label: 'Chainsaw Man' },
+  { id: 'fullmetal-alchemist', label: 'Fullmetal Alchemist' },
   { id: 'mix', label: 'Mix' }
 ];
 export const universeLabel = id => (id === 'mix' ? t('uni.mix') : UNIVERSES.find(u => u.id === id)?.label ?? id);

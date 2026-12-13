@@ -1,0 +1,277 @@
+{
+ "universe": "jojo",
+ "label": "JoJo's Bizarre Adventure",
+ "generatedAt": "2026-12-13T13:13:00.940Z",
+ "characters": [
+  {
+   "id": "jojo-6356",
+   "name": "Joseph Joestar",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png",
+   "universe": "jojo",
+   "power": 4300,
+   "popularity": 17220,
+   "anilistId": 6356
+  },
+  {
+   "id": "jojo-4003",
+   "name": "Joutarou Kuujou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4003-gWDSEGbeOAll.png",
+   "universe": "jojo",
+   "power": 5800,
+   "popularity": 14386,
+   "anilistId": 4003
+  },
+  {
+   "id": "jojo-4004",
+   "name": "Dio Brando",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4004-w0OtWuvjhftG.png",
+   "universe": "jojo",
+   "power": 6500,
+   "popularity": 9633,
+   "anilistId": 4004
+  },
+  {
+   "id": "jojo-13085",
+   "name": "Jousuke Higashikata",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13085-CkmgXL7SSLxL.jpg",
+   "universe": "jojo",
+   "power": 4700,
+   "popularity": 8872,
+   "anilistId": 13085
+  },
+  {
+   "id": "jojo-12055",
+   "name": "Yoshikage Kira",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12055-eCEkIVV4qoCu.png",
+   "universe": "jojo",
+   "power": 4300,
+   "popularity": 8629,
+   "anilistId": 12055
+  },
+  {
+   "id": "jojo-11222",
+   "name": "Jolyne Kuujou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11222-Se9QoJHDSeYY.png",
+   "universe": "jojo",
+   "power": 5000,
+   "popularity": 8150,
+   "anilistId": 11222
+  },
+  {
+   "id": "jojo-10529",
+   "name": "Giorno Giovanna",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10529-AloL8jjZwjsg.png",
+   "universe": "jojo",
+   "power": 6800,
+   "popularity": 6939,
+   "anilistId": 10529
+  },
+  {
+   "id": "jojo-12659",
+   "name": "Rohan Kishibe",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12659-hgT3g7q7oHnU.png",
+   "universe": "jojo",
+   "power": 3200,
+   "popularity": 6914,
+   "anilistId": 12659
+  },
+  {
+   "id": "jojo-13045",
+   "name": "Bruno Bucciarati",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13045-TIpIF82cMkG9.png",
+   "universe": "jojo",
+   "power": 4300,
+   "popularity": 6771,
+   "anilistId": 13045
+  },
+  {
+   "id": "jojo-8945",
+   "name": "Noriaki Kakyouin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/8945-gyPfrVpCb5CF.jpg",
+   "universe": "jojo",
+   "power": 3800,
+   "popularity": 5032,
+   "anilistId": 8945
+  },
+  {
+   "id": "jojo-4368",
+   "name": "Jean-Pierre Polnareff",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4368-1KToX8uSi1U1.png",
+   "universe": "jojo",
+   "power": 4000,
+   "popularity": 4762,
+   "anilistId": 4368
+  },
+  {
+   "id": "jojo-13084",
+   "name": "Guido Mista",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13084-DMCv7SP1uRBq.png",
+   "universe": "jojo",
+   "power": 3500,
+   "popularity": 4587,
+   "anilistId": 13084
+  },
+  {
+   "id": "jojo-11895",
+   "name": "Narancia Ghirga",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11895-qLSpMN3gVLHP.png",
+   "universe": "jojo",
+   "power": 3300,
+   "popularity": 3351,
+   "anilistId": 11895
+  },
+  {
+   "id": "jojo-8087",
+   "name": "Jonathan Joestar",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8087-GTrObHQvujB5.png",
+   "universe": "jojo",
+   "power": 4000,
+   "popularity": 3228,
+   "anilistId": 8087
+  },
+  {
+   "id": "jojo-28991",
+   "name": "Okuyasu Nijimura",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n28991-IYMZXahuCel5.png",
+   "universe": "jojo",
+   "power": 3800,
+   "popularity": 2928,
+   "anilistId": 28991
+  },
+  {
+   "id": "jojo-21959",
+   "name": "Caesar Zeppeli",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21959-Cm9Rlh0EFAQw.png",
+   "universe": "jojo",
+   "power": 3300,
+   "popularity": 2794,
+   "anilistId": 21959
+  },
+  {
+   "id": "jojo-17675",
+   "name": "Weather Report",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17675-rrayRQnq2awa.png",
+   "universe": "jojo",
+   "power": 5000,
+   "popularity": 2469,
+   "anilistId": 17675
+  },
+  {
+   "id": "jojo-17676",
+   "name": "Enrico Pucci",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17676-6m5VaQl0SR20.jpg",
+   "universe": "jojo",
+   "power": 8800,
+   "popularity": 2379,
+   "anilistId": 17676
+  },
+  {
+   "id": "jojo-24496",
+   "name": "Kouichi Hirose",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b24496-h2oMSeBxyYUc.jpg",
+   "universe": "jojo",
+   "power": 3300,
+   "popularity": 2260,
+   "anilistId": 24496
+  },
+  {
+   "id": "jojo-17525",
+   "name": "Leone Abbacchio",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17525-mlrTtUKPeEOb.png",
+   "universe": "jojo",
+   "power": 3000,
+   "popularity": 2168,
+   "anilistId": 17525
+  },
+  {
+   "id": "jojo-32507",
+   "name": "Foo Fighters",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32507-IRB4mLw5kdo6.png",
+   "universe": "jojo",
+   "power": 3200,
+   "popularity": 1975,
+   "anilistId": 32507
+  },
+  {
+   "id": "jojo-27155",
+   "name": "Diavolo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27155-ZqYlVLxAZjzV.png",
+   "universe": "jojo",
+   "power": 5000,
+   "popularity": 1602,
+   "anilistId": 27155
+  },
+  {
+   "id": "jojo-24327",
+   "name": "Narciso Annasui",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b24327-NQg6L5c2gaOK.png",
+   "universe": "jojo",
+   "power": 3600,
+   "popularity": 1418,
+   "anilistId": 24327
+  },
+  {
+   "id": "jojo-21960",
+   "name": "Lisa Lisa",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21960-3stfLc0uwgoT.png",
+   "universe": "jojo",
+   "power": 3300,
+   "popularity": 1073,
+   "anilistId": 21960
+  },
+  {
+   "id": "jojo-13083",
+   "name": "Pannacotta Fugo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13083-vEmGajGdXqCu.jpg",
+   "universe": "jojo",
+   "power": 3200,
+   "popularity": 1066,
+   "anilistId": 13083
+  },
+  {
+   "id": "jojo-21966",
+   "name": "Kars",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n21966-ZvYmd1Dwp613.png",
+   "universe": "jojo",
+   "power": 6300,
+   "popularity": 853,
+   "anilistId": 21966
+  },
+  {
+   "id": "jojo-21965",
+   "name": "Wamuu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21965-waQaIDkSC77a.png",
+   "universe": "jojo",
+   "power": 4300,
+   "popularity": 656,
+   "anilistId": 21965
+  },
+  {
+   "id": "jojo-16557",
+   "name": "Hol Horse",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16557-Kw9mRwSaq6ut.png",
+   "universe": "jojo",
+   "power": 2800,
+   "popularity": 518,
+   "anilistId": 16557
+  },
+  {
+   "id": "jojo-21964",
+   "name": "ACDC",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21964-nA0cw9XBwitK.png",
+   "universe": "jojo",
+   "power": 4200,
+   "popularity": 141,
+   "anilistId": 21964
+  },
+  {
+   "id": "jojo-129824",
+   "name": "Holly Kuujou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n129824-xj6lCSzsoS0M.png",
+   "universe": "jojo",
+   "power": 3200,
+   "popularity": 98,
+   "anilistId": 129824
+  }
+ ]
+}

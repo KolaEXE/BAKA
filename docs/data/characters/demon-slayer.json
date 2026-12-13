@@ -1,7 +1,7 @@
 {
  "universe": "demon-slayer",
  "label": "Demon Slayer",
- "generatedAt": "2026-12-13T12:57:53.486Z",
+ "generatedAt": "2026-12-13T13:11:20.268Z",
  "characters": [
   {
    "id": "demon-slayer-126071",
@@ -308,6 +308,51 @@
    "power": 3500,
    "popularity": 139,
    "anilistId": 206330
+  },
+  {
+   "id": "demon-slayer-145286",
+   "name": "Naho Takada",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b145286-dWQZ9VB0DlHv.jpg",
+   "universe": "demon-slayer",
+   "power": 200,
+   "popularity": 99,
+   "anilistId": 145286
+  },
+  {
+   "id": "demon-slayer-145287",
+   "name": "Kiyo Terauchi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b145287-XMoG5upMikFs.jpg",
+   "universe": "demon-slayer",
+   "power": 200,
+   "popularity": 97,
+   "anilistId": 145287
+  },
+  {
+   "id": "demon-slayer-171150",
+   "name": "Murata",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b171150-3Ju2DXBVq41F.png",
+   "universe": "demon-slayer",
+   "power": 600,
+   "popularity": 95,
+   "anilistId": 171150
+  },
+  {
+   "id": "demon-slayer-145289",
+   "name": "Sumi Nakahara",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b145289-cdQSDA9CIy2U.jpg",
+   "universe": "demon-slayer",
+   "power": 200,
+   "popularity": 88,
+   "anilistId": 145289
+  },
+  {
+   "id": "demon-slayer-137775",
+   "name": "Jigorou Kuwajima",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137775-WVj9nyVaYo45.png",
+   "universe": "demon-slayer",
+   "power": 3500,
+   "popularity": 84,
+   "anilistId": 137775
   }
  ]
 }

@@ -8,7 +8,7 @@ import { join, dirname } from 'node:path';
 const here = dirname(fileURLToPath(import.meta.url)), OUT = join(here, '../docs/data/characters');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const readJson = async (p, fallback) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch (e) { if (fallback !== undefined && e.code === 'ENOENT') return fallback; throw new Error(`${p} : ${e.message}`); } };
-import { makeIndex, findPower } from './match.mjs';
+import { makeIndex, findPower, tokens } from './match.mjs';
 
 async function gql(query, variables) {
   for (let a = 0; a < 6; a++) {
@@ -43,7 +43,8 @@ async function buildUniverse(u) {
   const power = await readJson(join(here, 'power', `${u.id}.json`), {});
   const all = new Map();
   for (const id of await resolveIds(u)) for (const c of await fetchCharacters(id, u.pages)) if (!all.has(c.id) || all.get(c.id).favourites < c.favourites) all.set(c.id, c);
-  const popular = [...all.values()].filter(c => c.favourites >= u.minFavourites && !/^narrator$/i.test(c.name.full)).sort((a, b) => b.favourites - a.favourites).slice(0, u.maxCharacters);
+  const seen = new Set(); // deux fiches AniList peuvent porter le même nom : on garde la plus populaire
+  const popular = [...all.values()].filter(c => c.favourites >= u.minFavourites && !/^narrator$/i.test(c.name.full)).sort((a, b) => b.favourites - a.favourites).filter(c => { const k = tokens(c.name.full); return seen.has(k) ? false : (seen.add(k), true); }).slice(0, u.maxCharacters);
   const idx = makeIndex(power, popular), chars = [], missing = [], used = new Set();
   for (const c of popular) {
     const hit = findPower(c, idx);

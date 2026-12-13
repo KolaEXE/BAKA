@@ -1,0 +1,142 @@
+{
+ "universe": "chainsaw-man",
+ "label": "Chainsaw Man",
+ "generatedAt": "2026-12-13T13:13:05.238Z",
+ "characters": [
+  {
+   "id": "chainsaw-man-137080",
+   "name": "Makima",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png",
+   "universe": "chainsaw-man",
+   "power": 7200,
+   "popularity": 22301,
+   "anilistId": 137080
+  },
+  {
+   "id": "chainsaw-man-130102",
+   "name": "Denji",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130102-FO1VHNnEnLlB.png",
+   "universe": "chainsaw-man",
+   "power": 4300,
+   "popularity": 21098,
+   "anilistId": 130102
+  },
+  {
+   "id": "chainsaw-man-137079",
+   "name": "Power",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137079-6yLEUYR3bmpr.png",
+   "universe": "chainsaw-man",
+   "power": 4000,
+   "popularity": 20534,
+   "anilistId": 137079
+  },
+  {
+   "id": "chainsaw-man-137081",
+   "name": "Aki Hayakawa",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png",
+   "universe": "chainsaw-man",
+   "power": 3300,
+   "popularity": 14798,
+   "anilistId": 137081
+  },
+  {
+   "id": "chainsaw-man-148740",
+   "name": "Reze",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b148740-ceAibPxLW8rR.png",
+   "universe": "chainsaw-man",
+   "power": 4500,
+   "popularity": 10692,
+   "anilistId": 148740
+  },
+  {
+   "id": "chainsaw-man-170266",
+   "name": "Pochita",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b170266-bBXPkNJnd3mg.png",
+   "universe": "chainsaw-man",
+   "power": 6500,
+   "popularity": 5474,
+   "anilistId": 170266
+  },
+  {
+   "id": "chainsaw-man-144594",
+   "name": "Kobeni Higashiyama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144594-0dbO1NSYeZ12.png",
+   "universe": "chainsaw-man",
+   "power": 1500,
+   "popularity": 5344,
+   "anilistId": 144594
+  },
+  {
+   "id": "chainsaw-man-152231",
+   "name": "Tenshi no Akuma",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b152231-xNV2YsTRzEcS.png",
+   "universe": "chainsaw-man",
+   "power": 3800,
+   "popularity": 4723,
+   "anilistId": 152231
+  },
+  {
+   "id": "chainsaw-man-144596",
+   "name": "Himeno",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144596-kvL6SD2litJu.png",
+   "universe": "chainsaw-man",
+   "power": 3300,
+   "popularity": 4408,
+   "anilistId": 144596
+  },
+  {
+   "id": "chainsaw-man-144593",
+   "name": "Kishibe",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144593-hdCTT9t54z0s.png",
+   "universe": "chainsaw-man",
+   "power": 5000,
+   "popularity": 2876,
+   "anilistId": 144593
+  },
+  {
+   "id": "chainsaw-man-157232",
+   "name": "Beam",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157232-5GuWeqoFN9Kq.jpg",
+   "universe": "chainsaw-man",
+   "power": 3800,
+   "popularity": 2433,
+   "anilistId": 157232
+  },
+  {
+   "id": "chainsaw-man-157231",
+   "name": "Bouryoku no Majin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157231-hV81SwGqxl2R.jpg",
+   "universe": "chainsaw-man",
+   "power": 3200,
+   "popularity": 563,
+   "anilistId": 157231
+  },
+  {
+   "id": "chainsaw-man-157241",
+   "name": "Samurai Sword",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157241-GkgQVzkFrmUD.jpg",
+   "universe": "chainsaw-man",
+   "power": 3400,
+   "popularity": 283,
+   "anilistId": 157241
+  },
+  {
+   "id": "chainsaw-man-144595",
+   "name": "Michiko Tendou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144595-R8Lfn0egUR3q.png",
+   "universe": "chainsaw-man",
+   "power": 2500,
+   "popularity": 252,
+   "anilistId": 144595
+  },
+  {
+   "id": "chainsaw-man-174264",
+   "name": "Akane Sawatari ",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b174264-dLiZkMXoltQ9.png",
+   "universe": "chainsaw-man",
+   "power": 2800,
+   "popularity": 96,
+   "anilistId": 174264
+  }
+ ]
+}

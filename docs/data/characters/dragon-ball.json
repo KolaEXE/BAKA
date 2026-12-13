@@ -1,8 +1,17 @@
 {
  "universe": "dragon-ball",
  "label": "Dragon Ball",
- "generatedAt": "2026-12-13T12:56:29.923Z",
+ "generatedAt": "2026-12-13T13:10:22.643Z",
  "characters": [
+  {
+   "id": "dragon-ball-246",
+   "name": "Gokuu Son",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
+   "universe": "dragon-ball",
+   "power": 8800,
+   "popularity": 9865,
+   "anilistId": 246
+  },
   {
    "id": "dragon-ball-913",
    "name": "Vegeta",
@@ -20,6 +29,15 @@
    "power": 6900,
    "popularity": 3974,
    "anilistId": 2707
+  },
+  {
+   "id": "dragon-ball-2093",
+   "name": "Gohan Son",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2093-kdFZhqcNSsqW.png",
+   "universe": "dragon-ball",
+   "power": 8300,
+   "popularity": 3866,
+   "anilistId": 2093
   },
   {
    "id": "dragon-ball-914",
@@ -301,6 +319,15 @@
    "anilistId": 677
   },
   {
+   "id": "dragon-ball-4850",
+   "name": "Kita no Kaiou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/4850.jpg",
+   "universe": "dragon-ball",
+   "power": 3500,
+   "popularity": 144,
+   "anilistId": 4850
+  },
+  {
    "id": "dragon-ball-2151",
    "name": "Chaozu",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/2151.jpg",
@@ -308,6 +335,15 @@
    "power": 3200,
    "popularity": 137,
    "anilistId": 2151
+  },
+  {
+   "id": "dragon-ball-7309",
+   "name": "Karin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/7309.jpg",
+   "universe": "dragon-ball",
+   "power": 1000,
+   "popularity": 130,
+   "anilistId": 7309
   },
   {
    "id": "dragon-ball-6273",
@@ -346,6 +382,15 @@
    "anilistId": 146259
   },
   {
+   "id": "dragon-ball-2131",
+   "name": "Tao Pai Pai",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2131.jpg",
+   "universe": "dragon-ball",
+   "power": 3200,
+   "popularity": 96,
+   "anilistId": 2131
+  },
+  {
    "id": "dragon-ball-162508",
    "name": "Kale",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162508-Zv2hTgwLsy7W.jpg",
@@ -362,6 +407,15 @@
    "power": 3500,
    "popularity": 87,
    "anilistId": 6155
+  },
+  {
+   "id": "dragon-ball-2109",
+   "name": "Tenkaichi Budokai Announcer",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2109.jpg",
+   "universe": "dragon-ball",
+   "power": 100,
+   "popularity": 81,
+   "anilistId": 2109
   }
  ]
 }

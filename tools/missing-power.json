@@ -1,338 +1,438 @@
 {
- "one-piece": [
-  {
-   "name": "Gaimon",
-   "favourites": 138,
-   "anilistId": 10147
-  },
-  {
-   "name": "Chimney",
-   "favourites": 137,
-   "anilistId": 6496
-  },
-  {
-   "name": "Shakuyaku",
-   "favourites": 136,
-   "anilistId": 20178
-  },
-  {
-   "name": "Lilith",
-   "favourites": 136,
-   "anilistId": 290688
-  },
-  {
-   "name": "Hina",
-   "favourites": 134,
-   "anilistId": 20091
-  },
-  {
-   "name": "Chouchou",
-   "favourites": 131,
-   "anilistId": 42339
-  },
-  {
-   "name": "Calgara",
-   "favourites": 128,
-   "anilistId": 17190
-  },
-  {
-   "name": "Stussy",
-   "favourites": 126,
-   "anilistId": 135948
-  },
-  {
-   "name": "Imu",
-   "favourites": 124,
-   "anilistId": 128130
-  },
-  {
-   "name": "Kalifa",
-   "favourites": 119,
-   "anilistId": 5910
-  },
-  {
-   "name": "Keimi",
-   "favourites": 119,
-   "anilistId": 10101
-  },
-  {
-   "name": "Toki Kouzuki",
-   "favourites": 119,
-   "anilistId": 127845
-  },
-  {
-   "name": "Wiper",
-   "favourites": 109,
-   "anilistId": 7644
-  },
-  {
-   "name": "Saul Jaguar",
-   "favourites": 109,
-   "anilistId": 20330
-  },
-  {
-   "name": "Kawamatsu",
-   "favourites": 109,
-   "anilistId": 128125
-  },
-  {
-   "name": "Lucky Roux",
-   "favourites": 106,
-   "anilistId": 4885
-  },
-  {
-   "name": "Kuina",
-   "favourites": 104,
-   "anilistId": 21266
-  },
-  {
-   "name": "Vegapunk",
-   "favourites": 103,
-   "anilistId": 282077
-  },
-  {
-   "name": "Gunko Manmayer",
-   "favourites": 102,
-   "anilistId": 354398
-  },
-  {
-   "name": "Brogy",
-   "favourites": 101,
-   "anilistId": 5421
-  },
-  {
-   "name": "Dorry",
-   "favourites": 100,
-   "anilistId": 5420
-  },
-  {
-   "name": "Klabautermann",
-   "favourites": 99,
-   "anilistId": 28509
-  },
-  {
-   "name": "Yasuie Shimotsuki",
-   "favourites": 99,
-   "anilistId": 139957
-  },
-  {
-   "name": "Dadan Curly",
-   "favourites": 97,
-   "anilistId": 32554
-  },
-  {
-   "name": "Shyarly",
-   "favourites": 96,
-   "anilistId": 40274
-  },
-  {
-   "name": "Kuro",
-   "favourites": 90,
-   "anilistId": 2519
-  },
-  {
-   "name": "Olvia Nico",
-   "favourites": 90,
-   "anilistId": 21613
-  },
-  {
-   "name": "Kaya",
-   "favourites": 86,
-   "anilistId": 9880
-  },
-  {
-   "name": "Belo Betty",
-   "favourites": 84,
-   "anilistId": 126146
-  },
-  {
-   "name": "Kyoushirou",
-   "favourites": 84,
-   "anilistId": 127887
-  },
-  {
-   "name": "Toko",
-   "favourites": 83,
-   "anilistId": 131437
-  },
-  {
-   "name": "Doll",
-   "favourites": 81,
-   "anilistId": 298424
-  }
- ],
- "naruto": [
-  {
-   "name": "Samui",
-   "favourites": 128,
-   "anilistId": 22873
-  },
-  {
-   "name": "Gamatatsu",
-   "favourites": 107,
-   "anilistId": 16952
-  },
-  {
-   "name": "Hayate Gekkou",
-   "favourites": 101,
-   "anilistId": 7738
-  },
-  {
-   "name": "Omoi",
-   "favourites": 100,
-   "anilistId": 22872
-  },
-  {
-   "name": "Shukaku",
-   "favourites": 99,
-   "anilistId": 11813
-  },
-  {
-   "name": "Kurotsuchi",
-   "favourites": 85,
-   "anilistId": 23474
-  },
-  {
-   "name": "Chiyo",
-   "favourites": 80,
-   "anilistId": 12676
-  },
-  {
-   "name": "Guren",
-   "favourites": 80,
-   "anilistId": 20013
-  }
- ],
- "dragon-ball": [
-  {
-   "name": "Gokuu Son",
-   "favourites": 9865,
-   "anilistId": 246
-  },
-  {
-   "name": "Gohan Son",
-   "favourites": 3866,
-   "anilistId": 2093
-  },
-  {
-   "name": "Kita no Kaiou",
-   "favourites": 144,
-   "anilistId": 4850
-  },
-  {
-   "name": "Karin",
-   "favourites": 130,
-   "anilistId": 7309
-  },
-  {
-   "name": "Tao Pai Pai",
-   "favourites": 96,
-   "anilistId": 2131
-  },
-  {
-   "name": "Tenkaichi Budokai Announcer",
-   "favourites": 81,
-   "anilistId": 2109
-  },
-  {
-   "name": "Gohan Son",
-   "favourites": 80,
-   "anilistId": 2104
-  }
- ],
- "bleach": [
-  {
-   "name": "Kuugo Ginjou",
-   "favourites": 130,
-   "anilistId": 38471
-  },
-  {
-   "name": "Kaien Shiba",
-   "favourites": 101,
-   "anilistId": 1893
-  },
-  {
-   "name": "Ikumi Unagiya",
-   "favourites": 96,
-   "anilistId": 48557
-  },
-  {
-   "name": "Katen Kyoukotsu",
-   "favourites": 88,
-   "anilistId": 24525
-  },
-  {
-   "name": "Nova",
-   "favourites": 80,
-   "anilistId": 3501
-  }
- ],
- "jujutsu-kaisen": [
-  {
-   "name": "Nobuko Takada",
-   "favourites": 113,
-   "anilistId": 197119
-  },
-  {
-   "name": "Nagi Yoshino",
-   "favourites": 80,
-   "anilistId": 194056
-  }
- ],
- "hunter-x-hunter": [
-  {
-   "name": "Beans",
-   "favourites": 118,
-   "anilistId": 53271
-  },
-  {
-   "name": "Leroute",
-   "favourites": 98,
-   "anilistId": 10535
-  },
-  {
-   "name": "Baka Ki El Dogra",
-   "favourites": 91,
-   "anilistId": 6013
-  },
-  {
-   "name": "Baise",
-   "favourites": 82,
-   "anilistId": 33378
-  },
-  {
-   "name": "Pokkle",
-   "favourites": 81,
-   "anilistId": 33376
-  }
- ],
- "demon-slayer": [
-  {
-   "name": "Naho Takada",
-   "favourites": 99,
-   "anilistId": 145286
-  },
-  {
-   "name": "Kiyo Terauchi",
-   "favourites": 97,
-   "anilistId": 145287
-  },
-  {
-   "name": "Murata",
-   "favourites": 95,
-   "anilistId": 171150
-  },
-  {
-   "name": "Sumi Nakahara",
-   "favourites": 88,
-   "anilistId": 145289
-  },
-  {
-   "name": "Jigorou Kuwajima",
-   "favourites": 84,
-   "anilistId": 137775
-  }
- ],
+ "one-piece": [],
+ "naruto": [],
+ "dragon-ball": [],
+ "bleach": [],
+ "jujutsu-kaisen": [],
+ "hunter-x-hunter": [],
+ "demon-slayer": [],
  "my-hero-academia": [],
- "attack-on-titan": []
+ "attack-on-titan": [],
+ "one-punch-man": [
+  {
+   "name": "Mosquito Musume",
+   "favourites": 125,
+   "anilistId": 85797
+  }
+ ],
+ "black-clover": [
+  {
+   "name": "Kuro Nero",
+   "favourites": 1954,
+   "anilistId": 126948
+  },
+  {
+   "name": "Liebe",
+   "favourites": 741,
+   "anilistId": 192196
+  },
+  {
+   "name": "Dorothy Unsworth",
+   "favourites": 615,
+   "anilistId": 124458
+  },
+  {
+   "name": "Grey",
+   "favourites": 430,
+   "anilistId": 124444
+  },
+  {
+   "name": "Leopold Vermillion",
+   "favourites": 305,
+   "anilistId": 137881
+  },
+  {
+   "name": "Lily Aquaria",
+   "favourites": 303,
+   "anilistId": 124443
+  },
+  {
+   "name": "Zenon Zogratis",
+   "favourites": 282,
+   "anilistId": 167952
+  },
+  {
+   "name": "Vanica Zogratis",
+   "favourites": 276,
+   "anilistId": 168300
+  },
+  {
+   "name": "Mars",
+   "favourites": 216,
+   "anilistId": 124462
+  },
+  {
+   "name": "Henry Legolant",
+   "favourites": 198,
+   "anilistId": 124690
+  },
+  {
+   "name": "Rhya",
+   "favourites": 193,
+   "anilistId": 124473
+  },
+  {
+   "name": "Sally",
+   "favourites": 190,
+   "anilistId": 124519
+  },
+  {
+   "name": "Fana",
+   "favourites": 183,
+   "anilistId": 124479
+  },
+  {
+   "name": "Sekke Bronzazza",
+   "favourites": 122,
+   "anilistId": 124460
+  },
+  {
+   "name": "Lemiel Silvamillion Clover",
+   "favourites": 122,
+   "anilistId": 158550
+  },
+  {
+   "name": "Licita",
+   "favourites": 97,
+   "anilistId": 192588
+  },
+  {
+   "name": "Rebecca Scarlet",
+   "favourites": 87,
+   "anilistId": 124471
+  }
+ ],
+ "fairy-tail": [
+  {
+   "name": "Mavis Vermillion",
+   "favourites": 1350,
+   "anilistId": 50163
+  },
+  {
+   "name": "Loke",
+   "favourites": 492,
+   "anilistId": 8295
+  },
+  {
+   "name": "Virgo",
+   "favourites": 356,
+   "anilistId": 28116
+  },
+  {
+   "name": "Frosch",
+   "favourites": 344,
+   "anilistId": 51183
+  },
+  {
+   "name": "Aquarius",
+   "favourites": 287,
+   "anilistId": 26799
+  },
+  {
+   "name": "Plue",
+   "favourites": 281,
+   "anilistId": 5879
+  },
+  {
+   "name": "Kagura Mikazuchi",
+   "favourites": 275,
+   "anilistId": 61697
+  },
+  {
+   "name": "Charlés",
+   "favourites": 225,
+   "anilistId": 22723
+  },
+  {
+   "name": "Yukino Aguria",
+   "favourites": 189,
+   "anilistId": 62439
+  },
+  {
+   "name": "Pantherlily",
+   "favourites": 160,
+   "anilistId": 33526
+  },
+  {
+   "name": "Angel",
+   "favourites": 155,
+   "anilistId": 28559
+  },
+  {
+   "name": "Flare Corona",
+   "favourites": 154,
+   "anilistId": 56777
+  },
+  {
+   "name": "Minerva Orland",
+   "favourites": 149,
+   "anilistId": 63899
+  },
+  {
+   "name": "Lyon Vastia",
+   "favourites": 146,
+   "anilistId": 23843
+  },
+  {
+   "name": "Chelia Blendy",
+   "favourites": 140,
+   "anilistId": 64723
+  },
+  {
+   "name": "Aries",
+   "favourites": 123,
+   "anilistId": 33457
+  },
+  {
+   "name": "Ul",
+   "favourites": 120,
+   "anilistId": 8293
+  },
+  {
+   "name": "Bisca Mulan",
+   "favourites": 111,
+   "anilistId": 28548
+  },
+  {
+   "name": "Millianna",
+   "favourites": 91,
+   "anilistId": 34712
+  },
+  {
+   "name": "Erza Knightwalker",
+   "favourites": 85,
+   "anilistId": 37814
+  },
+  {
+   "name": "Lucy Ashley",
+   "favourites": 83,
+   "anilistId": 40437
+  }
+ ],
+ "jojo": [
+  {
+   "name": "Robert E. O. Speedwagon",
+   "favourites": 2477,
+   "anilistId": 21938
+  },
+  {
+   "name": "Mohammed Avdol",
+   "favourites": 1689,
+   "anilistId": 8946
+  },
+  {
+   "name": "Iggy",
+   "favourites": 1295,
+   "anilistId": 21089
+  },
+  {
+   "name": "Hermes Costello",
+   "favourites": 1242,
+   "anilistId": 13369
+  },
+  {
+   "name": "Vinegar Doppio",
+   "favourites": 1115,
+   "anilistId": 27156
+  },
+  {
+   "name": "Risotto Nero",
+   "favourites": 1021,
+   "anilistId": 27152
+  },
+  {
+   "name": "Trish Una",
+   "favourites": 885,
+   "anilistId": 27153
+  },
+  {
+   "name": "Rudol von Stroheim",
+   "favourites": 815,
+   "anilistId": 21958
+  },
+  {
+   "name": "Emporio Alnino",
+   "favourites": 751,
+   "anilistId": 28956
+  },
+  {
+   "name": "Will A. Zeppeli",
+   "favourites": 660,
+   "anilistId": 18062
+  },
+  {
+   "name": "Reimi  Sugimoto",
+   "favourites": 640,
+   "anilistId": 90167
+  },
+  {
+   "name": "Yukako Yamagishi",
+   "favourites": 511,
+   "anilistId": 42158
+  },
+  {
+   "name": "Mikitaka Hasekura",
+   "favourites": 459,
+   "anilistId": 24819
+  },
+  {
+   "name": "Tonio Trussardi",
+   "favourites": 326,
+   "anilistId": 130139
+  },
+  {
+   "name": "Suzie Q",
+   "favourites": 256,
+   "anilistId": 21962
+  },
+  {
+   "name": "Erina Pendleton",
+   "favourites": 242,
+   "anilistId": 21937
+  },
+  {
+   "name": "Shigekiyo Yanguu",
+   "favourites": 217,
+   "anilistId": 42156
+  },
+  {
+   "name": "Ghiaccio",
+   "favourites": 205,
+   "anilistId": 130143
+  },
+  {
+   "name": "Prosciutto",
+   "favourites": 163,
+   "anilistId": 78383
+  },
+  {
+   "name": "Hayato Kawajiri",
+   "favourites": 135,
+   "anilistId": 130133
+  },
+  {
+   "name": "Smokey Brown",
+   "favourites": 131,
+   "anilistId": 21957
+  },
+  {
+   "name": "Tomoko Higashikata",
+   "favourites": 128,
+   "anilistId": 130127
+  },
+  {
+   "name": "Boingo",
+   "favourites": 118,
+   "anilistId": 79703
+  },
+  {
+   "name": "Coco Jumbo",
+   "favourites": 114,
+   "anilistId": 142968
+  },
+  {
+   "name": "Yuuya Fungami",
+   "favourites": 105,
+   "anilistId": 130132
+  },
+  {
+   "name": "Cioccolata",
+   "favourites": 105,
+   "anilistId": 130149
+  },
+  {
+   "name": "Akira Otoishi",
+   "favourites": 94,
+   "anilistId": 42157
+  },
+  {
+   "name": "Anne",
+   "favourites": 85,
+   "anilistId": 130571
+  },
+  {
+   "name": "Gwess",
+   "favourites": 85,
+   "anilistId": 130608
+  },
+  {
+   "name": "Secco",
+   "favourites": 83,
+   "anilistId": 130151
+  }
+ ],
+ "chainsaw-man": [
+  {
+   "name": "Nyaako",
+   "favourites": 444,
+   "anilistId": 174271
+  },
+  {
+   "name": "Mirai no Akuma",
+   "favourites": 161,
+   "anilistId": 172887
+  },
+  {
+   "name": "Yuutarou Kurose",
+   "favourites": 120,
+   "anilistId": 144592
+  }
+ ],
+ "fullmetal-alchemist": [
+  {
+   "name": "Shao May",
+   "favourites": 281,
+   "anilistId": 23338
+  },
+  {
+   "name": "Barry the Chopper",
+   "favourites": 211,
+   "anilistId": 5428
+  },
+  {
+   "name": "Shinri",
+   "favourites": 211,
+   "anilistId": 33816
+  },
+  {
+   "name": "Maria Ross",
+   "favourites": 193,
+   "anilistId": 9319
+  },
+  {
+   "name": "Selim Bradley",
+   "favourites": 189,
+   "anilistId": 10982
+  },
+  {
+   "name": "Miles",
+   "favourites": 168,
+   "anilistId": 15540
+  },
+  {
+   "name": "Sheska",
+   "favourites": 140,
+   "anilistId": 8452
+  },
+  {
+   "name": "Nina Tucker",
+   "favourites": 102,
+   "anilistId": 4159
+  },
+  {
+   "name": "Sig Curtis",
+   "favourites": 98,
+   "anilistId": 10972
+  },
+  {
+   "name": "Black Hayate",
+   "favourites": 82,
+   "anilistId": 7203
+  },
+  {
+   "name": "Trisha Elric",
+   "favourites": 81,
+   "anilistId": 10085
+  }
+ ]
 }

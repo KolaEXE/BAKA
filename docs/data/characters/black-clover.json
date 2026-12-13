@@ -1,0 +1,250 @@
+{
+ "universe": "black-clover",
+ "label": "Black Clover",
+ "generatedAt": "2026-12-13T13:11:38.278Z",
+ "characters": [
+  {
+   "id": "black-clover-124440",
+   "name": "Yami Sukehiro",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124440-Lpdo6y8cljV6.png",
+   "universe": "black-clover",
+   "power": 5000,
+   "popularity": 11018,
+   "anilistId": 124440
+  },
+  {
+   "id": "black-clover-123285",
+   "name": "Asta",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b123285-tKijiuQErDS0.png",
+   "universe": "black-clover",
+   "power": 5200,
+   "popularity": 9665,
+   "anilistId": 123285
+  },
+  {
+   "id": "black-clover-123283",
+   "name": "Noelle Silva",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b123283-7nJHtKha0LSm.png",
+   "universe": "black-clover",
+   "power": 3600,
+   "popularity": 5027,
+   "anilistId": 123283
+  },
+  {
+   "id": "black-clover-123284",
+   "name": "Yuno",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png",
+   "universe": "black-clover",
+   "power": 5000,
+   "popularity": 3481,
+   "anilistId": 123284
+  },
+  {
+   "id": "black-clover-124522",
+   "name": "Mereoleona Vermillion",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124522-lJK4Hy6Aokie.png",
+   "universe": "black-clover",
+   "power": 4800,
+   "popularity": 2983,
+   "anilistId": 124522
+  },
+  {
+   "id": "black-clover-124435",
+   "name": "Julius Novachrono",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124435-gXFVXWrCcieK.jpg",
+   "universe": "black-clover",
+   "power": 5800,
+   "popularity": 2853,
+   "anilistId": 124435
+  },
+  {
+   "id": "black-clover-124449",
+   "name": "Luck Voltia",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124449-yLXJfZah72SL.png",
+   "universe": "black-clover",
+   "power": 4200,
+   "popularity": 2732,
+   "anilistId": 124449
+  },
+  {
+   "id": "black-clover-124459",
+   "name": "Zora Ideale",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124459-UggsjRUfNtko.png",
+   "universe": "black-clover",
+   "power": 3900,
+   "popularity": 1838,
+   "anilistId": 124459
+  },
+  {
+   "id": "black-clover-124436",
+   "name": "Vanessa Enoteca",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124436-dES6CtprlZNy.png",
+   "universe": "black-clover",
+   "power": 3000,
+   "popularity": 1678,
+   "anilistId": 124436
+  },
+  {
+   "id": "black-clover-124447",
+   "name": "Charmy Pappitson",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124447-2J1PKMgWETNT.png",
+   "universe": "black-clover",
+   "power": 3500,
+   "popularity": 1518,
+   "anilistId": 124447
+  },
+  {
+   "id": "black-clover-124438",
+   "name": "Mimosa Vermillion",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124438-nTvKfJaMD4d5.jpg",
+   "universe": "black-clover",
+   "power": 2400,
+   "popularity": 1513,
+   "anilistId": 124438
+  },
+  {
+   "id": "black-clover-124433",
+   "name": "Finral Roulacase",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124433-QyoZrgIUsSpd.png",
+   "universe": "black-clover",
+   "power": 3100,
+   "popularity": 1429,
+   "anilistId": 124433
+  },
+  {
+   "id": "black-clover-187268",
+   "name": "Nacht Faust",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b187268-vkcrcTvjNSrA.png",
+   "universe": "black-clover",
+   "power": 4000,
+   "popularity": 1215,
+   "anilistId": 187268
+  },
+  {
+   "id": "black-clover-124434",
+   "name": "Charlotte Roselei",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124434-ZmaDj2J5lSId.png",
+   "universe": "black-clover",
+   "power": 3000,
+   "popularity": 1198,
+   "anilistId": 124434
+  },
+  {
+   "id": "black-clover-124439",
+   "name": "Magna Swing",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124439-EqjbyC8GOKW0.jpg",
+   "universe": "black-clover",
+   "power": 2800,
+   "popularity": 1198,
+   "anilistId": 124439
+  },
+  {
+   "id": "black-clover-124521",
+   "name": "Fuegoleon Vermillion",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124521-MqX5KT2tGSa8.png",
+   "universe": "black-clover",
+   "power": 4300,
+   "popularity": 691,
+   "anilistId": 124521
+  },
+  {
+   "id": "black-clover-124442",
+   "name": "Nozel Silva",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124442-KpZhHmhjw2EG.png",
+   "universe": "black-clover",
+   "power": 4800,
+   "popularity": 665,
+   "anilistId": 124442
+  },
+  {
+   "id": "black-clover-124448",
+   "name": "Gordon Agrippa",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124448-YHRpWxJUhNnw.png",
+   "universe": "black-clover",
+   "power": 2700,
+   "popularity": 544,
+   "anilistId": 124448
+  },
+  {
+   "id": "black-clover-124441",
+   "name": "William Vangeance",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124441-nggzgZExhb1w.png",
+   "universe": "black-clover",
+   "power": 5200,
+   "popularity": 462,
+   "anilistId": 124441
+  },
+  {
+   "id": "black-clover-124446",
+   "name": "Gauche Adlai",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124446-4YXFoCIllCKh.png",
+   "universe": "black-clover",
+   "power": 3100,
+   "popularity": 356,
+   "anilistId": 124446
+  },
+  {
+   "id": "black-clover-124457",
+   "name": "Rill Boismortier",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124457-d3MtJfUT6yqI.png",
+   "universe": "black-clover",
+   "power": 3400,
+   "popularity": 341,
+   "anilistId": 124457
+  },
+  {
+   "id": "black-clover-124437",
+   "name": "Klaus Lunettes",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124437-3C1plJbD8jSn.png",
+   "universe": "black-clover",
+   "power": 3000,
+   "popularity": 285,
+   "anilistId": 124437
+  },
+  {
+   "id": "black-clover-124472",
+   "name": "Licht",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124472-sCjDIE5232uS.png",
+   "universe": "black-clover",
+   "power": 6000,
+   "popularity": 284,
+   "anilistId": 124472
+  },
+  {
+   "id": "black-clover-124456",
+   "name": "Jack the Ripper",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124456-llrSWfAXlnbb.png",
+   "universe": "black-clover",
+   "power": 3800,
+   "popularity": 273,
+   "anilistId": 124456
+  },
+  {
+   "id": "black-clover-124985",
+   "name": "Sol Marron",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124985-y8DFuDY9iDXX.png",
+   "universe": "black-clover",
+   "power": 2600,
+   "popularity": 144,
+   "anilistId": 124985
+  },
+  {
+   "id": "black-clover-163782",
+   "name": "Dante Zogratis",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b163782-lbNzUCyy4lk0.png",
+   "universe": "black-clover",
+   "power": 6200,
+   "popularity": 131,
+   "anilistId": 163782
+  },
+  {
+   "id": "black-clover-161333",
+   "name": "Zagred",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b161333-PqfhwYg3AqKJ.png",
+   "universe": "black-clover",
+   "power": 6800,
+   "popularity": 81,
+   "anilistId": 161333
+  }
+ ]
+}

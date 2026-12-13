@@ -100,5 +100,75 @@
   "minFavourites": 80,
   "maxCharacters": 400,
   "pages": 8
+ },
+ {
+  "id": "one-punch-man",
+  "label": "One Punch Man",
+  "search": [
+   "One Punch Man"
+  ],
+  "ids": [],
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
+ },
+ {
+  "id": "black-clover",
+  "label": "Black Clover",
+  "search": [
+   "Black Clover"
+  ],
+  "ids": [],
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
+ },
+ {
+  "id": "fairy-tail",
+  "label": "Fairy Tail",
+  "search": [
+   "Fairy Tail"
+  ],
+  "ids": [],
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
+ },
+ {
+  "id": "jojo",
+  "label": "JoJo's Bizarre Adventure",
+  "search": [
+   "JoJo no Kimyou na Bouken",
+   "JoJo no Kimyou na Bouken: Stardust Crusaders",
+   "JoJo no Kimyou na Bouken: Diamond wa Kudakenai",
+   "JoJo no Kimyou na Bouken: Ougon no Kaze",
+   "JoJo no Kimyou na Bouken: Stone Ocean"
+  ],
+  "ids": [],
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
+ },
+ {
+  "id": "chainsaw-man",
+  "label": "Chainsaw Man",
+  "search": [
+   "Chainsaw Man"
+  ],
+  "ids": [],
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
+ },
+ {
+  "id": "fullmetal-alchemist",
+  "label": "Fullmetal Alchemist",
+  "search": [
+   "Hagane no Renkinjutsushi: Fullmetal Alchemist"
+  ],
+  "ids": [],
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  }
 ]

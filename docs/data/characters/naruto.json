@@ -1,7 +1,7 @@
 {
  "universe": "naruto",
  "label": "Naruto",
- "generatedAt": "2026-12-13T12:55:37.476Z",
+ "generatedAt": "2026-12-13T13:08:30.210Z",
  "characters": [
   {
    "id": "naruto-14",
@@ -616,6 +616,60 @@
    "anilistId": 23476
   },
   {
+   "id": "naruto-22873",
+   "name": "Samui",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22873-xiuMAVpFZqrH.png",
+   "universe": "naruto",
+   "power": 3000,
+   "popularity": 128,
+   "anilistId": 22873
+  },
+  {
+   "id": "naruto-16952",
+   "name": "Gamatatsu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/16952.jpg",
+   "universe": "naruto",
+   "power": 900,
+   "popularity": 107,
+   "anilistId": 16952
+  },
+  {
+   "id": "naruto-7738",
+   "name": "Hayate Gekkou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n7738-jp6LVMZ3nwXR.png",
+   "universe": "naruto",
+   "power": 2400,
+   "popularity": 101,
+   "anilistId": 7738
+  },
+  {
+   "id": "naruto-22872",
+   "name": "Omoi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22872-Yrgn2o1Esb4V.png",
+   "universe": "naruto",
+   "power": 2700,
+   "popularity": 100,
+   "anilistId": 22872
+  },
+  {
+   "id": "naruto-11813",
+   "name": "Shukaku",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/11813.jpg",
+   "universe": "naruto",
+   "power": 5000,
+   "popularity": 99,
+   "anilistId": 11813
+  },
+  {
+   "id": "naruto-23474",
+   "name": "Kurotsuchi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23474-A2jtQe3eCGYF.jpg",
+   "universe": "naruto",
+   "power": 2800,
+   "popularity": 85,
+   "anilistId": 23474
+  },
+  {
    "id": "naruto-197843",
    "name": "Indra Ootsutsuki",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b197843-kUcrXaFGesMU.jpg",
@@ -632,6 +686,24 @@
    "power": 1900,
    "popularity": 82,
    "anilistId": 21122
+  },
+  {
+   "id": "naruto-12676",
+   "name": "Chiyo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/12676.jpg",
+   "universe": "naruto",
+   "power": 3000,
+   "popularity": 80,
+   "anilistId": 12676
+  },
+  {
+   "id": "naruto-20013",
+   "name": "Guren",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/20013.jpg",
+   "universe": "naruto",
+   "power": 3200,
+   "popularity": 80,
+   "anilistId": 20013
   }
  ]
 }

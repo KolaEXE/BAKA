@@ -1,0 +1,214 @@
+{
+ "universe": "fullmetal-alchemist",
+ "label": "Fullmetal Alchemist",
+ "generatedAt": "2026-12-13T13:13:43.697Z",
+ "characters": [
+  {
+   "id": "fullmetal-alchemist-11",
+   "name": "Edward Elric",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 4300,
+   "popularity": 19470,
+   "anilistId": 11
+  },
+  {
+   "id": "fullmetal-alchemist-68",
+   "name": "Roy Mustang",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png",
+   "universe": "fullmetal-alchemist",
+   "power": 4500,
+   "popularity": 14649,
+   "anilistId": 68
+  },
+  {
+   "id": "fullmetal-alchemist-12",
+   "name": "Alphonse Elric",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12-tCKu8yK5kFL5.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 4100,
+   "popularity": 7476,
+   "anilistId": 12
+  },
+  {
+   "id": "fullmetal-alchemist-63",
+   "name": "Winry Rockbell",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/63-xloedtYxiJ2E.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 200,
+   "popularity": 4201,
+   "anilistId": 63
+  },
+  {
+   "id": "fullmetal-alchemist-70",
+   "name": "Riza Hawkeye",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b70-k4bCgDspyOdI.png",
+   "universe": "fullmetal-alchemist",
+   "power": 2200,
+   "popularity": 4169,
+   "anilistId": 70
+  },
+  {
+   "id": "fullmetal-alchemist-3293",
+   "name": "Ling Yao",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 3100,
+   "popularity": 3676,
+   "anilistId": 3293
+  },
+  {
+   "id": "fullmetal-alchemist-351",
+   "name": "Greed",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 4000,
+   "popularity": 3003,
+   "anilistId": 351
+  },
+  {
+   "id": "fullmetal-alchemist-69",
+   "name": "Maes Hughes",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b69-MRetSG8Qevvu.png",
+   "universe": "fullmetal-alchemist",
+   "power": 1200,
+   "popularity": 2910,
+   "anilistId": 69
+  },
+  {
+   "id": "fullmetal-alchemist-66",
+   "name": "Scar",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b66-bLbGWXrmDqfV.png",
+   "universe": "fullmetal-alchemist",
+   "power": 3500,
+   "popularity": 2477,
+   "anilistId": 66
+  },
+  {
+   "id": "fullmetal-alchemist-3934",
+   "name": "Olivier Mira Armstrong",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3934-MKTV6tQeP8T3.png",
+   "universe": "fullmetal-alchemist",
+   "power": 3000,
+   "popularity": 2390,
+   "anilistId": 3934
+  },
+  {
+   "id": "fullmetal-alchemist-2079",
+   "name": "Alex Louis Armstrong",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2079-RnhPS44vyqpJ.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 3600,
+   "popularity": 2014,
+   "anilistId": 2079
+  },
+  {
+   "id": "fullmetal-alchemist-651",
+   "name": "Envy",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b651-S4mzVOTMzej6.png",
+   "universe": "fullmetal-alchemist",
+   "power": 3400,
+   "popularity": 1830,
+   "anilistId": 651
+  },
+  {
+   "id": "fullmetal-alchemist-9792",
+   "name": "Van Hohenheim",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9792-YA8kiO4NjmGL.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 4800,
+   "popularity": 1733,
+   "anilistId": 9792
+  },
+  {
+   "id": "fullmetal-alchemist-5103",
+   "name": "King Bradley",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5103-jnflrjKevO3z.png",
+   "universe": "fullmetal-alchemist",
+   "power": 4400,
+   "popularity": 1678,
+   "anilistId": 5103
+  },
+  {
+   "id": "fullmetal-alchemist-67",
+   "name": "Izumi Curtis",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b67-ggB3aC6DzQqB.png",
+   "universe": "fullmetal-alchemist",
+   "power": 3400,
+   "popularity": 1444,
+   "anilistId": 67
+  },
+  {
+   "id": "fullmetal-alchemist-3292",
+   "name": "Lan Fan",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3292-aK72k3syf1qP.png",
+   "universe": "fullmetal-alchemist",
+   "power": 2600,
+   "popularity": 739,
+   "anilistId": 3292
+  },
+  {
+   "id": "fullmetal-alchemist-650",
+   "name": "Lust",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b650-viEy6bOIcGiU.png",
+   "universe": "fullmetal-alchemist",
+   "power": 3300,
+   "popularity": 676,
+   "anilistId": 650
+  },
+  {
+   "id": "fullmetal-alchemist-6590",
+   "name": "Solf Kimblee",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6590-HIiNVX4XVFom.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 3800,
+   "popularity": 530,
+   "anilistId": 6590
+  },
+  {
+   "id": "fullmetal-alchemist-15532",
+   "name": "May Chang",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/15532.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 2300,
+   "popularity": 439,
+   "anilistId": 15532
+  },
+  {
+   "id": "fullmetal-alchemist-4685",
+   "name": "Jean Havoc",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n4685-9uloq4hxlcTw.png",
+   "universe": "fullmetal-alchemist",
+   "power": 1800,
+   "popularity": 293,
+   "anilistId": 4685
+  },
+  {
+   "id": "fullmetal-alchemist-65",
+   "name": "Pinako Rockbell",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65-Yw7j20Y9uewh.png",
+   "universe": "fullmetal-alchemist",
+   "power": 200,
+   "popularity": 136,
+   "anilistId": 65
+  },
+  {
+   "id": "fullmetal-alchemist-15542",
+   "name": "Flask no Homunculus",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n15542-7kL0vJ9U8bVR.png",
+   "universe": "fullmetal-alchemist",
+   "power": 6300,
+   "popularity": 124,
+   "anilistId": 15542
+  },
+  {
+   "id": "fullmetal-alchemist-5411",
+   "name": "Gluttony",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/5411.jpg",
+   "universe": "fullmetal-alchemist",
+   "power": 3600,
+   "popularity": 99,
+   "anilistId": 5411
+  }
+ ]
+}

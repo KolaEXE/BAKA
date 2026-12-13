@@ -1,7 +1,7 @@
 {
  "universe": "bleach",
  "label": "Bleach",
- "generatedAt": "2026-12-13T12:57:37.838Z",
+ "generatedAt": "2026-12-13T13:10:30.557Z",
  "characters": [
   {
    "id": "bleach-5",
@@ -499,6 +499,24 @@
    "anilistId": 3210
   },
   {
+   "id": "bleach-38471",
+   "name": "Kuugo Ginjou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b38471-hakxlfbUxEQO.png",
+   "universe": "bleach",
+   "power": 4500,
+   "popularity": 130,
+   "anilistId": 38471
+  },
+  {
+   "id": "bleach-1893",
+   "name": "Kaien Shiba",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1893-dd3KycfGEIGl.png",
+   "universe": "bleach",
+   "power": 3200,
+   "popularity": 101,
+   "anilistId": 1893
+  },
+  {
    "id": "bleach-7426",
    "name": "Pesche Guatiche",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/7426.jpg",
@@ -517,6 +535,15 @@
    "anilistId": 1096
   },
   {
+   "id": "bleach-48557",
+   "name": "Ikumi Unagiya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b48557-H94I98rbMbEk.png",
+   "universe": "bleach",
+   "power": 2500,
+   "popularity": 96,
+   "anilistId": 48557
+  },
+  {
    "id": "bleach-1091",
    "name": "Ganju Shiba",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1091-yuxA8VXns4ui.png",
@@ -526,6 +553,15 @@
    "anilistId": 1091
   },
   {
+   "id": "bleach-24525",
+   "name": "Katen Kyoukotsu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/24525.jpg",
+   "universe": "bleach",
+   "power": 4000,
+   "popularity": 88,
+   "anilistId": 24525
+  },
+  {
    "id": "bleach-10507",
    "name": "Baraggan Louisenbairn",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/10507.jpg",
@@ -533,6 +569,15 @@
    "power": 4900,
    "popularity": 84,
    "anilistId": 10507
+  },
+  {
+   "id": "bleach-3501",
+   "name": "Nova",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/3501.jpg",
+   "universe": "bleach",
+   "power": 2000,
+   "popularity": 80,
+   "anilistId": 3501
   }
  ]
 }
