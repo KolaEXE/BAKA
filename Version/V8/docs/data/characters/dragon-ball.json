@@ -1,0 +1,259 @@
+{
+ "universe": "dragon-ball",
+ "label": "Dragon Ball",
+ "generatedAt": "2026-12-11T09:58:00.770Z",
+ "characters": [
+  {
+   "id": "dragon-ball-913",
+   "name": "Vegeta",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png",
+   "universe": "dragon-ball",
+   "power": 8500,
+   "popularity": 7454,
+   "anilistId": 913
+  },
+  {
+   "id": "dragon-ball-2707",
+   "name": "Trunks",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2707-YKWmn4q87oF8.png",
+   "universe": "dragon-ball",
+   "power": 6900,
+   "popularity": 3973,
+   "anilistId": 2707
+  },
+  {
+   "id": "dragon-ball-2093",
+   "name": "Gohan Son",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2093-kdFZhqcNSsqW.png",
+   "universe": "dragon-ball",
+   "power": 8300,
+   "popularity": 3867,
+   "anilistId": 2093
+  },
+  {
+   "id": "dragon-ball-914",
+   "name": "Piccolo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg",
+   "universe": "dragon-ball",
+   "power": 6800,
+   "popularity": 3596,
+   "anilistId": 914
+  },
+  {
+   "id": "dragon-ball-678",
+   "name": "Bulma",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b678-2YCe13F0tFos.jpg",
+   "universe": "dragon-ball",
+   "power": 400,
+   "popularity": 1572,
+   "anilistId": 678
+  },
+  {
+   "id": "dragon-ball-3694",
+   "name": "Freeza",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3694-bDfOdSSdFfPv.png",
+   "universe": "dragon-ball",
+   "power": 8000,
+   "popularity": 1487,
+   "anilistId": 3694
+  },
+  {
+   "id": "dragon-ball-4318",
+   "name": "Jinzouningen 18-gou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4318-HfIy9rOIOZXM.png",
+   "universe": "dragon-ball",
+   "power": 6300,
+   "popularity": 1254,
+   "anilistId": 4318
+  },
+  {
+   "id": "dragon-ball-76348",
+   "name": "Beerus",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b76348-pGWrznfxgPIV.png",
+   "universe": "dragon-ball",
+   "power": 9000,
+   "popularity": 1231,
+   "anilistId": 76348
+  },
+  {
+   "id": "dragon-ball-3908",
+   "name": "Cell",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/3908.jpg",
+   "universe": "dragon-ball",
+   "power": 7000,
+   "popularity": 1153,
+   "anilistId": 3908
+  },
+  {
+   "id": "dragon-ball-126199",
+   "name": "Goku Black",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126199-SKYF7o73fQtX.jpg",
+   "universe": "dragon-ball",
+   "power": 8400,
+   "popularity": 1011,
+   "anilistId": 126199
+  },
+  {
+   "id": "dragon-ball-2159",
+   "name": "Kuririn",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2159-qtEuMYyOUkwY.jpg",
+   "universe": "dragon-ball",
+   "power": 5600,
+   "popularity": 980,
+   "anilistId": 2159
+  },
+  {
+   "id": "dragon-ball-6167",
+   "name": "Muten Roushi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6167-aMPt1bHf5YbV.jpg",
+   "universe": "dragon-ball",
+   "power": 5200,
+   "popularity": 909,
+   "anilistId": 6167
+  },
+  {
+   "id": "dragon-ball-6122",
+   "name": "Bardock",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6122-N8XCxV2YPd1r.png",
+   "universe": "dragon-ball",
+   "power": 4600,
+   "popularity": 808,
+   "anilistId": 6122
+  },
+  {
+   "id": "dragon-ball-2147",
+   "name": "Jinzouningen 17-gou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2147-AQ0iJ9QEmwPf.png",
+   "universe": "dragon-ball",
+   "power": 6500,
+   "popularity": 688,
+   "anilistId": 2147
+  },
+  {
+   "id": "dragon-ball-1012",
+   "name": "Majin Boo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/1012.jpg",
+   "universe": "dragon-ball",
+   "power": 7300,
+   "popularity": 675,
+   "anilistId": 1012
+  },
+  {
+   "id": "dragon-ball-2111",
+   "name": "Videl",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2111-9XqkV0tpjRPB.png",
+   "universe": "dragon-ball",
+   "power": 1500,
+   "popularity": 668,
+   "anilistId": 2111
+  },
+  {
+   "id": "dragon-ball-2551",
+   "name": "Goten Son",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2551.jpg",
+   "universe": "dragon-ball",
+   "power": 6000,
+   "popularity": 522,
+   "anilistId": 2551
+  },
+  {
+   "id": "dragon-ball-76346",
+   "name": "Whis",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b76346-BNh2DE5Rh2IW.jpg",
+   "universe": "dragon-ball",
+   "power": 9300,
+   "popularity": 506,
+   "anilistId": 76346
+  },
+  {
+   "id": "dragon-ball-5499",
+   "name": "Tenshinhan",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5499-Cn9kTD2J9dU5.png",
+   "universe": "dragon-ball",
+   "power": 5800,
+   "popularity": 470,
+   "anilistId": 5499
+  },
+  {
+   "id": "dragon-ball-4014",
+   "name": "Yamcha",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4014-of2ONLvA7T8p.jpg",
+   "universe": "dragon-ball",
+   "power": 4700,
+   "popularity": 425,
+   "anilistId": 4014
+  },
+  {
+   "id": "dragon-ball-2102",
+   "name": "Chi-Chi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2102.jpg",
+   "universe": "dragon-ball",
+   "power": 600,
+   "popularity": 362,
+   "anilistId": 2102
+  },
+  {
+   "id": "dragon-ball-126883",
+   "name": "Hit",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126883-TeOFpUuzgqgW.png",
+   "universe": "dragon-ball",
+   "power": 8000,
+   "popularity": 345,
+   "anilistId": 126883
+  },
+  {
+   "id": "dragon-ball-3168",
+   "name": "Pan",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3168-z2Iy2r5zVUTe.png",
+   "universe": "dragon-ball",
+   "power": 1200,
+   "popularity": 294,
+   "anilistId": 3168
+  },
+  {
+   "id": "dragon-ball-126257",
+   "name": "Jiren",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126257-nGjgbsnxZkUB.png",
+   "universe": "dragon-ball",
+   "power": 8700,
+   "popularity": 283,
+   "anilistId": 126257
+  },
+  {
+   "id": "dragon-ball-126882",
+   "name": "Zamasu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/126882-NQ14AE5TZCCr.jpg",
+   "universe": "dragon-ball",
+   "power": 8200,
+   "popularity": 237,
+   "anilistId": 126882
+  },
+  {
+   "id": "dragon-ball-126822",
+   "name": "Caulifla",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/126822-yhQlVdPAIAhi.jpg",
+   "universe": "dragon-ball",
+   "power": 7100,
+   "popularity": 196,
+   "anilistId": 126822
+  },
+  {
+   "id": "dragon-ball-2099",
+   "name": "Jinzouningen 16-gou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2099.jpg",
+   "universe": "dragon-ball",
+   "power": 5800,
+   "popularity": 169,
+   "anilistId": 2099
+  },
+  {
+   "id": "dragon-ball-2143",
+   "name": "Mai",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2143.jpg",
+   "universe": "dragon-ball",
+   "power": 600,
+   "popularity": 166,
+   "anilistId": 2143
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "universe": "bleach",
  "label": "Bleach",
- "generatedAt": "2026-12-11T09:58:07.023Z",
+ "generatedAt": "2026-12-13T12:57:37.838Z",
  "characters": [
   {
    "id": "bleach-5",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png",
    "universe": "bleach",
    "power": 7000,
-   "popularity": 14854,
+   "popularity": 14864,
    "anilistId": 5
   },
   {
@@ -18,7 +18,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b210-mw01NrQfRjzT.png",
    "universe": "bleach",
    "power": 5500,
-   "popularity": 8503,
+   "popularity": 8505,
    "anilistId": 210
   },
   {
@@ -27,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6-25WoBeWMZXBc.png",
    "universe": "bleach",
    "power": 3900,
-   "popularity": 7570,
+   "popularity": 7573,
    "anilistId": 6
   },
   {
@@ -45,7 +45,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png",
    "universe": "bleach",
    "power": 4600,
-   "popularity": 7170,
+   "popularity": 7172,
    "anilistId": 908
   },
   {
@@ -54,7 +54,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b909-slhoFBon7oiH.jpg",
    "universe": "bleach",
    "power": 5800,
-   "popularity": 6250,
+   "popularity": 6253,
    "anilistId": 909
   },
   {
@@ -63,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png",
    "universe": "bleach",
    "power": 5000,
-   "popularity": 4601,
+   "popularity": 4605,
    "anilistId": 1081
   },
   {
@@ -81,8 +81,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7-JdR4betokDjR.jpg",
    "universe": "bleach",
    "power": 2800,
-   "popularity": 3871,
+   "popularity": 3872,
    "anilistId": 7
+  },
+  {
+   "id": "bleach-245",
+   "name": "Toushirou Hitsugaya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b245-buy3Cfn6IFSB.jpg",
+   "universe": "bleach",
+   "power": 5300,
+   "popularity": 3736,
+   "anilistId": 245
   },
   {
    "id": "bleach-907",
@@ -90,7 +99,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b907-kgnDKeMtEN5y.png",
    "universe": "bleach",
    "power": 5600,
-   "popularity": 3445,
+   "popularity": 3448,
    "anilistId": 907
   },
   {
@@ -99,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1088-6oO10CmxZ1lP.jpg",
    "universe": "bleach",
    "power": 5700,
-   "popularity": 3232,
+   "popularity": 3234,
    "anilistId": 1088
   },
   {
@@ -108,7 +117,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1084-36qzqGdvxVLI.jpg",
    "universe": "bleach",
    "power": 5000,
-   "popularity": 2559,
+   "popularity": 2561,
    "anilistId": 1084
   },
   {
@@ -117,7 +126,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1087-wMTny26FezYB.png",
    "universe": "bleach",
    "power": 4500,
-   "popularity": 2249,
+   "popularity": 2248,
    "anilistId": 1087
   },
   {
@@ -135,7 +144,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b564-a6LJitrjSfKC.jpg",
    "universe": "bleach",
    "power": 3700,
-   "popularity": 1853,
+   "popularity": 1850,
    "anilistId": 564
   },
   {
@@ -144,7 +153,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b904-bdfi2xqHicCj.png",
    "universe": "bleach",
    "power": 3300,
-   "popularity": 1788,
+   "popularity": 1789,
    "anilistId": 904
   },
   {
@@ -153,8 +162,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4730-zvzowqOHaQL2.png",
    "universe": "bleach",
    "power": 4400,
-   "popularity": 1780,
+   "popularity": 1781,
    "anilistId": 4730
+  },
+  {
+   "id": "bleach-905",
+   "name": "Soi Fon",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b905-zKwCoIRiYJSr.png",
+   "universe": "bleach",
+   "power": 3600,
+   "popularity": 1774,
+   "anilistId": 905
   },
   {
    "id": "bleach-575",
@@ -162,7 +180,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/575.jpg",
    "universe": "bleach",
    "power": 3500,
-   "popularity": 1591,
+   "popularity": 1590,
    "anilistId": 575
   },
   {
@@ -171,7 +189,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3845-B0r5OCEkdJOR.png",
    "universe": "bleach",
    "power": 5600,
-   "popularity": 1431,
+   "popularity": 1428,
    "anilistId": 3845
   },
   {
@@ -180,8 +198,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1168-y2jsGtlJVv4z.png",
    "universe": "bleach",
    "power": 3900,
-   "popularity": 1398,
+   "popularity": 1399,
    "anilistId": 1168
+  },
+  {
+   "id": "bleach-911",
+   "name": "Zangetsu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b911-KgzOcvf4jhOh.png",
+   "universe": "bleach",
+   "power": 5500,
+   "popularity": 1109,
+   "anilistId": 911
   },
   {
    "id": "bleach-1095",
@@ -189,7 +216,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1095-0vUC9qW8qXey.png",
    "universe": "bleach",
    "power": 3600,
-   "popularity": 947,
+   "popularity": 946,
    "anilistId": 1095
   },
   {
@@ -198,7 +225,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1151-izBrO6oWMvDv.png",
    "universe": "bleach",
    "power": 3300,
-   "popularity": 844,
+   "popularity": 843,
    "anilistId": 1151
   },
   {
@@ -216,8 +243,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/1089.jpg",
    "universe": "bleach",
    "power": 300,
-   "popularity": 794,
+   "popularity": 795,
    "anilistId": 1089
+  },
+  {
+   "id": "bleach-5726",
+   "name": "Genryuusai Yamamoto",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5726-mO7kc8Abka9J.jpg",
+   "universe": "bleach",
+   "power": 6800,
+   "popularity": 761,
+   "anilistId": 5726
   },
   {
    "id": "bleach-3212",
@@ -234,8 +270,35 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3217-WahxtOqdRxJq.png",
    "universe": "bleach",
    "power": 4800,
-   "popularity": 733,
+   "popularity": 735,
    "anilistId": 3217
+  },
+  {
+   "id": "bleach-3100",
+   "name": "Nemu Kurotsuchi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3100-RTZLrbclOLRh.jpg",
+   "universe": "bleach",
+   "power": 2400,
+   "popularity": 727,
+   "anilistId": 3100
+  },
+  {
+   "id": "bleach-39609",
+   "name": "Riruka Dokugamine",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b39609-uFe2eljvz1Sn.png",
+   "universe": "bleach",
+   "power": 3200,
+   "popularity": 714,
+   "anilistId": 39609
+  },
+  {
+   "id": "bleach-2682",
+   "name": "Juushirou Ukitake",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2682-4BB6qdB296iG.png",
+   "universe": "bleach",
+   "power": 5000,
+   "popularity": 602,
+   "anilistId": 2682
   },
   {
    "id": "bleach-1090",
@@ -243,7 +306,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/1090.jpg",
    "universe": "bleach",
    "power": 2800,
-   "popularity": 472,
+   "popularity": 473,
    "anilistId": 1090
   },
   {
@@ -281,6 +344,24 @@
    "power": 3200,
    "popularity": 250,
    "anilistId": 3911
+  },
+  {
+   "id": "bleach-3095",
+   "name": "Nanao Ise",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3095-jgR7uWIcBnzL.png",
+   "universe": "bleach",
+   "power": 2500,
+   "popularity": 246,
+   "anilistId": 3095
+  },
+  {
+   "id": "bleach-2343",
+   "name": "Lisa Yadoumaru",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2343-UzmRMWkqWGhV.png",
+   "universe": "bleach",
+   "power": 3200,
+   "popularity": 234,
+   "anilistId": 2343
   },
   {
    "id": "bleach-4298",
@@ -328,6 +409,24 @@
    "anilistId": 4018
   },
   {
+   "id": "bleach-2161",
+   "name": "Hanatarou Yamada",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2161-DyKLTXn1hkcL.png",
+   "universe": "bleach",
+   "power": 500,
+   "popularity": 185,
+   "anilistId": 2161
+  },
+  {
+   "id": "bleach-3211",
+   "name": "Szayel Aporro Grantz",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3211-zqoObUuMBvul.png",
+   "universe": "bleach",
+   "power": 4000,
+   "popularity": 176,
+   "anilistId": 3211
+  },
+  {
    "id": "bleach-1092",
    "name": "Momo Hinamori",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/1092.jpg",
@@ -344,6 +443,96 @@
    "power": 4000,
    "popularity": 168,
    "anilistId": 2344
+  },
+  {
+   "id": "bleach-41052",
+   "name": "Shuukurou Tsukishima",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b41052-qYaEYkyc7JIQ.png",
+   "universe": "bleach",
+   "power": 4300,
+   "popularity": 162,
+   "anilistId": 41052
+  },
+  {
+   "id": "bleach-1083",
+   "name": "Ryuuken Ishida",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1083-NnfsmUxq9493.png",
+   "universe": "bleach",
+   "power": 3000,
+   "popularity": 153,
+   "anilistId": 1083
+  },
+  {
+   "id": "bleach-3528",
+   "name": "Ururu Tsumugiya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3528-KwSjRgsgYqW8.png",
+   "universe": "bleach",
+   "power": 1000,
+   "popularity": 145,
+   "anilistId": 3528
+  },
+  {
+   "id": "bleach-22849",
+   "name": "Masaki Kurosaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22849-otOHGvyllWxD.png",
+   "universe": "bleach",
+   "power": 2500,
+   "popularity": 145,
+   "anilistId": 22849
+  },
+  {
+   "id": "bleach-2342",
+   "name": "Mashiro Kuna",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2342-HgxxCTpDXn8P.png",
+   "universe": "bleach",
+   "power": 3000,
+   "popularity": 144,
+   "anilistId": 2342
+  },
+  {
+   "id": "bleach-3210",
+   "name": "Nnoitra Gilga",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3210-QlxtHKmXjFk0.png",
+   "universe": "bleach",
+   "power": 3900,
+   "popularity": 137,
+   "anilistId": 3210
+  },
+  {
+   "id": "bleach-7426",
+   "name": "Pesche Guatiche",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/7426.jpg",
+   "universe": "bleach",
+   "power": 1000,
+   "popularity": 99,
+   "anilistId": 7426
+  },
+  {
+   "id": "bleach-1096",
+   "name": "Yuzu Kurosaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/1096.jpg",
+   "universe": "bleach",
+   "power": 300,
+   "popularity": 97,
+   "anilistId": 1096
+  },
+  {
+   "id": "bleach-1091",
+   "name": "Ganju Shiba",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1091-yuxA8VXns4ui.png",
+   "universe": "bleach",
+   "power": 1500,
+   "popularity": 95,
+   "anilistId": 1091
+  },
+  {
+   "id": "bleach-10507",
+   "name": "Baraggan Louisenbairn",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/10507.jpg",
+   "universe": "bleach",
+   "power": 4900,
+   "popularity": 84,
+   "anilistId": 10507
   }
  ]
 }

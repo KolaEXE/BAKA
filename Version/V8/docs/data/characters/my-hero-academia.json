@@ -1,0 +1,232 @@
+{
+ "universe": "my-hero-academia",
+ "label": "My Hero Academia",
+ "generatedAt": "2026-12-11T09:59:24.718Z",
+ "characters": [
+  {
+   "id": "my-hero-academia-89220",
+   "name": "Shouto Todoroki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89220-KNBwaVFAR8FD.png",
+   "universe": "my-hero-academia",
+   "power": 4900,
+   "popularity": 16841,
+   "anilistId": 89220
+  },
+  {
+   "id": "my-hero-academia-88892",
+   "name": "Katsuki Bakugou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88892-bdOha3lNcaN6.png",
+   "universe": "my-hero-academia",
+   "power": 4800,
+   "popularity": 16335,
+   "anilistId": 88892
+  },
+  {
+   "id": "my-hero-academia-89028",
+   "name": "Izuku Midoriya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png",
+   "universe": "my-hero-academia",
+   "power": 5200,
+   "popularity": 14021,
+   "anilistId": 89028
+  },
+  {
+   "id": "my-hero-academia-89225",
+   "name": "Shouta Aizawa",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89225-XBgvUhI9naVI.png",
+   "universe": "my-hero-academia",
+   "power": 3700,
+   "popularity": 8790,
+   "anilistId": 89225
+  },
+  {
+   "id": "my-hero-academia-89224",
+   "name": "Toshinori Yagi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg",
+   "universe": "my-hero-academia",
+   "power": 5000,
+   "popularity": 6911,
+   "anilistId": 89224
+  },
+  {
+   "id": "my-hero-academia-89243",
+   "name": "Eijirou Kirishima",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg",
+   "universe": "my-hero-academia",
+   "power": 3700,
+   "popularity": 6508,
+   "anilistId": 89243
+  },
+  {
+   "id": "my-hero-academia-89221",
+   "name": "Ochako Uraraka",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png",
+   "universe": "my-hero-academia",
+   "power": 3600,
+   "popularity": 5543,
+   "anilistId": 89221
+  },
+  {
+   "id": "my-hero-academia-89226",
+   "name": "Tomura Shigaraki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg",
+   "universe": "my-hero-academia",
+   "power": 5600,
+   "popularity": 5429,
+   "anilistId": 89226
+  },
+  {
+   "id": "my-hero-academia-89249",
+   "name": "Denki Kaminari",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png",
+   "universe": "my-hero-academia",
+   "power": 3300,
+   "popularity": 4481,
+   "anilistId": 89249
+  },
+  {
+   "id": "my-hero-academia-89223",
+   "name": "Tsuyu Asui",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89223-5762vburxnlz.png",
+   "universe": "my-hero-academia",
+   "power": 3300,
+   "popularity": 4232,
+   "anilistId": 89223
+  },
+  {
+   "id": "my-hero-academia-89897",
+   "name": "Kyouka Jirou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89897-5vU7N3ayiKRr.png",
+   "universe": "my-hero-academia",
+   "power": 2800,
+   "popularity": 3981,
+   "anilistId": 89897
+  },
+  {
+   "id": "my-hero-academia-89898",
+   "name": "Fumikage Tokoyami",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89898-yAYDmPQPSOTV.png",
+   "universe": "my-hero-academia",
+   "power": 3800,
+   "popularity": 3520,
+   "anilistId": 89898
+  },
+  {
+   "id": "my-hero-academia-89241",
+   "name": "Momo Yaoyorozu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89241-Q8KzAfX4Qe2y.png",
+   "universe": "my-hero-academia",
+   "power": 3500,
+   "popularity": 3401,
+   "anilistId": 89241
+  },
+  {
+   "id": "my-hero-academia-89222",
+   "name": "Tenya Iida",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89222-TL8MQM3wJgEB.png",
+   "universe": "my-hero-academia",
+   "power": 3700,
+   "popularity": 1910,
+   "anilistId": 89222
+  },
+  {
+   "id": "my-hero-academia-127427",
+   "name": "Nemuri Kayama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127427-urv42J2E7TZ2.png",
+   "universe": "my-hero-academia",
+   "power": 2800,
+   "popularity": 1036,
+   "anilistId": 127427
+  },
+  {
+   "id": "my-hero-academia-89895",
+   "name": "Hanta Sero",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89895-DpFrgTelc9Qx.png",
+   "universe": "my-hero-academia",
+   "power": 2800,
+   "popularity": 1003,
+   "anilistId": 89895
+  },
+  {
+   "id": "my-hero-academia-127042",
+   "name": "Yuuga Aoyama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127042-a6dlcC3ZYSDx.png",
+   "universe": "my-hero-academia",
+   "power": 3000,
+   "popularity": 586,
+   "anilistId": 127042
+  },
+  {
+   "id": "my-hero-academia-89900",
+   "name": "Tooru Hagakure",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89900-QOH8tvJgtFVj.png",
+   "universe": "my-hero-academia",
+   "power": 2700,
+   "popularity": 583,
+   "anilistId": 89900
+  },
+  {
+   "id": "my-hero-academia-125956",
+   "name": "All For One",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/125956-jzhb8Z4peLb8.jpg",
+   "universe": "my-hero-academia",
+   "power": 5800,
+   "popularity": 573,
+   "anilistId": 125956
+  },
+  {
+   "id": "my-hero-academia-127425",
+   "name": "Hizashi Yamada",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127425-POL7I9NC4emH.png",
+   "universe": "my-hero-academia",
+   "power": 2800,
+   "popularity": 521,
+   "anilistId": 127425
+  },
+  {
+   "id": "my-hero-academia-89244",
+   "name": "Minoru Mineta",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89244-VVwK9loDHeTV.png",
+   "universe": "my-hero-academia",
+   "power": 2000,
+   "popularity": 467,
+   "anilistId": 89244
+  },
+  {
+   "id": "my-hero-academia-89899",
+   "name": "Mezou Shouji",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89899-vIokiJ5jMESf.png",
+   "universe": "my-hero-academia",
+   "power": 3200,
+   "popularity": 456,
+   "anilistId": 89899
+  },
+  {
+   "id": "my-hero-academia-89896",
+   "name": "Mashirao Ojiro",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89896-3QzT5nSEPjcr.png",
+   "universe": "my-hero-academia",
+   "power": 3000,
+   "popularity": 304,
+   "anilistId": 89896
+  },
+  {
+   "id": "my-hero-academia-137506",
+   "name": "Kurogiri",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137506-EzqPO6yHvjcK.jpg",
+   "universe": "my-hero-academia",
+   "power": 3300,
+   "popularity": 253,
+   "anilistId": 137506
+  },
+  {
+   "id": "my-hero-academia-89901",
+   "name": "Kouji Kouda",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89901-XCnkga69pLN9.png",
+   "universe": "my-hero-academia",
+   "power": 2600,
+   "popularity": 245,
+   "anilistId": 89901
+  }
+ ]
+}

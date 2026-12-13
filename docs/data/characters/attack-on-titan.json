@@ -1,15 +1,24 @@
 {
  "universe": "attack-on-titan",
  "label": "Attack on Titan",
- "generatedAt": "2026-12-11T09:59:29.686Z",
+ "generatedAt": "2026-12-13T12:58:34.522Z",
  "characters": [
+  {
+   "id": "attack-on-titan-45627",
+   "name": "Levi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
+   "universe": "attack-on-titan",
+   "power": 3400,
+   "popularity": 38807,
+   "anilistId": 45627
+  },
   {
    "id": "attack-on-titan-40882",
    "name": "Eren Yeager",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg",
    "universe": "attack-on-titan",
    "power": 7100,
-   "popularity": 32200,
+   "popularity": 32210,
    "anilistId": 40882
   },
   {
@@ -18,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png",
    "universe": "attack-on-titan",
    "power": 3000,
-   "popularity": 25957,
+   "popularity": 25972,
    "anilistId": 40881
   },
   {
@@ -27,7 +36,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png",
    "universe": "attack-on-titan",
    "power": 2400,
-   "popularity": 14341,
+   "popularity": 14345,
    "anilistId": 46494
   },
   {
@@ -36,7 +45,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png",
    "universe": "attack-on-titan",
    "power": 1700,
-   "popularity": 14079,
+   "popularity": 14087,
    "anilistId": 71121
   },
   {
@@ -45,7 +54,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png",
    "universe": "attack-on-titan",
    "power": 1800,
-   "popularity": 13072,
+   "popularity": 13070,
    "anilistId": 46496
   },
   {
@@ -54,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg",
    "universe": "attack-on-titan",
    "power": 1400,
-   "popularity": 8280,
+   "popularity": 8283,
    "anilistId": 45887
   },
   {
@@ -63,7 +72,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png",
    "universe": "attack-on-titan",
    "power": 3800,
-   "popularity": 7865,
+   "popularity": 7870,
    "anilistId": 46484
   },
   {
@@ -72,7 +81,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png",
    "universe": "attack-on-titan",
    "power": 2000,
-   "popularity": 6315,
+   "popularity": 6317,
    "anilistId": 46498
   },
   {
@@ -81,8 +90,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg",
    "universe": "attack-on-titan",
    "power": 3600,
-   "popularity": 4863,
+   "popularity": 4866,
    "anilistId": 46490
+  },
+  {
+   "id": "attack-on-titan-62481",
+   "name": "Krista Lenz",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png",
+   "universe": "attack-on-titan",
+   "power": 1200,
+   "popularity": 3753,
+   "anilistId": 62481
   },
   {
    "id": "attack-on-titan-71479",
@@ -90,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71479-huCD908XIdqv.png",
    "universe": "attack-on-titan",
    "power": 3400,
-   "popularity": 3234,
+   "popularity": 3236,
    "anilistId": 71479
   },
   {
@@ -99,7 +117,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png",
    "universe": "attack-on-titan",
    "power": 1500,
-   "popularity": 2345,
+   "popularity": 2346,
    "anilistId": 46486
   },
   {
@@ -126,7 +144,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62477-3AHBGul9bXK8.jpg",
    "universe": "attack-on-titan",
    "power": 3300,
-   "popularity": 581,
+   "popularity": 582,
    "anilistId": 62477
   },
   {
@@ -139,6 +157,15 @@
    "anilistId": 62501
   },
   {
+   "id": "attack-on-titan-86017",
+   "name": "Hitch Dreyse",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b86017-m6vXFRKWMwUo.jpg",
+   "universe": "attack-on-titan",
+   "power": 1600,
+   "popularity": 542,
+   "anilistId": 86017
+  },
+  {
    "id": "attack-on-titan-62479",
    "name": "Marco Bott",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62479-mYcTkU1RXymL.jpg",
@@ -146,6 +173,15 @@
    "power": 800,
    "popularity": 520,
    "anilistId": 62479
+  },
+  {
+   "id": "attack-on-titan-46492",
+   "name": "Hannes",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46492-5kRaMLDCVD0B.jpg",
+   "universe": "attack-on-titan",
+   "power": 800,
+   "popularity": 450,
+   "anilistId": 46492
   },
   {
    "id": "attack-on-titan-62475",
@@ -173,6 +209,42 @@
    "power": 2300,
    "popularity": 189,
    "anilistId": 71119
+  },
+  {
+   "id": "attack-on-titan-84707",
+   "name": "Rico Brzenska",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b84707-b43XdPG1SCRK.jpg",
+   "universe": "attack-on-titan",
+   "power": 1500,
+   "popularity": 159,
+   "anilistId": 84707
+  },
+  {
+   "id": "attack-on-titan-71481",
+   "name": "Nanaba",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71481-q2pfKJRFiNUE.png",
+   "universe": "attack-on-titan",
+   "power": 1700,
+   "popularity": 140,
+   "anilistId": 71481
+  },
+  {
+   "id": "attack-on-titan-71457",
+   "name": "Marlo Freudenberg",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71457-7H5bMZezo4ze.png",
+   "universe": "attack-on-titan",
+   "power": 700,
+   "popularity": 135,
+   "anilistId": 71457
+  },
+  {
+   "id": "attack-on-titan-127573",
+   "name": "Moblit Berner",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n127573-VSYSvQ1VK1c7.jpg",
+   "universe": "attack-on-titan",
+   "power": 1100,
+   "popularity": 124,
+   "anilistId": 127573
   }
  ]
 }

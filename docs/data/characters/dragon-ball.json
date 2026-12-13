@@ -1,7 +1,7 @@
 {
  "universe": "dragon-ball",
  "label": "Dragon Ball",
- "generatedAt": "2026-12-11T09:58:00.770Z",
+ "generatedAt": "2026-12-13T12:56:29.923Z",
  "characters": [
   {
    "id": "dragon-ball-913",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png",
    "universe": "dragon-ball",
    "power": 8500,
-   "popularity": 7454,
+   "popularity": 7455,
    "anilistId": 913
   },
   {
@@ -18,17 +18,8 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2707-YKWmn4q87oF8.png",
    "universe": "dragon-ball",
    "power": 6900,
-   "popularity": 3973,
+   "popularity": 3974,
    "anilistId": 2707
-  },
-  {
-   "id": "dragon-ball-2093",
-   "name": "Gohan Son",
-   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2093-kdFZhqcNSsqW.png",
-   "universe": "dragon-ball",
-   "power": 8300,
-   "popularity": 3867,
-   "anilistId": 2093
   },
   {
    "id": "dragon-ball-914",
@@ -36,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg",
    "universe": "dragon-ball",
    "power": 6800,
-   "popularity": 3596,
+   "popularity": 3597,
    "anilistId": 914
   },
   {
@@ -45,7 +36,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b678-2YCe13F0tFos.jpg",
    "universe": "dragon-ball",
    "power": 400,
-   "popularity": 1572,
+   "popularity": 1574,
    "anilistId": 678
   },
   {
@@ -63,7 +54,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4318-HfIy9rOIOZXM.png",
    "universe": "dragon-ball",
    "power": 6300,
-   "popularity": 1254,
+   "popularity": 1256,
    "anilistId": 4318
   },
   {
@@ -72,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b76348-pGWrznfxgPIV.png",
    "universe": "dragon-ball",
    "power": 9000,
-   "popularity": 1231,
+   "popularity": 1232,
    "anilistId": 76348
   },
   {
@@ -81,7 +72,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/3908.jpg",
    "universe": "dragon-ball",
    "power": 7000,
-   "popularity": 1153,
+   "popularity": 1156,
    "anilistId": 3908
   },
   {
@@ -90,7 +81,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126199-SKYF7o73fQtX.jpg",
    "universe": "dragon-ball",
    "power": 8400,
-   "popularity": 1011,
+   "popularity": 1014,
    "anilistId": 126199
   },
   {
@@ -99,7 +90,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2159-qtEuMYyOUkwY.jpg",
    "universe": "dragon-ball",
    "power": 5600,
-   "popularity": 980,
+   "popularity": 982,
    "anilistId": 2159
   },
   {
@@ -108,7 +99,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6167-aMPt1bHf5YbV.jpg",
    "universe": "dragon-ball",
    "power": 5200,
-   "popularity": 909,
+   "popularity": 910,
    "anilistId": 6167
   },
   {
@@ -117,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6122-N8XCxV2YPd1r.png",
    "universe": "dragon-ball",
    "power": 4600,
-   "popularity": 808,
+   "popularity": 809,
    "anilistId": 6122
   },
   {
@@ -126,7 +117,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2147-AQ0iJ9QEmwPf.png",
    "universe": "dragon-ball",
    "power": 6500,
-   "popularity": 688,
+   "popularity": 689,
    "anilistId": 2147
   },
   {
@@ -153,7 +144,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/2551.jpg",
    "universe": "dragon-ball",
    "power": 6000,
-   "popularity": 522,
+   "popularity": 523,
    "anilistId": 2551
   },
   {
@@ -193,6 +184,15 @@
    "anilistId": 2102
   },
   {
+   "id": "dragon-ball-2105",
+   "name": "Lunch",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2105-u5dq4fBpSho9.png",
+   "universe": "dragon-ball",
+   "power": 200,
+   "popularity": 348,
+   "anilistId": 2105
+  },
+  {
    "id": "dragon-ball-126883",
    "name": "Hit",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126883-TeOFpUuzgqgW.png",
@@ -207,7 +207,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3168-z2Iy2r5zVUTe.png",
    "universe": "dragon-ball",
    "power": 1200,
-   "popularity": 294,
+   "popularity": 295,
    "anilistId": 3168
   },
   {
@@ -216,8 +216,35 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126257-nGjgbsnxZkUB.png",
    "universe": "dragon-ball",
    "power": 8700,
-   "popularity": 283,
+   "popularity": 282,
    "anilistId": 126257
+  },
+  {
+   "id": "dragon-ball-6127",
+   "name": "Shen Long",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/6127.jpg",
+   "universe": "dragon-ball",
+   "power": 7500,
+   "popularity": 247,
+   "anilistId": 6127
+  },
+  {
+   "id": "dragon-ball-9377",
+   "name": "Mister Satan",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/9377.jpg",
+   "universe": "dragon-ball",
+   "power": 500,
+   "popularity": 246,
+   "anilistId": 9377
+  },
+  {
+   "id": "dragon-ball-3182",
+   "name": "Arale Norimaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3182-x4O8F7qRjlhG.png",
+   "universe": "dragon-ball",
+   "power": 5000,
+   "popularity": 237,
+   "anilistId": 3182
   },
   {
    "id": "dragon-ball-126882",
@@ -227,6 +254,15 @@
    "power": 8200,
    "popularity": 237,
    "anilistId": 126882
+  },
+  {
+   "id": "dragon-ball-6106",
+   "name": "Mr. Popo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/6106.jpg",
+   "universe": "dragon-ball",
+   "power": 6500,
+   "popularity": 210,
+   "anilistId": 6106
   },
   {
    "id": "dragon-ball-126822",
@@ -254,6 +290,78 @@
    "power": 600,
    "popularity": 166,
    "anilistId": 2143
+  },
+  {
+   "id": "dragon-ball-677",
+   "name": "Pu'ar",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b677-PTNZaPeuV1Dx.jpg",
+   "universe": "dragon-ball",
+   "power": 200,
+   "popularity": 144,
+   "anilistId": 677
+  },
+  {
+   "id": "dragon-ball-2151",
+   "name": "Chaozu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2151.jpg",
+   "universe": "dragon-ball",
+   "power": 3200,
+   "popularity": 137,
+   "anilistId": 2151
+  },
+  {
+   "id": "dragon-ball-6273",
+   "name": "Dende",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/6273.jpg",
+   "universe": "dragon-ball",
+   "power": 900,
+   "popularity": 119,
+   "anilistId": 6273
+  },
+  {
+   "id": "dragon-ball-2108",
+   "name": "Oolong",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2108.jpg",
+   "universe": "dragon-ball",
+   "power": 200,
+   "popularity": 118,
+   "anilistId": 2108
+  },
+  {
+   "id": "dragon-ball-2097",
+   "name": "Yajirobe",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/2097.jpg",
+   "universe": "dragon-ball",
+   "power": 1200,
+   "popularity": 111,
+   "anilistId": 2097
+  },
+  {
+   "id": "dragon-ball-146259",
+   "name": "Zeno",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b146259-JOcHMVKvRiWB.png",
+   "universe": "dragon-ball",
+   "power": 10000,
+   "popularity": 103,
+   "anilistId": 146259
+  },
+  {
+   "id": "dragon-ball-162508",
+   "name": "Kale",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162508-Zv2hTgwLsy7W.jpg",
+   "universe": "dragon-ball",
+   "power": 7200,
+   "popularity": 89,
+   "anilistId": 162508
+  },
+  {
+   "id": "dragon-ball-6155",
+   "name": "Raditz",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/6155.jpg",
+   "universe": "dragon-ball",
+   "power": 3500,
+   "popularity": 87,
+   "anilistId": 6155
   }
  ]
 }

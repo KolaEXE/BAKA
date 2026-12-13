@@ -43,7 +43,7 @@ async function buildUniverse(u) {
   const power = await readJson(join(here, 'power', `${u.id}.json`), {});
   const all = new Map();
   for (const id of await resolveIds(u)) for (const c of await fetchCharacters(id, u.pages)) if (!all.has(c.id) || all.get(c.id).favourites < c.favourites) all.set(c.id, c);
-  const popular = [...all.values()].filter(c => c.favourites >= u.minFavourites).sort((a, b) => b.favourites - a.favourites).slice(0, u.maxCharacters);
+  const popular = [...all.values()].filter(c => c.favourites >= u.minFavourites && !/^narrator$/i.test(c.name.full)).sort((a, b) => b.favourites - a.favourites).slice(0, u.maxCharacters);
   const idx = makeIndex(power, popular), chars = [], missing = [], used = new Set();
   for (const c of popular) {
     const hit = findPower(c, idx);

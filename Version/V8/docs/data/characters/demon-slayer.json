@@ -1,0 +1,250 @@
+{
+ "universe": "demon-slayer",
+ "label": "Demon Slayer",
+ "generatedAt": "2026-12-11T09:59:22.145Z",
+ "characters": [
+  {
+   "id": "demon-slayer-126071",
+   "name": "Tanjirou Kamado",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
+   "universe": "demon-slayer",
+   "power": 4300,
+   "popularity": 18037,
+   "anilistId": 126071
+  },
+  {
+   "id": "demon-slayer-129130",
+   "name": "Inosuke Hashibira",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg",
+   "universe": "demon-slayer",
+   "power": 4000,
+   "popularity": 14675,
+   "anilistId": 129130
+  },
+  {
+   "id": "demon-slayer-127518",
+   "name": "Nezuko Kamado",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png",
+   "universe": "demon-slayer",
+   "power": 3800,
+   "popularity": 14631,
+   "anilistId": 127518
+  },
+  {
+   "id": "demon-slayer-129131",
+   "name": "Zenitsu Agatsuma",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png",
+   "universe": "demon-slayer",
+   "power": 4200,
+   "popularity": 13841,
+   "anilistId": 129131
+  },
+  {
+   "id": "demon-slayer-130050",
+   "name": "Giyuu Tomioka",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png",
+   "universe": "demon-slayer",
+   "power": 4500,
+   "popularity": 12521,
+   "anilistId": 130050
+  },
+  {
+   "id": "demon-slayer-129133",
+   "name": "Kyoujurou Rengoku",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png",
+   "universe": "demon-slayer",
+   "power": 4600,
+   "popularity": 11515,
+   "anilistId": 129133
+  },
+  {
+   "id": "demon-slayer-136070",
+   "name": "Shinobu Kochou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png",
+   "universe": "demon-slayer",
+   "power": 3900,
+   "popularity": 9347,
+   "anilistId": 136070
+  },
+  {
+   "id": "demon-slayer-136071",
+   "name": "Tengen Uzui",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png",
+   "universe": "demon-slayer",
+   "power": 4400,
+   "popularity": 7971,
+   "anilistId": 136071
+  },
+  {
+   "id": "demon-slayer-136072",
+   "name": "Mitsuri Kanroji",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png",
+   "universe": "demon-slayer",
+   "power": 4400,
+   "popularity": 6548,
+   "anilistId": 136072
+  },
+  {
+   "id": "demon-slayer-139038",
+   "name": "Kanao Tsuyuri",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139038-OcOoDUyLEsRn.png",
+   "universe": "demon-slayer",
+   "power": 3700,
+   "popularity": 5314,
+   "anilistId": 139038
+  },
+  {
+   "id": "demon-slayer-136069",
+   "name": "Muichirou Tokitou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png",
+   "universe": "demon-slayer",
+   "power": 4500,
+   "popularity": 5122,
+   "anilistId": 136069
+  },
+  {
+   "id": "demon-slayer-137777",
+   "name": "Obanai Iguro",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg",
+   "universe": "demon-slayer",
+   "power": 4300,
+   "popularity": 2906,
+   "anilistId": 137777
+  },
+  {
+   "id": "demon-slayer-137774",
+   "name": "Sanemi Shinazugawa",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137774-O1iYrnGLB71l.png",
+   "universe": "demon-slayer",
+   "power": 4700,
+   "popularity": 2806,
+   "anilistId": 137774
+  },
+  {
+   "id": "demon-slayer-129132",
+   "name": "Muzan Kibutsuji",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129132-4nIZakUZ1o8W.jpg",
+   "universe": "demon-slayer",
+   "power": 6200,
+   "popularity": 2128,
+   "anilistId": 129132
+  },
+  {
+   "id": "demon-slayer-137809",
+   "name": "Sabito",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137809-6Tkle99lCBl8.png",
+   "universe": "demon-slayer",
+   "power": 3400,
+   "popularity": 2089,
+   "anilistId": 137809
+  },
+  {
+   "id": "demon-slayer-137776",
+   "name": "Genya Shinazugawa",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137776-E0QuFD7y19OQ.jpg",
+   "universe": "demon-slayer",
+   "power": 3000,
+   "popularity": 1803,
+   "anilistId": 137776
+  },
+  {
+   "id": "demon-slayer-137778",
+   "name": "Gyoumei Himejima",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137778-H4Uzb9cSCvZ6.jpg",
+   "universe": "demon-slayer",
+   "power": 5200,
+   "popularity": 1681,
+   "anilistId": 137778
+  },
+  {
+   "id": "demon-slayer-138847",
+   "name": "Tamayo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138847-rOwIPLKaR5Ux.jpg",
+   "universe": "demon-slayer",
+   "power": 1500,
+   "popularity": 961,
+   "anilistId": 138847
+  },
+  {
+   "id": "demon-slayer-138990",
+   "name": "Hotaru Haganezuka",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138990-E5kiUoLigpyX.jpg",
+   "universe": "demon-slayer",
+   "power": 300,
+   "popularity": 918,
+   "anilistId": 138990
+  },
+  {
+   "id": "demon-slayer-137773",
+   "name": "Sakonji Urokodaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137773-N4O52f73dJKZ.png",
+   "universe": "demon-slayer",
+   "power": 3500,
+   "popularity": 663,
+   "anilistId": 137773
+  },
+  {
+   "id": "demon-slayer-139739",
+   "name": "Rui",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139739-BP0eUt2P9pRv.png",
+   "universe": "demon-slayer",
+   "power": 3600,
+   "popularity": 656,
+   "anilistId": 139739
+  },
+  {
+   "id": "demon-slayer-138846",
+   "name": "Yushirou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138846-i8frJEl8baly.jpg",
+   "universe": "demon-slayer",
+   "power": 1200,
+   "popularity": 652,
+   "anilistId": 138846
+  },
+  {
+   "id": "demon-slayer-137808",
+   "name": "Kagaya Ubuyashiki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137808-4yA8XQUDrAho.png",
+   "universe": "demon-slayer",
+   "power": 300,
+   "popularity": 590,
+   "anilistId": 137808
+  },
+  {
+   "id": "demon-slayer-139737",
+   "name": "Enmu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139737-1YaFT0Xvxwaz.png",
+   "universe": "demon-slayer",
+   "power": 3500,
+   "popularity": 520,
+   "anilistId": 139737
+  },
+  {
+   "id": "demon-slayer-137806",
+   "name": "Makomo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137806-43Lqae34Vzqu.png",
+   "universe": "demon-slayer",
+   "power": 3000,
+   "popularity": 509,
+   "anilistId": 137806
+  },
+  {
+   "id": "demon-slayer-139039",
+   "name": "Kanae Kochou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139039-YmIZQzx1HdvY.png",
+   "universe": "demon-slayer",
+   "power": 3700,
+   "popularity": 373,
+   "anilistId": 139039
+  },
+  {
+   "id": "demon-slayer-138810",
+   "name": "Susamaru",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138810-1d6mUy8lzr8K.png",
+   "universe": "demon-slayer",
+   "power": 3000,
+   "popularity": 284,
+   "anilistId": 138810
+  }
+ ]
+}

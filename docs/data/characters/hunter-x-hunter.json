@@ -1,7 +1,7 @@
 {
  "universe": "hunter-x-hunter",
  "label": "Hunter x Hunter",
- "generatedAt": "2026-12-11T09:59:17.814Z",
+ "generatedAt": "2026-12-13T12:57:49.194Z",
  "characters": [
   {
    "id": "hunter-x-hunter-27",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27-Z5O02kQUydpT.jpg",
    "universe": "hunter-x-hunter",
    "power": 4100,
-   "popularity": 35118,
+   "popularity": 35120,
    "anilistId": 27
   },
   {
@@ -18,7 +18,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png",
    "universe": "hunter-x-hunter",
    "power": 3200,
-   "popularity": 20957,
+   "popularity": 20960,
    "anilistId": 28
   },
   {
@@ -27,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b30-lyFExKyDhefc.jpg",
    "universe": "hunter-x-hunter",
    "power": 4800,
-   "popularity": 15555,
+   "popularity": 15557,
    "anilistId": 30
   },
   {
@@ -36,7 +36,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
    "universe": "hunter-x-hunter",
    "power": 4000,
-   "popularity": 14318,
+   "popularity": 14323,
    "anilistId": 31
   },
   {
@@ -45,7 +45,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg",
    "universe": "hunter-x-hunter",
    "power": 4200,
-   "popularity": 9726,
+   "popularity": 9729,
    "anilistId": 58
   },
   {
@@ -63,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg",
    "universe": "hunter-x-hunter",
    "power": 2100,
-   "popularity": 6512,
+   "popularity": 6513,
    "anilistId": 29
   },
   {
@@ -72,7 +72,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg",
    "universe": "hunter-x-hunter",
    "power": 3300,
-   "popularity": 4570,
+   "popularity": 4571,
    "anilistId": 3195
   },
   {
@@ -90,7 +90,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/5833.jpg",
    "universe": "hunter-x-hunter",
    "power": 2600,
-   "popularity": 2674,
+   "popularity": 2675,
    "anilistId": 5833
   },
   {
@@ -99,7 +99,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12300-kYzopQUTLa9A.png",
    "universe": "hunter-x-hunter",
    "power": 5000,
-   "popularity": 2654,
+   "popularity": 2652,
    "anilistId": 12300
   },
   {
@@ -144,7 +144,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/14313-J4CtnaAZidUe.jpg",
    "universe": "hunter-x-hunter",
    "power": 400,
-   "popularity": 1574,
+   "popularity": 1572,
    "anilistId": 14313
   },
   {
@@ -171,7 +171,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29809-wAoam5TkZilJ.png",
    "universe": "hunter-x-hunter",
    "power": 3100,
-   "popularity": 1352,
+   "popularity": 1353,
    "anilistId": 29809
   },
   {
@@ -180,7 +180,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5835-cbomgYG3LWrP.jpg",
    "universe": "hunter-x-hunter",
    "power": 2600,
-   "popularity": 1033,
+   "popularity": 1035,
    "anilistId": 5835
   },
   {
@@ -189,7 +189,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n41135-tTO36i1YAA5L.jpg",
    "universe": "hunter-x-hunter",
    "power": 4600,
-   "popularity": 1004,
+   "popularity": 1002,
    "anilistId": 41135
   },
   {
@@ -216,7 +216,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/5832.jpg",
    "universe": "hunter-x-hunter",
    "power": 2400,
-   "popularity": 574,
+   "popularity": 575,
    "anilistId": 5832
   },
   {
@@ -261,7 +261,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n6089-ro8HdSKvlycB.jpg",
    "universe": "hunter-x-hunter",
    "power": 2300,
-   "popularity": 408,
+   "popularity": 407,
    "anilistId": 6089
   },
   {
@@ -279,7 +279,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/5836.jpg",
    "universe": "hunter-x-hunter",
    "power": 3400,
-   "popularity": 342,
+   "popularity": 343,
    "anilistId": 5836
   },
   {
@@ -297,7 +297,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5831-COYqtVagw99J.png",
    "universe": "hunter-x-hunter",
    "power": 2700,
-   "popularity": 326,
+   "popularity": 327,
    "anilistId": 5831
   },
   {
@@ -319,13 +319,40 @@
    "anilistId": 82925
   },
   {
+   "id": "hunter-x-hunter-24279",
+   "name": "Ponzu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b24279-wCttqcLJ3W2b.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 300,
+   "popularity": 276,
+   "anilistId": 24279
+  },
+  {
    "id": "hunter-x-hunter-34054",
    "name": "Palm Siberia",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b34054-QJaRVZMUmZNs.png",
    "universe": "hunter-x-hunter",
    "power": 2400,
-   "popularity": 268,
+   "popularity": 269,
    "anilistId": 34054
+  },
+  {
+   "id": "hunter-x-hunter-209939",
+   "name": "Nanika",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b209939-sxORvCfWDPHi.png",
+   "universe": "hunter-x-hunter",
+   "power": 6500,
+   "popularity": 260,
+   "anilistId": 209939
+  },
+  {
+   "id": "hunter-x-hunter-12515",
+   "name": "Senritsu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12515-Jgj0kBXgBmhf.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 2100,
+   "popularity": 218,
+   "anilistId": 12515
   },
   {
    "id": "hunter-x-hunter-5834",
@@ -333,7 +360,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5834-s3A4bR8IX01p.png",
    "universe": "hunter-x-hunter",
    "power": 3000,
-   "popularity": 214,
+   "popularity": 215,
    "anilistId": 5834
   },
   {
@@ -398,6 +425,51 @@
    "power": 1500,
    "popularity": 123,
    "anilistId": 83199
+  },
+  {
+   "id": "hunter-x-hunter-60009",
+   "name": "Gotou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b60009-e0TWRv9Mwvtd.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 1500,
+   "popularity": 103,
+   "anilistId": 60009
+  },
+  {
+   "id": "hunter-x-hunter-22518",
+   "name": "Razor",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22518-uoFnMXlU3kAo.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 2500,
+   "popularity": 101,
+   "anilistId": 22518
+  },
+  {
+   "id": "hunter-x-hunter-55069",
+   "name": "Cheadle Yorkshire",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/55069-QeIrBVdEt0aW.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 400,
+   "popularity": 95,
+   "anilistId": 55069
+  },
+  {
+   "id": "hunter-x-hunter-20677",
+   "name": "Hanzou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20677-I7bchq2Ema7S.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 2000,
+   "popularity": 86,
+   "anilistId": 20677
+  },
+  {
+   "id": "hunter-x-hunter-36817",
+   "name": "Cheetu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/36817.jpg",
+   "universe": "hunter-x-hunter",
+   "power": 3000,
+   "popularity": 82,
+   "anilistId": 36817
   }
  ]
 }

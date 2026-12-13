@@ -6,9 +6,9 @@
    "One Piece"
   ],
   "ids": [],
-  "minFavourites": 150,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "naruto",
@@ -18,9 +18,9 @@
    "Naruto: Shippuuden"
   ],
   "ids": [],
-  "minFavourites": 150,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "dragon-ball",
@@ -31,9 +31,9 @@
    "Dragon Ball Super"
   ],
   "ids": [],
-  "minFavourites": 150,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "bleach",
@@ -42,9 +42,9 @@
    "Bleach"
   ],
   "ids": [],
-  "minFavourites": 150,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "jujutsu-kaisen",
@@ -53,9 +53,9 @@
    "Jujutsu Kaisen"
   ],
   "ids": [],
-  "minFavourites": 120,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "hunter-x-hunter",
@@ -64,9 +64,9 @@
    "Hunter x Hunter (2011)"
   ],
   "ids": [],
-  "minFavourites": 120,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "demon-slayer",
@@ -75,9 +75,9 @@
    "Kimetsu no Yaiba"
   ],
   "ids": [],
-  "minFavourites": 120,
-  "maxCharacters": 200,
-  "pages": 5
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "my-hero-academia",
@@ -86,9 +86,9 @@
    "Boku no Hero Academia"
   ],
   "ids": [],
-  "minFavourites": 120,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  },
  {
   "id": "attack-on-titan",
@@ -97,8 +97,8 @@
    "Shingeki no Kyojin"
   ],
   "ids": [],
-  "minFavourites": 120,
-  "maxCharacters": 250,
-  "pages": 6
+  "minFavourites": 80,
+  "maxCharacters": 400,
+  "pages": 8
  }
 ]

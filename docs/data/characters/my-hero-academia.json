@@ -1,7 +1,7 @@
 {
  "universe": "my-hero-academia",
  "label": "My Hero Academia",
- "generatedAt": "2026-12-11T09:59:24.718Z",
+ "generatedAt": "2026-12-13T12:57:56.055Z",
  "characters": [
   {
    "id": "my-hero-academia-89220",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89220-KNBwaVFAR8FD.png",
    "universe": "my-hero-academia",
    "power": 4900,
-   "popularity": 16841,
+   "popularity": 16843,
    "anilistId": 89220
   },
   {
@@ -18,7 +18,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88892-bdOha3lNcaN6.png",
    "universe": "my-hero-academia",
    "power": 4800,
-   "popularity": 16335,
+   "popularity": 16339,
    "anilistId": 88892
   },
   {
@@ -27,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png",
    "universe": "my-hero-academia",
    "power": 5200,
-   "popularity": 14021,
+   "popularity": 14024,
    "anilistId": 89028
   },
   {
@@ -36,7 +36,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89225-XBgvUhI9naVI.png",
    "universe": "my-hero-academia",
    "power": 3700,
-   "popularity": 8790,
+   "popularity": 8792,
    "anilistId": 89225
   },
   {
@@ -45,7 +45,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg",
    "universe": "my-hero-academia",
    "power": 5000,
-   "popularity": 6911,
+   "popularity": 6912,
    "anilistId": 89224
   },
   {
@@ -54,7 +54,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg",
    "universe": "my-hero-academia",
    "power": 3700,
-   "popularity": 6508,
+   "popularity": 6505,
    "anilistId": 89243
   },
   {
@@ -63,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png",
    "universe": "my-hero-academia",
    "power": 3600,
-   "popularity": 5543,
+   "popularity": 5545,
    "anilistId": 89221
   },
   {
@@ -72,7 +72,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg",
    "universe": "my-hero-academia",
    "power": 5600,
-   "popularity": 5429,
+   "popularity": 5427,
    "anilistId": 89226
   },
   {
@@ -81,7 +81,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png",
    "universe": "my-hero-academia",
    "power": 3300,
-   "popularity": 4481,
+   "popularity": 4480,
    "anilistId": 89249
   },
   {
@@ -90,7 +90,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89223-5762vburxnlz.png",
    "universe": "my-hero-academia",
    "power": 3300,
-   "popularity": 4232,
+   "popularity": 4231,
    "anilistId": 89223
   },
   {
@@ -108,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89898-yAYDmPQPSOTV.png",
    "universe": "my-hero-academia",
    "power": 3800,
-   "popularity": 3520,
+   "popularity": 3522,
    "anilistId": 89898
   },
   {
@@ -117,8 +117,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89241-Q8KzAfX4Qe2y.png",
    "universe": "my-hero-academia",
    "power": 3500,
-   "popularity": 3401,
+   "popularity": 3405,
    "anilistId": 89241
+  },
+  {
+   "id": "my-hero-academia-89247",
+   "name": "Mina Ashido",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89247-hu5MCqfoN82E.png",
+   "universe": "my-hero-academia",
+   "power": 3300,
+   "popularity": 2451,
+   "anilistId": 89247
   },
   {
    "id": "my-hero-academia-89222",
@@ -126,7 +135,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89222-TL8MQM3wJgEB.png",
    "universe": "my-hero-academia",
    "power": 3700,
-   "popularity": 1910,
+   "popularity": 1911,
    "anilistId": 89222
   },
   {
@@ -135,7 +144,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127427-urv42J2E7TZ2.png",
    "universe": "my-hero-academia",
    "power": 2800,
-   "popularity": 1036,
+   "popularity": 1037,
    "anilistId": 127427
   },
   {
@@ -146,6 +155,15 @@
    "power": 2800,
    "popularity": 1003,
    "anilistId": 89895
+  },
+  {
+   "id": "my-hero-academia-121529",
+   "name": "Yuu Takeyama",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b121529-Uu4aQdOP4G98.png",
+   "universe": "my-hero-academia",
+   "power": 2700,
+   "popularity": 1002,
+   "anilistId": 121529
   },
   {
    "id": "my-hero-academia-127042",
@@ -162,7 +180,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89900-QOH8tvJgtFVj.png",
    "universe": "my-hero-academia",
    "power": 2700,
-   "popularity": 583,
+   "popularity": 585,
    "anilistId": 89900
   },
   {
@@ -227,6 +245,33 @@
    "power": 2600,
    "popularity": 245,
    "anilistId": 89901
+  },
+  {
+   "id": "my-hero-academia-143539",
+   "name": "Nezu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b143539-WD70GZlS9rOt.png",
+   "universe": "my-hero-academia",
+   "power": 3200,
+   "popularity": 195,
+   "anilistId": 143539
+  },
+  {
+   "id": "my-hero-academia-136897",
+   "name": "Inko Midoriya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136897-PGSMkwM1Nh4r.png",
+   "universe": "my-hero-academia",
+   "power": 150,
+   "popularity": 155,
+   "anilistId": 136897
+  },
+  {
+   "id": "my-hero-academia-89902",
+   "name": "Rikidou Satou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89902-LXStXzlmI70R.png",
+   "universe": "my-hero-academia",
+   "power": 3200,
+   "popularity": 99,
+   "anilistId": 89902
   }
  ]
 }

@@ -55,3 +55,6 @@ Un composant absent est remplacé par une version simple qui garde la même API 
 `tools/power/<univers>.json` : puissance /10 000 par personnage (9 univers : One Piece, Naruto, Dragon Ball, Bleach, Jujutsu Kaisen, Hunter x Hunter,
 Demon Slayer, My Hero Academia, Attack on Titan). `node tools/build-characters.mjs` fusionne avec AniList ; l'appariement est tolérant
 (ordre des mots libre, alias AniList, clé d'un seul mot si elle ne désigne qu'un personnage). Il liste les clés sans correspondance et `missing-power.json`.
+
+**Boucle pour ajouter des personnages :** lancez `node tools/build-characters.mjs`, ouvrez `tools/missing-power.json` (les personnages populaires sans puissance, avec leur nom exact AniList),
+ajoutez-les dans `tools/power/<univers>.json` (clé = ce nom, valeur = puissance /10 000), puis relancez. Le seuil de popularité est `minFavourites` dans `tools/universes.json`.

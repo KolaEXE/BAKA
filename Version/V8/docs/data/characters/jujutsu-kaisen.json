@@ -1,0 +1,250 @@
+{
+ "universe": "jujutsu-kaisen",
+ "label": "Jujutsu Kaisen",
+ "generatedAt": "2026-12-11T09:59:11.632Z",
+ "characters": [
+  {
+   "id": "jujutsu-kaisen-127691",
+   "name": "Satoru Gojou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
+   "universe": "jujutsu-kaisen",
+   "power": 6900,
+   "popularity": 39403,
+   "anilistId": 127691
+  },
+  {
+   "id": "jujutsu-kaisen-127212",
+   "name": "Yuuji Itadori",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
+   "universe": "jujutsu-kaisen",
+   "power": 4200,
+   "popularity": 21254,
+   "anilistId": 127212
+  },
+  {
+   "id": "jujutsu-kaisen-126635",
+   "name": "Megumi Fushiguro",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png",
+   "universe": "jujutsu-kaisen",
+   "power": 3800,
+   "popularity": 17445,
+   "anilistId": 126635
+  },
+  {
+   "id": "jujutsu-kaisen-133704",
+   "name": "Kento Nanami",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
+   "universe": "jujutsu-kaisen",
+   "power": 3700,
+   "popularity": 13745,
+   "anilistId": 133704
+  },
+  {
+   "id": "jujutsu-kaisen-133700",
+   "name": "Nobara Kugisaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133700-f6sOO3TcgLV6.png",
+   "universe": "jujutsu-kaisen",
+   "power": 2600,
+   "popularity": 13587,
+   "anilistId": 133700
+  },
+  {
+   "id": "jujutsu-kaisen-134167",
+   "name": "Maki Zenin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b134167-5TCytk45YByD.png",
+   "universe": "jujutsu-kaisen",
+   "power": 4300,
+   "popularity": 13054,
+   "anilistId": 134167
+  },
+  {
+   "id": "jujutsu-kaisen-129571",
+   "name": "Yuuta Okkotsu",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 6000,
+   "popularity": 11777,
+   "anilistId": 129571
+  },
+  {
+   "id": "jujutsu-kaisen-157115",
+   "name": "Toge Inumaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157115-kdhRYQdVhH95.png",
+   "universe": "jujutsu-kaisen",
+   "power": 2800,
+   "popularity": 9800,
+   "anilistId": 157115
+  },
+  {
+   "id": "jujutsu-kaisen-137975",
+   "name": "Aoi Toudou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png",
+   "universe": "jujutsu-kaisen",
+   "power": 3700,
+   "popularity": 7338,
+   "anilistId": 137975
+  },
+  {
+   "id": "jujutsu-kaisen-157116",
+   "name": "Chousou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png",
+   "universe": "jujutsu-kaisen",
+   "power": 3600,
+   "popularity": 6467,
+   "anilistId": 157116
+  },
+  {
+   "id": "jujutsu-kaisen-133702",
+   "name": "Mahito",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133702-Y7JRG5vAvjIL.png",
+   "universe": "jujutsu-kaisen",
+   "power": 4300,
+   "popularity": 2956,
+   "anilistId": 133702
+  },
+  {
+   "id": "jujutsu-kaisen-156848",
+   "name": "Kasumi Miwa",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b156848-Rf0tuoQCNyZV.png",
+   "universe": "jujutsu-kaisen",
+   "power": 1500,
+   "popularity": 2844,
+   "anilistId": 156848
+  },
+  {
+   "id": "jujutsu-kaisen-137974",
+   "name": "Panda",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137974-9qnK3DPrvLKh.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 2700,
+   "popularity": 2506,
+   "anilistId": 137974
+  },
+  {
+   "id": "jujutsu-kaisen-197584",
+   "name": "Kinji Hakari",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b197584-fK7Jc6DLfx7e.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 3600,
+   "popularity": 1490,
+   "anilistId": 197584
+  },
+  {
+   "id": "jujutsu-kaisen-157215",
+   "name": "Mei Mei",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157215-I3TQJu8nkDwD.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 2400,
+   "popularity": 1259,
+   "anilistId": 157215
+  },
+  {
+   "id": "jujutsu-kaisen-157214",
+   "name": "Junpei Yoshino",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157214-ROBNoXVEXRNy.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 900,
+   "popularity": 1085,
+   "anilistId": 157214
+  },
+  {
+   "id": "jujutsu-kaisen-157864",
+   "name": "Utahime Iori",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157864-rejVYNx0kQZr.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 2600,
+   "popularity": 1045,
+   "anilistId": 157864
+  },
+  {
+   "id": "jujutsu-kaisen-196502",
+   "name": "Yuki Tsukumo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b196502-aBvtPFr9lGm2.png",
+   "universe": "jujutsu-kaisen",
+   "power": 5400,
+   "popularity": 994,
+   "anilistId": 196502
+  },
+  {
+   "id": "jujutsu-kaisen-134168",
+   "name": "Mai Zenin",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b134168-FdWz5w2LqpeF.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 2200,
+   "popularity": 891,
+   "anilistId": 134168
+  },
+  {
+   "id": "jujutsu-kaisen-156991",
+   "name": "Jougo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b156991-niYjdp9CxO4w.png",
+   "universe": "jujutsu-kaisen",
+   "power": 4800,
+   "popularity": 379,
+   "anilistId": 156991
+  },
+  {
+   "id": "jujutsu-kaisen-289584",
+   "name": "Kenjaku",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b289584-KndGudJZm5Ik.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 6200,
+   "popularity": 373,
+   "anilistId": 289584
+  },
+  {
+   "id": "jujutsu-kaisen-157865",
+   "name": "Takuma Ino",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157865-X9ENX9OzWevS.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 1600,
+   "popularity": 284,
+   "anilistId": 157865
+  },
+  {
+   "id": "jujutsu-kaisen-157866",
+   "name": "Noritoshi  Kamo",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157866-UWDtYBoG71PD.png",
+   "universe": "jujutsu-kaisen",
+   "power": 2500,
+   "popularity": 252,
+   "anilistId": 157866
+  },
+  {
+   "id": "jujutsu-kaisen-172743",
+   "name": "Hanami",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b172743-4Y5SXqED6A3G.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 4000,
+   "popularity": 208,
+   "anilistId": 172743
+  },
+  {
+   "id": "jujutsu-kaisen-157868",
+   "name": "Momo Nishimiya",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157868-Ui2Wht3M6tlM.png",
+   "universe": "jujutsu-kaisen",
+   "power": 1700,
+   "popularity": 187,
+   "anilistId": 157868
+  },
+  {
+   "id": "jujutsu-kaisen-189238",
+   "name": "Kiyotaka Ijichi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b189238-ItSLams6lRk9.png",
+   "universe": "jujutsu-kaisen",
+   "power": 300,
+   "popularity": 177,
+   "anilistId": 189238
+  },
+  {
+   "id": "jujutsu-kaisen-189237",
+   "name": "Masamichi Yaga",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b189237-ZxNJwVPL8DvW.png",
+   "universe": "jujutsu-kaisen",
+   "power": 2600,
+   "popularity": 176,
+   "anilistId": 189237
+  }
+ ]
+}

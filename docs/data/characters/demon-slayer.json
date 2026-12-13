@@ -1,7 +1,7 @@
 {
  "universe": "demon-slayer",
  "label": "Demon Slayer",
- "generatedAt": "2026-12-11T09:59:22.145Z",
+ "generatedAt": "2026-12-13T12:57:53.486Z",
  "characters": [
   {
    "id": "demon-slayer-126071",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
    "universe": "demon-slayer",
    "power": 4300,
-   "popularity": 18037,
+   "popularity": 18038,
    "anilistId": 126071
   },
   {
@@ -27,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png",
    "universe": "demon-slayer",
    "power": 3800,
-   "popularity": 14631,
+   "popularity": 14630,
    "anilistId": 127518
   },
   {
@@ -45,7 +45,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png",
    "universe": "demon-slayer",
    "power": 4500,
-   "popularity": 12521,
+   "popularity": 12522,
    "anilistId": 130050
   },
   {
@@ -54,7 +54,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png",
    "universe": "demon-slayer",
    "power": 4600,
-   "popularity": 11515,
+   "popularity": 11516,
    "anilistId": 129133
   },
   {
@@ -63,7 +63,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png",
    "universe": "demon-slayer",
    "power": 3900,
-   "popularity": 9347,
+   "popularity": 9349,
    "anilistId": 136070
   },
   {
@@ -72,7 +72,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png",
    "universe": "demon-slayer",
    "power": 4400,
-   "popularity": 7971,
+   "popularity": 7972,
    "anilistId": 136071
   },
   {
@@ -90,7 +90,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139038-OcOoDUyLEsRn.png",
    "universe": "demon-slayer",
    "power": 3700,
-   "popularity": 5314,
+   "popularity": 5312,
    "anilistId": 139038
   },
   {
@@ -99,7 +99,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png",
    "universe": "demon-slayer",
    "power": 4500,
-   "popularity": 5122,
+   "popularity": 5119,
    "anilistId": 136069
   },
   {
@@ -108,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg",
    "universe": "demon-slayer",
    "power": 4300,
-   "popularity": 2906,
+   "popularity": 2905,
    "anilistId": 137777
   },
   {
@@ -117,7 +117,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137774-O1iYrnGLB71l.png",
    "universe": "demon-slayer",
    "power": 4700,
-   "popularity": 2806,
+   "popularity": 2808,
    "anilistId": 137774
   },
   {
@@ -126,7 +126,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129132-4nIZakUZ1o8W.jpg",
    "universe": "demon-slayer",
    "power": 6200,
-   "popularity": 2128,
+   "popularity": 2127,
    "anilistId": 129132
   },
   {
@@ -135,7 +135,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137809-6Tkle99lCBl8.png",
    "universe": "demon-slayer",
    "power": 3400,
-   "popularity": 2089,
+   "popularity": 2088,
    "anilistId": 137809
   },
   {
@@ -144,7 +144,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137776-E0QuFD7y19OQ.jpg",
    "universe": "demon-slayer",
    "power": 3000,
-   "popularity": 1803,
+   "popularity": 1804,
    "anilistId": 137776
   },
   {
@@ -153,7 +153,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137778-H4Uzb9cSCvZ6.jpg",
    "universe": "demon-slayer",
    "power": 5200,
-   "popularity": 1681,
+   "popularity": 1682,
    "anilistId": 137778
   },
   {
@@ -162,7 +162,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138847-rOwIPLKaR5Ux.jpg",
    "universe": "demon-slayer",
    "power": 1500,
-   "popularity": 961,
+   "popularity": 960,
    "anilistId": 138847
   },
   {
@@ -229,13 +229,40 @@
    "anilistId": 137806
   },
   {
+   "id": "demon-slayer-141692",
+   "name": "Kumo Oni Haha",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141692-WQtsdIB6qfUF.png",
+   "universe": "demon-slayer",
+   "power": 3500,
+   "popularity": 451,
+   "anilistId": 141692
+  },
+  {
    "id": "demon-slayer-139039",
    "name": "Kanae Kochou",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139039-YmIZQzx1HdvY.png",
    "universe": "demon-slayer",
    "power": 3700,
-   "popularity": 373,
+   "popularity": 372,
    "anilistId": 139039
+  },
+  {
+   "id": "demon-slayer-145288",
+   "name": "Aoi Kanzaki",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b145288-1sZG1vJmysmY.jpg",
+   "universe": "demon-slayer",
+   "power": 600,
+   "popularity": 336,
+   "anilistId": 145288
+  },
+  {
+   "id": "demon-slayer-137810",
+   "name": "Matsuemon Tennouji",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137810-x5JEOQTuxd86.png",
+   "universe": "demon-slayer",
+   "power": 3000,
+   "popularity": 331,
+   "anilistId": 137810
   },
   {
    "id": "demon-slayer-138810",
@@ -245,6 +272,42 @@
    "power": 3000,
    "popularity": 284,
    "anilistId": 138810
+  },
+  {
+   "id": "demon-slayer-142420",
+   "name": "Ukogi",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b142420-S8qfnTq1rKeW.jpg",
+   "universe": "demon-slayer",
+   "power": 3300,
+   "popularity": 228,
+   "anilistId": 142420
+  },
+  {
+   "id": "demon-slayer-268212",
+   "name": "Chachamaru",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b268212-cdX6j5xYomyU.jpg",
+   "universe": "demon-slayer",
+   "power": 200,
+   "popularity": 185,
+   "anilistId": 268212
+  },
+  {
+   "id": "demon-slayer-141690",
+   "name": "Kumo Oni Ane",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141690-IFs8C1TVRS7m.png",
+   "universe": "demon-slayer",
+   "power": 3300,
+   "popularity": 145,
+   "anilistId": 141690
+  },
+  {
+   "id": "demon-slayer-206330",
+   "name": "Tanjurou Kamado",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b206330-dDKOKM4O2pVg.png",
+   "universe": "demon-slayer",
+   "power": 3500,
+   "popularity": 139,
+   "anilistId": 206330
   }
  ]
 }

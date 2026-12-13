@@ -1,0 +1,585 @@
+{
+ "one-piece": [
+  {
+   "name": "Luffy Monkey",
+   "favourites": 36192,
+   "anilistId": 40
+  },
+  {
+   "name": "Law Trafalgar",
+   "favourites": 10424,
+   "anilistId": 13767
+  },
+  {
+   "name": "Ace Portgas",
+   "favourites": 9066,
+   "anilistId": 2072
+  },
+  {
+   "name": "Rosinante Donquixote",
+   "favourites": 2783,
+   "anilistId": 120536
+  },
+  {
+   "name": "Perona",
+   "favourites": 2361,
+   "anilistId": 7467
+  },
+  {
+   "name": "Bentham",
+   "favourites": 2300,
+   "anilistId": 4875
+  },
+  {
+   "name": "Narrator",
+   "favourites": 2198,
+   "anilistId": 36309
+  },
+  {
+   "name": "Garp",
+   "favourites": 1407,
+   "anilistId": 8064
+  },
+  {
+   "name": "Roger Gold",
+   "favourites": 1384,
+   "anilistId": 4883
+  },
+  {
+   "name": "Uta",
+   "favourites": 1153,
+   "anilistId": 270493
+  },
+  {
+   "name": "Teach Marshall",
+   "favourites": 1043,
+   "anilistId": 3331
+  },
+  {
+   "name": "Isshou",
+   "favourites": 715,
+   "anilistId": 82259
+  },
+  {
+   "name": "Reiju Vinsmoke",
+   "favourites": 647,
+   "anilistId": 127891
+  },
+  {
+   "name": "Dragon",
+   "favourites": 617,
+   "anilistId": 4884
+  },
+  {
+   "name": "Kaidou",
+   "favourites": 523,
+   "anilistId": 46109
+  },
+  {
+   "name": "Koala",
+   "favourites": 429,
+   "anilistId": 43093
+  },
+  {
+   "name": "Laboon",
+   "favourites": 403,
+   "anilistId": 5413
+  },
+  {
+   "name": "Ivankov Emporio",
+   "favourites": 386,
+   "anilistId": 22646
+  },
+  {
+   "name": "Kikunojou",
+   "favourites": 386,
+   "anilistId": 127913
+  },
+  {
+   "name": "Xebec Rocks",
+   "favourites": 353,
+   "anilistId": 146411
+  },
+  {
+   "name": "Pudding Charlotte",
+   "favourites": 349,
+   "anilistId": 134006
+  },
+  {
+   "name": "Karoo",
+   "favourites": 311,
+   "anilistId": 25870
+  },
+  {
+   "name": "Hiluluk",
+   "favourites": 306,
+   "anilistId": 19271
+  },
+  {
+   "name": "Kinemon",
+   "favourites": 300,
+   "anilistId": 67345
+  },
+  {
+   "name": "Señor Pink",
+   "favourites": 293,
+   "anilistId": 141930
+  },
+  {
+   "name": "Loki",
+   "favourites": 289,
+   "anilistId": 348142
+  },
+  {
+   "name": "Ben Beckman",
+   "favourites": 275,
+   "anilistId": 4882
+  },
+  {
+   "name": "Bellemere",
+   "favourites": 259,
+   "anilistId": 4890
+  },
+  {
+   "name": "Tama",
+   "favourites": 255,
+   "anilistId": 127908
+  },
+  {
+   "name": "Ryuuma Shimotsuki",
+   "favourites": 234,
+   "anilistId": 17178
+  },
+  {
+   "name": "Caesar Clown",
+   "favourites": 223,
+   "anilistId": 61603
+  },
+  {
+   "name": "Nojiko",
+   "favourites": 222,
+   "anilistId": 4888
+  },
+  {
+   "name": "Komurasaki",
+   "favourites": 216,
+   "anilistId": 131435
+  },
+  {
+   "name": "Monet",
+   "favourites": 212,
+   "anilistId": 59641
+  },
+  {
+   "name": "Violet",
+   "favourites": 205,
+   "anilistId": 85557
+  },
+  {
+   "name": "Pedro",
+   "favourites": 199,
+   "anilistId": 126180
+  },
+  {
+   "name": "Norland Montblanc",
+   "favourites": 195,
+   "anilistId": 17191
+  },
+  {
+   "name": "Zeff",
+   "favourites": 192,
+   "anilistId": 10444
+  },
+  {
+   "name": "Hatchan",
+   "favourites": 191,
+   "anilistId": 4889
+  },
+  {
+   "name": "Paulie",
+   "favourites": 189,
+   "anilistId": 8503
+  },
+  {
+   "name": "Pandaman",
+   "favourites": 187,
+   "anilistId": 6865
+  },
+  {
+   "name": "Kung Fu Dugong",
+   "favourites": 184,
+   "anilistId": 18784
+  },
+  {
+   "name": "Tiger Fisher",
+   "favourites": 180,
+   "anilistId": 21809
+  },
+  {
+   "name": "Baby 5",
+   "favourites": 176,
+   "anilistId": 75422
+  },
+  {
+   "name": "Pell",
+   "favourites": 172,
+   "anilistId": 9098
+  },
+  {
+   "name": "Makino",
+   "favourites": 166,
+   "anilistId": 21210
+  },
+  {
+   "name": "Kureha",
+   "favourites": 164,
+   "anilistId": 4393
+  },
+  {
+   "name": "Iceburg",
+   "favourites": 159,
+   "anilistId": 5750
+  },
+  {
+   "name": "Marguerite",
+   "favourites": 153,
+   "anilistId": 21443
+  }
+ ],
+ "naruto": [
+  {
+   "name": "Pain",
+   "favourites": 5526,
+   "anilistId": 3180
+  },
+  {
+   "name": "Tobi",
+   "favourites": 3083,
+   "anilistId": 3149
+  },
+  {
+   "name": "Akamaru",
+   "favourites": 735,
+   "anilistId": 4799
+  },
+  {
+   "name": "Genma Shiranui",
+   "favourites": 411,
+   "anilistId": 3735
+  },
+  {
+   "name": "Chouji Akimichi",
+   "favourites": 306,
+   "anilistId": 2008
+  },
+  {
+   "name": "Teuchi",
+   "favourites": 250,
+   "anilistId": 17312
+  },
+  {
+   "name": "Pakkun",
+   "favourites": 235,
+   "anilistId": 2766
+  },
+  {
+   "name": "Yahiko",
+   "favourites": 202,
+   "anilistId": 23050
+  },
+  {
+   "name": "Shizune",
+   "favourites": 199,
+   "anilistId": 4643
+  },
+  {
+   "name": "Gamakichi",
+   "favourites": 199,
+   "anilistId": 16999
+  },
+  {
+   "name": "Shikaku Nara",
+   "favourites": 176,
+   "anilistId": 18056
+  },
+  {
+   "name": "Kaguya Ootsutsuki",
+   "favourites": 158,
+   "anilistId": 126069
+  },
+  {
+   "name": "Darui",
+   "favourites": 150,
+   "anilistId": 23476
+  }
+ ],
+ "dragon-ball": [
+  {
+   "name": "Gokuu Son",
+   "favourites": 9860,
+   "anilistId": 246
+  },
+  {
+   "name": "Narrator",
+   "favourites": 2198,
+   "anilistId": 36309
+  },
+  {
+   "name": "Lunch",
+   "favourites": 348,
+   "anilistId": 2105
+  },
+  {
+   "name": "Shen Long",
+   "favourites": 247,
+   "anilistId": 6127
+  },
+  {
+   "name": "Mister Satan",
+   "favourites": 246,
+   "anilistId": 9377
+  },
+  {
+   "name": "Arale Norimaki",
+   "favourites": 237,
+   "anilistId": 3182
+  },
+  {
+   "name": "Mr. Popo",
+   "favourites": 210,
+   "anilistId": 6106
+  }
+ ],
+ "bleach": [
+  {
+   "name": "Toushirou Hitsugaya",
+   "favourites": 3738,
+   "anilistId": 245
+  },
+  {
+   "name": "Narrator",
+   "favourites": 2198,
+   "anilistId": 36309
+  },
+  {
+   "name": "Soi Fon",
+   "favourites": 1774,
+   "anilistId": 905
+  },
+  {
+   "name": "Zangetsu",
+   "favourites": 1107,
+   "anilistId": 911
+  },
+  {
+   "name": "Genryuusai Yamamoto",
+   "favourites": 760,
+   "anilistId": 5726
+  },
+  {
+   "name": "Nemu Kurotsuchi",
+   "favourites": 725,
+   "anilistId": 3100
+  },
+  {
+   "name": "Riruka Dokugamine",
+   "favourites": 716,
+   "anilistId": 39609
+  },
+  {
+   "name": "Juushirou Ukitake",
+   "favourites": 602,
+   "anilistId": 2682
+  },
+  {
+   "name": "Nanao Ise",
+   "favourites": 246,
+   "anilistId": 3095
+  },
+  {
+   "name": "Lisa Yadoumaru",
+   "favourites": 234,
+   "anilistId": 2343
+  },
+  {
+   "name": "Hanatarou Yamada",
+   "favourites": 185,
+   "anilistId": 2161
+  },
+  {
+   "name": "Szayel Aporro Grantz",
+   "favourites": 176,
+   "anilistId": 3211
+  },
+  {
+   "name": "Shuukurou Tsukishima",
+   "favourites": 162,
+   "anilistId": 41052
+  },
+  {
+   "name": "Ryuuken Ishida",
+   "favourites": 152,
+   "anilistId": 1083
+  }
+ ],
+ "jujutsu-kaisen": [
+  {
+   "name": "Sukuna",
+   "favourites": 11963,
+   "anilistId": 133701
+  },
+  {
+   "name": "Suguru Getou",
+   "favourites": 8274,
+   "anilistId": 133699
+  },
+  {
+   "name": "Shouko Ieiri",
+   "favourites": 1555,
+   "anilistId": 158154
+  },
+  {
+   "name": "Koukichi Muta",
+   "favourites": 497,
+   "anilistId": 210154
+  },
+  {
+   "name": "Akari Nitta",
+   "favourites": 148,
+   "anilistId": 210846
+  },
+  {
+   "name": "Tsumiki Fushiguro",
+   "favourites": 124,
+   "anilistId": 193479
+  }
+ ],
+ "hunter-x-hunter": [
+  {
+   "name": "Narrator",
+   "favourites": 2198,
+   "anilistId": 36309
+  },
+  {
+   "name": "Ponzu",
+   "favourites": 277,
+   "anilistId": 24279
+  },
+  {
+   "name": "Nanika",
+   "favourites": 260,
+   "anilistId": 209939
+  },
+  {
+   "name": "Senritsu",
+   "favourites": 219,
+   "anilistId": 12515
+  }
+ ],
+ "demon-slayer": [
+  {
+   "name": "Kumo Oni Haha",
+   "favourites": 449,
+   "anilistId": 141692
+  },
+  {
+   "name": "Aoi Kanzaki",
+   "favourites": 337,
+   "anilistId": 145288
+  },
+  {
+   "name": "Matsuemon Tennouji",
+   "favourites": 331,
+   "anilistId": 137810
+  },
+  {
+   "name": "Ukogi",
+   "favourites": 228,
+   "anilistId": 142420
+  },
+  {
+   "name": "Chachamaru",
+   "favourites": 185,
+   "anilistId": 268212
+  },
+  {
+   "name": "Kumo Oni Ane",
+   "favourites": 145,
+   "anilistId": 141690
+  },
+  {
+   "name": "Tanjurou Kamado",
+   "favourites": 139,
+   "anilistId": 206330
+  }
+ ],
+ "my-hero-academia": [
+  {
+   "name": "Mina Ashido",
+   "favourites": 2449,
+   "anilistId": 89247
+  },
+  {
+   "name": "Yuu Takeyama",
+   "favourites": 1001,
+   "anilistId": 121529
+  },
+  {
+   "name": "Nezu",
+   "favourites": 194,
+   "anilistId": 143539
+  },
+  {
+   "name": "Inko Midoriya",
+   "favourites": 155,
+   "anilistId": 136897
+  }
+ ],
+ "attack-on-titan": [
+  {
+   "name": "Levi",
+   "favourites": 38792,
+   "anilistId": 45627
+  },
+  {
+   "name": "Krista Lenz",
+   "favourites": 3752,
+   "anilistId": 62481
+  },
+  {
+   "name": "Narrator",
+   "favourites": 2198,
+   "anilistId": 36309
+  },
+  {
+   "name": "Hitch Dreyse",
+   "favourites": 542,
+   "anilistId": 86017
+  },
+  {
+   "name": "Hannes",
+   "favourites": 450,
+   "anilistId": 46492
+  },
+  {
+   "name": "Rico Brzenska",
+   "favourites": 159,
+   "anilistId": 84707
+  },
+  {
+   "name": "Nanaba",
+   "favourites": 140,
+   "anilistId": 71481
+  },
+  {
+   "name": "Marlo Freudenberg",
+   "favourites": 135,
+   "anilistId": 71457
+  },
+  {
+   "name": "Moblit Berner",
+   "favourites": 124,
+   "anilistId": 127573
+  }
+ ]
+}

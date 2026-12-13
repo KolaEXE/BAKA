@@ -1,7 +1,7 @@
 {
  "universe": "jujutsu-kaisen",
  "label": "Jujutsu Kaisen",
- "generatedAt": "2026-12-11T09:59:11.632Z",
+ "generatedAt": "2026-12-13T12:57:42.120Z",
  "characters": [
   {
    "id": "jujutsu-kaisen-127691",
@@ -9,7 +9,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
    "universe": "jujutsu-kaisen",
    "power": 6900,
-   "popularity": 39403,
+   "popularity": 39405,
    "anilistId": 127691
   },
   {
@@ -18,7 +18,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
    "universe": "jujutsu-kaisen",
    "power": 4200,
-   "popularity": 21254,
+   "popularity": 21258,
    "anilistId": 127212
   },
   {
@@ -27,7 +27,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png",
    "universe": "jujutsu-kaisen",
    "power": 3800,
-   "popularity": 17445,
+   "popularity": 17449,
    "anilistId": 126635
   },
   {
@@ -36,7 +36,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
    "universe": "jujutsu-kaisen",
    "power": 3700,
-   "popularity": 13745,
+   "popularity": 13746,
    "anilistId": 133704
   },
   {
@@ -54,8 +54,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b134167-5TCytk45YByD.png",
    "universe": "jujutsu-kaisen",
    "power": 4300,
-   "popularity": 13054,
+   "popularity": 13060,
    "anilistId": 134167
+  },
+  {
+   "id": "jujutsu-kaisen-133701",
+   "name": "Sukuna",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png",
+   "universe": "jujutsu-kaisen",
+   "power": 7400,
+   "popularity": 11972,
+   "anilistId": 133701
   },
   {
    "id": "jujutsu-kaisen-129571",
@@ -72,8 +81,17 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157115-kdhRYQdVhH95.png",
    "universe": "jujutsu-kaisen",
    "power": 2800,
-   "popularity": 9800,
+   "popularity": 9799,
    "anilistId": 157115
+  },
+  {
+   "id": "jujutsu-kaisen-133699",
+   "name": "Suguru Getou",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png",
+   "universe": "jujutsu-kaisen",
+   "power": 4500,
+   "popularity": 8276,
+   "anilistId": 133699
   },
   {
    "id": "jujutsu-kaisen-137975",
@@ -81,7 +99,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png",
    "universe": "jujutsu-kaisen",
    "power": 3700,
-   "popularity": 7338,
+   "popularity": 7339,
    "anilistId": 137975
   },
   {
@@ -90,7 +108,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png",
    "universe": "jujutsu-kaisen",
    "power": 3600,
-   "popularity": 6467,
+   "popularity": 6473,
    "anilistId": 157116
   },
   {
@@ -99,7 +117,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133702-Y7JRG5vAvjIL.png",
    "universe": "jujutsu-kaisen",
    "power": 4300,
-   "popularity": 2956,
+   "popularity": 2955,
    "anilistId": 133702
   },
   {
@@ -108,7 +126,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b156848-Rf0tuoQCNyZV.png",
    "universe": "jujutsu-kaisen",
    "power": 1500,
-   "popularity": 2844,
+   "popularity": 2846,
    "anilistId": 156848
   },
   {
@@ -121,12 +139,21 @@
    "anilistId": 137974
   },
   {
+   "id": "jujutsu-kaisen-158154",
+   "name": "Shouko Ieiri",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b158154-UCqbiULli62P.png",
+   "universe": "jujutsu-kaisen",
+   "power": 500,
+   "popularity": 1554,
+   "anilistId": 158154
+  },
+  {
    "id": "jujutsu-kaisen-197584",
    "name": "Kinji Hakari",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b197584-fK7Jc6DLfx7e.jpg",
    "universe": "jujutsu-kaisen",
    "power": 3600,
-   "popularity": 1490,
+   "popularity": 1491,
    "anilistId": 197584
   },
   {
@@ -135,7 +162,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157215-I3TQJu8nkDwD.jpg",
    "universe": "jujutsu-kaisen",
    "power": 2400,
-   "popularity": 1259,
+   "popularity": 1258,
    "anilistId": 157215
   },
   {
@@ -153,7 +180,7 @@
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157864-rejVYNx0kQZr.jpg",
    "universe": "jujutsu-kaisen",
    "power": 2600,
-   "popularity": 1045,
+   "popularity": 1044,
    "anilistId": 157864
   },
   {
@@ -175,12 +202,21 @@
    "anilistId": 134168
   },
   {
+   "id": "jujutsu-kaisen-210154",
+   "name": "Koukichi Muta",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b210154-nIn9DX39GFKP.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 2800,
+   "popularity": 497,
+   "anilistId": 210154
+  },
+  {
    "id": "jujutsu-kaisen-156991",
    "name": "Jougo",
    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b156991-niYjdp9CxO4w.png",
    "universe": "jujutsu-kaisen",
    "power": 4800,
-   "popularity": 379,
+   "popularity": 378,
    "anilistId": 156991
   },
   {
@@ -245,6 +281,33 @@
    "power": 2600,
    "popularity": 176,
    "anilistId": 189237
+  },
+  {
+   "id": "jujutsu-kaisen-210846",
+   "name": "Akari Nitta",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b210846-XcRQ643Ne8Pb.png",
+   "universe": "jujutsu-kaisen",
+   "power": 300,
+   "popularity": 148,
+   "anilistId": 210846
+  },
+  {
+   "id": "jujutsu-kaisen-193479",
+   "name": "Tsumiki Fushiguro",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b193479-aGNRmbU5jNwR.png",
+   "universe": "jujutsu-kaisen",
+   "power": 400,
+   "popularity": 125,
+   "anilistId": 193479
+  },
+  {
+   "id": "jujutsu-kaisen-210830",
+   "name": "Uraume",
+   "image": "https://s4.anilist.co/file/anilistcdn/character/large/b210830-rJ8LVEvLUqjE.jpg",
+   "universe": "jujutsu-kaisen",
+   "power": 4000,
+   "popularity": 118,
+   "anilistId": 210830
   }
  ]
 }
